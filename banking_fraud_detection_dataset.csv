@@ -1,0 +1,2001 @@
+Transaction_ID,Customer_ID,Customer_Name,Age,City,Transaction_Type,Transaction_Amount,Transaction_Date,Device_Used,Risk_Score,Fraud_Status,Account_Balance,Credit_Score,Login_Attempts,Previous_Fraud_History
+100001,6876,Tina Davila,47,Delhi,Net Banking,444633,2025-10-25,Laptop,20.28,Safe,641287,527,5,No
+100002,2152,Ashley Malone,34,Mumbai,ATM,411024,2025-12-21,Mobile,22.03,Safe,476838,850,6,Yes
+100003,7617,Steve Guzman,45,Mumbai,Online,412736,2025-08-30,Tablet,33.28,Safe,500435,611,4,Yes
+100004,5379,Tracey Williams,43,Pune,ATM,432194,2025-11-30,Tablet,62.87,Safe,90571,714,7,Yes
+100005,1358,Crystal French,41,Indore,UPI,114113,2025-08-26,Mobile,53.97,Safe,284795,877,3,Yes
+100006,7630,John Bryant,61,Indore,UPI,95313,2025-08-10,Tablet,28.5,Safe,184410,810,9,No
+100007,2377,Paula Martinez,22,Delhi,Net Banking,362825,2025-04-03,ATM Machine,53.53,Safe,570138,752,2,No
+100008,4290,Justin Norman,65,Hyderabad,Card Swipe,74065,2025-11-23,Laptop,68.89,Safe,95166,453,5,No
+100009,6740,Christopher Gordon,47,Delhi,ATM,35917,2025-07-12,ATM Machine,6.9,Safe,722050,635,2,No
+100010,9591,Gordon Kim,69,Bangalore,ATM,131581,2025-03-20,Mobile,47.15,Safe,304225,480,1,Yes
+100011,1728,Jillian Jones,69,Bangalore,ATM,207847,2025-11-21,ATM Machine,85.82,Safe,504147,500,9,No
+100012,6969,Gregory Guzman,75,Pune,Card Swipe,10210,2025-06-21,Mobile,93.76,Safe,791217,525,9,Yes
+100013,8329,Mrs. Maureen Christian DVM,73,Indore,ATM,163661,2025-04-21,ATM Machine,81.1,Fraud,548086,863,4,Yes
+100014,5933,Donald Taylor,65,Bangalore,ATM,286678,2025-08-23,Tablet,56.05,Safe,223443,765,5,Yes
+100015,8188,Zachary Mueller,46,Indore,Online,26512,2025-05-06,ATM Machine,58.24,Safe,589594,509,1,No
+100016,3350,Aaron Mckee,49,Indore,Online,337016,2025-11-13,Mobile,90.02,Fraud,735730,572,10,Yes
+100017,6553,Wendy Scott,51,Indore,Online,45651,2025-12-20,Laptop,97.69,Safe,502368,727,2,No
+100018,9710,Andrew Henderson,24,Mumbai,ATM,125547,2025-01-04,Laptop,36.34,Safe,190370,496,8,Yes
+100019,9375,Jeffrey Donovan,74,Mumbai,Online,99737,2025-01-20,Mobile,89.72,Safe,359155,820,3,No
+100020,2495,Jeffery Sherman,35,Pune,ATM,420540,2025-03-07,Mobile,87.12,Fraud,132084,595,9,Yes
+100021,7363,Justin Williams,59,Hyderabad,Card Swipe,156332,2025-02-19,Laptop,29.53,Safe,845466,640,1,Yes
+100022,4283,Melissa James,44,Mumbai,Net Banking,204603,2025-06-06,Laptop,89.88,Safe,529573,749,8,Yes
+100023,6393,Karen Smith,67,Delhi,ATM,397778,2025-05-21,ATM Machine,3.69,Safe,561219,570,1,No
+100024,7050,Amber Jefferson,67,Pune,Net Banking,133906,2025-03-07,ATM Machine,59.67,Safe,901124,356,8,No
+100025,1732,Joshua Page,72,Pune,Online,93007,2025-02-16,ATM Machine,66.47,Safe,69453,537,1,No
+100026,4052,Stephen Adams,44,Indore,Card Swipe,256815,2025-03-06,ATM Machine,98.63,Safe,396872,519,10,No
+100027,8994,Patricia Shepard,37,Mumbai,Card Swipe,72899,2025-07-23,Mobile,76.03,Safe,66475,843,2,Yes
+100028,5732,Wanda Mueller,26,Bangalore,Card Swipe,257350,2025-12-23,Laptop,29.32,Safe,820587,439,8,Yes
+100029,9868,Heather Miller,21,Indore,Card Swipe,53596,2025-07-18,ATM Machine,62.52,Safe,864019,654,7,Yes
+100030,9827,Donald Bennett II,50,Pune,Card Swipe,291346,2025-02-09,Laptop,78.64,Safe,965891,355,6,Yes
+100031,9668,Aaron Smith,26,Hyderabad,UPI,89777,2025-01-07,Laptop,26.28,Safe,589182,876,2,Yes
+100032,2955,Crystal Gallegos,56,Mumbai,Card Swipe,27294,2025-03-13,Tablet,56.38,Safe,329818,488,3,Yes
+100033,3806,Johnathan Kennedy,40,Delhi,Net Banking,262153,2025-03-23,ATM Machine,43.04,Safe,197865,304,1,No
+100034,3610,Angela Mcdowell,64,Pune,ATM,81483,2025-01-20,Laptop,27.43,Safe,346088,450,10,No
+100035,6229,Miguel Taylor,32,Hyderabad,UPI,493223,2025-06-29,ATM Machine,88.73,Safe,309649,828,7,Yes
+100036,7187,Carol Lee,24,Hyderabad,Card Swipe,481004,2025-12-05,Laptop,15.41,Safe,273031,516,8,No
+100037,7494,Christopher Lane,74,Delhi,UPI,456871,2025-10-23,Laptop,94.08,Fraud,658170,431,9,No
+100038,2341,Tanya Henderson PhD,61,Mumbai,ATM,484105,2025-02-01,ATM Machine,71.28,Safe,830483,300,3,Yes
+100039,9657,Joe Kim,48,Indore,ATM,191849,2025-07-17,Laptop,99.91,Safe,858748,671,3,Yes
+100040,4865,Erika Peters,37,Pune,UPI,244216,2025-09-11,Mobile,76.08,Safe,450650,748,6,Yes
+100041,6362,Lee Logan,22,Delhi,Online,137893,2025-12-23,Tablet,80.98,Fraud,406007,607,4,No
+100042,3215,Tony Soto,51,Hyderabad,UPI,91872,2025-04-22,ATM Machine,84.49,Safe,831178,895,2,Yes
+100043,7794,Sherry Sullivan,60,Bangalore,Net Banking,363303,2025-07-02,ATM Machine,62.03,Safe,401169,882,6,Yes
+100044,4704,Rebecca Dennis,45,Delhi,Online,352621,2025-08-01,ATM Machine,51.35,Safe,398949,500,4,No
+100045,2332,Benjamin Stephens,37,Hyderabad,UPI,39544,2025-03-29,Laptop,97.46,Safe,373415,318,4,Yes
+100046,7534,Willie Jones,23,Pune,UPI,18291,2025-12-26,Mobile,53.33,Safe,430322,691,7,No
+100047,9965,Ethan Gonzales,48,Indore,Online,37055,2025-08-01,Tablet,57.95,Safe,218394,457,1,Yes
+100048,3638,Cynthia Ware,51,Hyderabad,UPI,84123,2025-09-08,Laptop,11.9,Safe,795532,689,8,Yes
+100049,3578,Deanna Griffin,23,Mumbai,Net Banking,452336,2025-03-24,ATM Machine,29.1,Safe,52936,487,6,Yes
+100050,9689,Dorothy Roy,64,Delhi,Net Banking,17445,2025-07-27,Laptop,67.31,Safe,146336,498,8,Yes
+100051,9623,Tara Booker,57,Bangalore,Net Banking,79562,2025-07-19,Mobile,42.92,Safe,812402,400,9,Yes
+100052,3587,Timothy Kelly,61,Indore,UPI,78699,2025-07-29,Tablet,54.07,Safe,752960,425,3,Yes
+100053,4672,Alisha Padilla,21,Hyderabad,Net Banking,236890,2025-12-09,Mobile,19.12,Safe,145861,617,4,No
+100054,5072,Brian Phillips,49,Hyderabad,Card Swipe,211677,2025-05-02,Mobile,88.35,Fraud,999568,668,2,Yes
+100055,8286,Nichole Taylor,73,Mumbai,UPI,154601,2025-06-12,Mobile,18.64,Safe,847817,310,1,Yes
+100056,7488,Zachary Williams,72,Bangalore,Online,428801,2025-12-31,Mobile,91.49,Fraud,948339,431,9,Yes
+100057,2841,Monica Caldwell,67,Pune,UPI,229453,2025-09-12,Laptop,64.59,Safe,762804,650,8,Yes
+100058,7970,Joseph Phillips,65,Bangalore,Online,298286,2025-06-14,Laptop,15.65,Safe,215314,338,3,No
+100059,2836,Jerry Hernandez,69,Pune,UPI,172066,2025-09-03,ATM Machine,56.02,Safe,300138,559,7,Yes
+100060,1294,James Cruz,51,Mumbai,UPI,179662,2025-07-31,Laptop,21.44,Safe,118258,716,10,No
+100061,5127,Heidi Brown,33,Hyderabad,Online,340226,2025-04-02,Mobile,96.16,Safe,889643,675,4,No
+100062,3924,Gary Walsh,47,Delhi,UPI,373284,2025-09-23,Laptop,11.77,Safe,706821,850,7,No
+100063,3189,Rachel Nicholson,54,Hyderabad,Online,35246,2025-10-02,Laptop,55.41,Safe,938151,808,2,Yes
+100064,9070,James Brown,22,Mumbai,Card Swipe,190436,2025-01-09,Tablet,27.23,Safe,986218,721,3,Yes
+100065,6587,Blake Boone,62,Mumbai,Card Swipe,286412,2025-05-22,Tablet,58.27,Safe,716310,416,4,No
+100066,1430,Frank Moore,35,Pune,Card Swipe,267105,2025-07-13,ATM Machine,47.06,Safe,999743,678,10,No
+100067,3002,Elizabeth Mccormick,37,Mumbai,Net Banking,410323,2025-04-02,Tablet,32.74,Safe,793122,786,5,No
+100068,6314,Connie Sampson,57,Indore,ATM,132073,2025-09-23,Tablet,76.98,Fraud,277520,574,6,No
+100069,8608,Amanda Foster,70,Delhi,Net Banking,372963,2025-07-11,ATM Machine,54.8,Safe,568238,880,7,Yes
+100070,7444,James Cook,49,Bangalore,Card Swipe,149702,2025-08-05,Tablet,37.33,Safe,92861,419,1,Yes
+100071,4254,Charles Adams,21,Delhi,ATM,117955,2025-02-19,Mobile,48.57,Safe,264010,581,8,No
+100072,6897,Daniel Montgomery,20,Mumbai,Net Banking,133656,2025-10-29,Mobile,88.5,Safe,527697,449,2,No
+100073,9703,Gabriel Gross MD,20,Indore,ATM,212404,2025-09-03,Laptop,69.44,Safe,131038,462,9,No
+100074,5858,Mary Smith,44,Indore,ATM,287438,2025-09-14,Laptop,98.89,Safe,79692,720,4,No
+100075,7036,Emily Mason,38,Bangalore,Net Banking,331686,2025-11-08,Laptop,15.86,Safe,685540,586,6,No
+100076,4236,Mrs. Julia Norman,66,Hyderabad,Card Swipe,255871,2025-11-19,Laptop,52.11,Safe,447376,354,7,Yes
+100077,8302,Brittany King,39,Pune,ATM,43151,2025-08-17,ATM Machine,1.93,Safe,38178,593,4,Yes
+100078,9069,Christopher Allen,56,Indore,Net Banking,178737,2025-11-09,Laptop,20.95,Safe,549895,370,5,No
+100079,3624,Steven Young,29,Mumbai,Online,379685,2025-09-02,ATM Machine,79.56,Safe,57478,813,6,No
+100080,3107,Alicia Baird,32,Hyderabad,ATM,434392,2025-07-05,Tablet,87.5,Fraud,462927,310,2,No
+100081,7214,Nicole Klein,69,Hyderabad,Net Banking,448961,2025-01-09,Tablet,29.05,Safe,482664,508,8,No
+100082,6908,Monique Jones,20,Mumbai,Net Banking,50125,2025-02-20,ATM Machine,57.65,Safe,119918,756,7,No
+100083,1749,Amber Johnson,19,Indore,Online,420326,2025-11-02,Laptop,71.74,Safe,910238,716,7,Yes
+100084,6720,Luis Ortega,69,Mumbai,Card Swipe,42170,2025-04-27,Mobile,97.54,Safe,120750,642,9,No
+100085,1592,Elizabeth Foley,68,Hyderabad,Online,95170,2025-08-01,Laptop,8.82,Safe,801743,740,1,Yes
+100086,2760,Joseph Torres,67,Hyderabad,ATM,151673,2025-05-28,Mobile,36.05,Safe,649728,713,7,Yes
+100087,8398,Kevin Crawford,18,Hyderabad,Card Swipe,146894,2025-06-30,Mobile,86.41,Fraud,721420,563,4,No
+100088,6726,Kiara Hess,46,Bangalore,Net Banking,430418,2025-12-03,Tablet,9.54,Safe,733526,821,5,No
+100089,3350,Richard Roberts,33,Delhi,UPI,143818,2025-11-18,ATM Machine,83.02,Fraud,285473,851,10,Yes
+100090,2841,Lori Brown,38,Bangalore,Net Banking,427324,2025-06-28,Mobile,82.4,Safe,378314,867,7,Yes
+100091,6073,Chase Chen,47,Indore,ATM,168813,2025-06-17,Mobile,2.83,Safe,345070,700,9,No
+100092,2820,Henry Oconnor,73,Delhi,Net Banking,101638,2025-06-01,Mobile,96.58,Fraud,27338,351,6,No
+100093,9601,Heather Briggs,64,Delhi,Card Swipe,194725,2025-05-08,Laptop,77.33,Safe,473926,508,2,Yes
+100094,5027,Angelica Chan,71,Hyderabad,UPI,175297,2025-05-12,ATM Machine,24.8,Safe,864237,717,2,Yes
+100095,7651,Christine Moore,21,Pune,ATM,148525,2025-03-12,Tablet,90.58,Safe,364608,814,9,No
+100096,9369,Jeremy Clark,50,Delhi,UPI,311960,2025-09-20,Laptop,96.31,Safe,20004,396,4,No
+100097,8059,Shane Munoz,51,Bangalore,UPI,261618,2025-05-26,ATM Machine,72.5,Safe,533982,550,10,No
+100098,1622,Jack Whitehead,49,Mumbai,ATM,123816,2025-12-06,ATM Machine,69.53,Safe,565627,741,2,No
+100099,5309,Melissa Sandoval,62,Indore,Net Banking,40793,2025-02-07,Tablet,94.85,Safe,730336,350,2,No
+100100,4234,Ryan Watson,58,Indore,Net Banking,60471,2025-03-20,Tablet,19.84,Safe,764446,870,2,No
+100101,6496,Mark Collins,23,Pune,Net Banking,189621,2025-01-21,Mobile,45.04,Safe,522368,584,6,Yes
+100102,4068,Anthony Barnes,30,Hyderabad,Net Banking,414628,2025-04-04,Mobile,83.43,Fraud,228378,769,10,No
+100103,9762,James Pena,44,Bangalore,Online,348509,2025-05-22,Tablet,7.06,Safe,811029,827,2,No
+100104,3489,Kathleen Duncan,28,Hyderabad,Net Banking,214090,2025-02-04,Tablet,37.63,Safe,585734,590,6,No
+100105,2923,Anthony James,62,Bangalore,Online,184721,2025-12-08,Tablet,54.63,Safe,910721,619,3,Yes
+100106,2630,Clayton Serrano,39,Delhi,Card Swipe,249398,2025-05-15,Tablet,73.8,Safe,702705,780,3,No
+100107,1774,Taylor Jones MD,41,Delhi,Online,49106,2025-02-28,Laptop,39.48,Safe,679010,885,9,No
+100108,3127,Christian Williams,33,Bangalore,Card Swipe,443799,2025-02-25,Laptop,78.39,Fraud,529416,574,10,Yes
+100109,7767,Laura Hill,23,Hyderabad,Net Banking,137499,2025-10-20,Mobile,75.22,Safe,553219,639,4,No
+100110,6929,Brooke Hood,75,Bangalore,Net Banking,287858,2025-02-18,Mobile,75.44,Safe,832524,477,1,No
+100111,1458,Christopher Phillips,42,Indore,ATM,245529,2025-11-14,Laptop,70.1,Safe,115051,611,8,No
+100112,8049,Ariana Stephens,72,Pune,Card Swipe,148018,2025-04-25,ATM Machine,25.33,Safe,55793,796,9,Yes
+100113,6615,David Miller,74,Delhi,Card Swipe,406331,2025-07-27,ATM Machine,88.27,Safe,255293,561,7,No
+100114,6364,Katherine Wright,25,Pune,UPI,84924,2025-04-16,Tablet,9.97,Safe,850862,545,2,Yes
+100115,5457,Tina Morrison,38,Mumbai,Card Swipe,464415,2025-06-10,ATM Machine,91.34,Fraud,318951,532,5,Yes
+100116,9341,Ann Mercado,29,Indore,UPI,127870,2025-06-04,ATM Machine,52.27,Safe,285307,894,10,No
+100117,2215,Tracy Evans,58,Mumbai,Net Banking,336496,2025-12-06,Laptop,1.4,Safe,972240,336,8,No
+100118,7985,Kristie James,61,Delhi,ATM,50743,2025-05-02,Tablet,8.84,Safe,207370,312,5,No
+100119,9158,Ryan Henderson,21,Bangalore,Net Banking,498367,2025-02-28,Tablet,51.04,Safe,70407,725,4,No
+100120,6988,Joshua Cook,45,Indore,UPI,99387,2025-08-29,ATM Machine,50.93,Safe,135146,687,6,Yes
+100121,2628,David Garcia,46,Mumbai,UPI,256196,2025-07-24,ATM Machine,87.78,Safe,628217,394,6,Yes
+100122,3841,David Vasquez,62,Hyderabad,ATM,306526,2025-07-20,ATM Machine,69.48,Safe,412709,355,3,No
+100123,5447,Laura Smith,74,Pune,Card Swipe,198395,2025-04-17,ATM Machine,49.63,Safe,116520,715,7,No
+100124,8054,Michelle Butler,46,Hyderabad,ATM,12486,2025-08-22,Laptop,96.71,Safe,195462,479,2,Yes
+100125,5992,Jo Doyle,45,Indore,Net Banking,385185,2025-11-16,Tablet,11.53,Safe,150637,828,9,Yes
+100126,4928,Teresa Houston,44,Delhi,Card Swipe,69959,2025-05-15,ATM Machine,46.01,Safe,263561,696,5,Yes
+100127,2189,Charles Dougherty,21,Mumbai,Net Banking,75245,2025-08-28,Tablet,93.53,Safe,685439,845,4,No
+100128,3541,Jessica Mendoza,64,Bangalore,UPI,459423,2025-10-04,Mobile,4.55,Safe,258211,834,6,Yes
+100129,9045,Joseph Morgan,30,Bangalore,Card Swipe,296184,2025-09-05,ATM Machine,80.68,Fraud,697078,512,4,No
+100130,5239,Joseph Murphy,24,Bangalore,Card Swipe,230139,2025-04-15,Laptop,2.59,Safe,855794,702,8,Yes
+100131,5473,Ruth Adams,33,Delhi,ATM,237947,2025-03-14,Mobile,76.72,Fraud,433096,434,3,No
+100132,6874,Ryan Underwood,19,Hyderabad,Card Swipe,141734,2025-10-21,Tablet,82.03,Fraud,763511,589,7,Yes
+100133,2138,Eric Ramos,30,Delhi,Online,366419,2025-08-09,Laptop,56.4,Safe,582315,410,8,No
+100134,2608,Grant Small,26,Indore,ATM,71536,2025-03-01,Tablet,30.73,Safe,946690,702,8,No
+100135,4083,Michael Hanson,57,Indore,Card Swipe,364636,2025-03-21,Tablet,67.84,Safe,411008,665,7,Yes
+100136,9000,Cynthia Stevens,27,Pune,UPI,111131,2025-01-06,Mobile,18.38,Safe,981622,427,1,Yes
+100137,3490,Cynthia Morgan,72,Delhi,ATM,291818,2025-08-15,Mobile,49.56,Safe,824474,742,9,No
+100138,8555,Allison Kennedy,34,Delhi,ATM,210516,2025-11-22,Laptop,69.19,Safe,445025,573,10,No
+100139,6624,John Burns,37,Pune,Online,332522,2025-12-17,Laptop,93.68,Safe,469071,733,7,No
+100140,7596,Nicholas Rogers,52,Mumbai,UPI,321820,2025-11-21,Laptop,65.03,Safe,903470,331,5,Yes
+100141,5757,Todd Stevenson,74,Bangalore,Net Banking,301108,2025-06-22,Laptop,17.85,Safe,876247,569,1,Yes
+100142,3043,Joshua Melendez,42,Hyderabad,Card Swipe,337810,2025-12-08,Laptop,60.06,Safe,962238,392,6,Yes
+100143,5678,Nathan Montgomery,27,Hyderabad,Online,356585,2026-01-01,Laptop,8.72,Safe,247819,565,10,Yes
+100144,2374,Brian Allen,33,Indore,Online,347860,2025-01-13,Tablet,97.84,Safe,136159,436,4,No
+100145,1312,Andrea Franco,46,Bangalore,ATM,450280,2025-08-08,Mobile,55.53,Safe,694647,768,1,No
+100146,3966,Tara Patel,72,Delhi,Online,180945,2025-04-22,Tablet,36.98,Safe,362914,456,6,Yes
+100147,9857,Kimberly Morrison,67,Mumbai,Online,449192,2025-05-10,Laptop,29.79,Safe,912201,807,1,No
+100148,4894,Glenn Smith,21,Bangalore,Online,297485,2025-07-17,Laptop,97.89,Safe,689155,408,6,No
+100149,1442,Jonathon Bush,43,Pune,Card Swipe,289769,2025-09-28,Laptop,93.6,Fraud,466260,343,10,Yes
+100150,6214,Judy Pennington,70,Delhi,Online,333432,2025-07-27,Tablet,42.3,Safe,363779,638,1,Yes
+100151,3310,Stacey Perez,42,Mumbai,Net Banking,75998,2025-05-27,ATM Machine,21.56,Safe,65440,672,8,Yes
+100152,8632,David Johnson,37,Indore,UPI,465143,2025-12-08,Tablet,24.96,Safe,314956,321,3,Yes
+100153,8422,Angela Cline,39,Bangalore,Net Banking,381109,2025-04-04,Mobile,47.25,Safe,308371,530,7,No
+100154,4794,Heather Williams,27,Indore,Net Banking,486114,2025-07-19,Laptop,43.41,Safe,584995,626,1,No
+100155,7395,Robert Williams,27,Bangalore,UPI,161089,2025-11-06,Tablet,27.51,Safe,780225,612,7,No
+100156,1695,George Vasquez,49,Pune,Net Banking,249723,2025-04-26,Mobile,44.37,Safe,967685,495,4,No
+100157,1641,Jacob Smith,33,Mumbai,Card Swipe,419262,2025-06-20,Tablet,75.27,Fraud,323717,847,7,No
+100158,4838,Edward Horn,63,Pune,Online,319920,2025-08-06,Tablet,39.35,Safe,294868,362,4,Yes
+100159,7348,Erin Porter,46,Indore,Net Banking,123896,2025-04-29,ATM Machine,48.03,Safe,610831,480,2,Yes
+100160,9744,Christopher Vazquez,72,Bangalore,Net Banking,17512,2025-06-23,Laptop,85.19,Safe,969127,855,8,No
+100161,5664,Wendy Blevins,45,Hyderabad,UPI,256951,2025-04-24,Mobile,56.25,Safe,61889,378,2,Yes
+100162,8428,Robert Cook,61,Mumbai,UPI,65684,2025-09-01,Tablet,68.58,Safe,448238,467,4,No
+100163,8045,Bryan Peterson,21,Indore,UPI,305532,2025-01-24,Laptop,85.08,Fraud,566886,310,4,No
+100164,7029,Cindy Scott,58,Bangalore,Net Banking,369376,2025-10-14,Tablet,41.26,Safe,740673,727,3,No
+100165,9128,John Stewart,67,Indore,Card Swipe,249439,2025-02-28,Laptop,90.42,Safe,328063,467,10,No
+100166,1698,Melinda James,69,Indore,Online,495061,2025-05-25,ATM Machine,53.48,Safe,268794,546,5,Yes
+100167,4223,Vanessa Smith,61,Delhi,ATM,229989,2025-03-07,Laptop,72.22,Fraud,471404,374,7,Yes
+100168,6644,Michael Evans,18,Hyderabad,Net Banking,417931,2025-01-07,ATM Machine,35.06,Safe,291661,618,10,No
+100169,9197,Anthony Fields,62,Bangalore,ATM,315142,2025-06-22,Laptop,94.84,Safe,626029,896,2,Yes
+100170,6701,Jon Hardin,72,Bangalore,Card Swipe,257178,2025-11-01,Laptop,41.02,Safe,254506,846,4,Yes
+100171,5748,Virginia Yoder,54,Delhi,Online,62857,2025-02-27,Mobile,64.68,Safe,779646,327,10,No
+100172,6627,Diana Branch,54,Pune,ATM,363351,2025-03-15,ATM Machine,97.38,Safe,438299,345,5,No
+100173,9529,Andrew Koch,55,Indore,Card Swipe,486569,2025-11-21,Tablet,73.23,Safe,481113,356,8,No
+100174,8096,Aaron Evans,50,Indore,Net Banking,189756,2025-05-04,Mobile,8.74,Safe,331995,691,2,No
+100175,4270,Matthew Schwartz,32,Pune,Online,467716,2025-04-03,Tablet,75.42,Safe,602395,553,2,Yes
+100176,2288,Sara Frye,19,Indore,ATM,403576,2025-06-30,ATM Machine,48.48,Safe,79445,534,9,No
+100177,1656,Chelsea Marshall,69,Indore,ATM,442571,2025-11-25,Mobile,95.94,Fraud,937636,545,9,Yes
+100178,5847,Charles Macias,64,Indore,UPI,387366,2025-04-02,ATM Machine,58.17,Safe,152676,611,10,No
+100179,5494,Christopher Brown,49,Delhi,UPI,273627,2025-04-11,Mobile,85.85,Safe,357514,745,4,No
+100180,4233,Miguel Li,33,Pune,Online,131263,2025-09-22,Mobile,92.3,Safe,861608,429,9,Yes
+100181,1299,Angelica Martin,46,Indore,UPI,274425,2025-04-01,Mobile,89.76,Fraud,59462,408,9,Yes
+100182,6031,Dr. Terri Kelly,19,Hyderabad,Online,468148,2025-12-23,Laptop,76.23,Safe,441168,634,10,Yes
+100183,7363,Denise Snyder,65,Delhi,UPI,455005,2025-11-04,Laptop,93.41,Fraud,711042,695,9,No
+100184,6780,Paul Cobb,75,Mumbai,Net Banking,344409,2025-06-20,Tablet,75.5,Safe,60290,520,8,No
+100185,1430,Jessica Oneill DDS,35,Mumbai,Net Banking,125779,2025-05-09,Laptop,11.99,Safe,446536,804,2,Yes
+100186,3881,Bryan Anderson,66,Mumbai,UPI,331254,2025-04-30,Mobile,69.11,Safe,305743,428,1,Yes
+100187,4721,Mr. Justin Kline,45,Mumbai,UPI,330047,2025-05-18,ATM Machine,73.2,Safe,605183,429,6,No
+100188,4717,Brian Cabrera,33,Bangalore,Online,464752,2025-07-04,Tablet,65.17,Safe,505932,490,1,Yes
+100189,2398,Danielle Williamson,36,Hyderabad,Card Swipe,177758,2025-07-10,Laptop,78.7,Fraud,100707,336,4,No
+100190,3921,Jeffrey Figueroa,69,Delhi,Net Banking,477783,2025-06-26,Mobile,86.63,Safe,982806,676,6,No
+100191,8387,Timothy Harvey,38,Mumbai,UPI,213552,2025-03-10,ATM Machine,52.65,Safe,783358,804,8,No
+100192,4514,Robyn Rodgers,60,Hyderabad,Net Banking,123839,2025-01-15,Laptop,84.92,Safe,411003,867,9,No
+100193,4312,Cynthia Figueroa,21,Hyderabad,ATM,277353,2025-08-23,Mobile,82.99,Safe,278610,391,5,Yes
+100194,9760,Diane Miranda,19,Bangalore,UPI,289947,2025-08-19,Laptop,91.84,Safe,698871,798,9,No
+100195,2014,Matthew Wong,41,Bangalore,Net Banking,407112,2025-02-01,Laptop,96.49,Fraud,600419,429,10,Yes
+100196,7141,Roger Thomas,23,Bangalore,Online,171842,2025-10-20,Laptop,9.19,Safe,951768,593,5,Yes
+100197,8164,James Berry,54,Indore,Card Swipe,147067,2025-01-08,ATM Machine,56.5,Safe,216958,547,6,No
+100198,9051,Todd Hudson,27,Bangalore,UPI,320620,2025-07-02,ATM Machine,18.98,Safe,922045,442,1,No
+100199,5847,Kimberly Davis,45,Bangalore,Online,127211,2025-06-02,Tablet,78.87,Fraud,571637,514,5,No
+100200,3477,Jack Atkinson,56,Indore,Net Banking,236261,2025-07-25,Tablet,16.95,Safe,669793,663,2,Yes
+100201,6552,Sean Nelson,68,Indore,Net Banking,426807,2025-05-04,ATM Machine,76.35,Fraud,357561,567,7,Yes
+100202,3770,Christopher Jones,73,Indore,UPI,290473,2025-12-18,ATM Machine,12.46,Safe,881143,690,7,Yes
+100203,9265,Laura Anderson,72,Indore,Card Swipe,263867,2025-02-03,ATM Machine,77.84,Fraud,976938,481,1,Yes
+100204,7647,Pamela Martin MD,40,Indore,ATM,445753,2025-06-06,Tablet,69.29,Safe,520333,836,4,Yes
+100205,3096,Kimberly Rodriguez,53,Pune,ATM,233001,2025-05-11,Laptop,67.81,Safe,122473,620,3,No
+100206,1119,Tammy Stout,26,Mumbai,Online,179318,2025-12-15,Tablet,4.42,Safe,774877,545,5,Yes
+100207,3796,Cynthia Ramirez,25,Bangalore,UPI,275228,2025-03-21,Tablet,9.27,Safe,506338,419,9,No
+100208,1204,Jonathan Wilkins,59,Hyderabad,UPI,334695,2025-04-29,Tablet,33.59,Safe,958617,360,4,No
+100209,2980,Jennifer Mathis,58,Pune,Card Swipe,219093,2025-05-25,Mobile,20.56,Safe,173200,701,10,No
+100210,3078,David Tucker,23,Bangalore,ATM,477865,2025-09-25,Tablet,80.64,Fraud,73504,437,4,No
+100211,6690,Rebecca Morgan,43,Bangalore,UPI,16852,2025-02-06,Mobile,61.07,Safe,857169,796,9,No
+100212,5982,Wanda Jones,52,Indore,ATM,11372,2025-08-15,ATM Machine,21.47,Safe,627608,755,10,Yes
+100213,7011,Megan Montgomery,26,Mumbai,ATM,168899,2025-10-21,Mobile,35.25,Safe,564093,602,7,No
+100214,6322,Pamela Haas,28,Pune,UPI,200713,2025-12-17,Tablet,11.77,Safe,908191,789,3,No
+100215,4083,Michael Hamilton,63,Bangalore,Net Banking,330103,2025-08-20,ATM Machine,39.23,Safe,410312,837,10,No
+100216,5778,Nicholas Morris Jr.,60,Indore,UPI,25150,2025-12-16,ATM Machine,85.88,Safe,113463,588,3,Yes
+100217,3204,Monica Morgan,66,Indore,Online,36247,2025-07-07,Laptop,32.91,Safe,645699,722,9,Yes
+100218,4843,Shannon Frank,72,Delhi,Card Swipe,232929,2025-02-13,Laptop,98.29,Fraud,514958,414,4,No
+100219,4142,Curtis Morris,62,Pune,UPI,105241,2025-08-12,Laptop,86.41,Safe,366834,821,7,No
+100220,8699,Connie Martinez,31,Delhi,Net Banking,227960,2025-03-18,ATM Machine,62.3,Safe,570920,300,6,Yes
+100221,7640,Nicholas David,45,Pune,Online,312636,2025-03-12,Laptop,79.48,Safe,291710,729,10,Yes
+100222,3324,Susan Kim,27,Hyderabad,UPI,134417,2025-01-04,Tablet,80.21,Fraud,979286,688,3,No
+100223,8825,Vincent Guzman,65,Indore,ATM,384825,2025-12-06,Laptop,8.2,Safe,695768,495,9,No
+100224,6393,Aaron Walter,69,Indore,Net Banking,24201,2025-08-02,ATM Machine,23.04,Safe,718389,720,2,Yes
+100225,9425,Rachel Graham,49,Hyderabad,UPI,193320,2025-05-24,Laptop,82.55,Safe,375398,616,9,No
+100226,4937,Jordan Hernandez,32,Bangalore,Net Banking,470403,2025-03-29,Mobile,64.88,Safe,638651,530,9,No
+100227,6971,Shannon Green,39,Indore,UPI,417325,2025-07-24,Tablet,13.8,Safe,651304,437,2,No
+100228,5294,Michelle Clark,74,Hyderabad,UPI,362823,2025-12-10,Mobile,31.96,Safe,211264,770,5,Yes
+100229,5955,Nicholas Lewis DDS,66,Bangalore,ATM,80257,2025-07-01,Mobile,30.42,Safe,810583,727,9,Yes
+100230,1575,Valerie Lawson,33,Hyderabad,Online,167905,2025-07-22,Laptop,40.55,Safe,361487,747,9,Yes
+100231,8245,Kenneth Sanchez,19,Hyderabad,Net Banking,277126,2025-07-06,Mobile,44.76,Safe,241353,724,3,No
+100232,4913,Christopher Bell,50,Bangalore,Card Swipe,323514,2025-06-22,Laptop,4.19,Safe,29860,599,5,Yes
+100233,9447,Laura Rodriguez,35,Indore,Card Swipe,497483,2025-03-15,Laptop,87.81,Safe,969923,516,2,Yes
+100234,4602,Jennifer Reed,58,Hyderabad,ATM,249068,2025-01-29,Laptop,50.9,Safe,648269,536,8,No
+100235,6948,Nicholas Hill,49,Indore,Net Banking,428548,2025-05-29,Tablet,98.45,Safe,893633,820,8,Yes
+100236,7718,Aaron Hill,68,Indore,ATM,306817,2025-02-01,Laptop,75.74,Safe,131701,859,7,Yes
+100237,9031,Jennifer Taylor,43,Pune,ATM,332543,2025-09-05,Mobile,42.27,Safe,515824,385,1,No
+100238,3494,Daniel Crawford,60,Indore,Card Swipe,416839,2025-03-03,ATM Machine,23.85,Safe,479955,356,4,No
+100239,6953,Felicia Hale,18,Bangalore,Net Banking,490543,2025-08-15,Tablet,83.21,Fraud,909644,405,9,Yes
+100240,1266,Eduardo Lloyd,47,Delhi,Online,212455,2025-12-15,Laptop,84.98,Safe,46749,717,6,No
+100241,6831,Michael Jones,27,Pune,Card Swipe,193372,2025-08-24,Laptop,90.99,Fraud,117910,619,6,Yes
+100242,1541,Jared Gallegos,18,Indore,UPI,124870,2025-07-12,Mobile,72.01,Fraud,208957,864,8,Yes
+100243,8176,Edward Douglas,50,Indore,Card Swipe,202089,2025-03-22,Mobile,83.18,Fraud,351264,473,7,Yes
+100244,3646,Jamie Chen,26,Hyderabad,Card Swipe,147862,2025-01-12,Tablet,79.32,Safe,963215,761,8,Yes
+100245,3087,Lindsay Wheeler,48,Delhi,ATM,55066,2025-02-15,Tablet,7.02,Safe,456665,691,1,No
+100246,2045,Allison Smith,45,Delhi,Online,36159,2025-04-05,ATM Machine,69.27,Safe,26009,584,4,No
+100247,8291,Charles Hernandez,45,Delhi,ATM,90792,2025-03-04,Tablet,45.42,Safe,96543,770,5,No
+100248,5840,Christian Parrish,40,Hyderabad,UPI,410061,2025-06-26,Laptop,65.01,Safe,952520,570,1,No
+100249,6478,Barbara Stephens,61,Hyderabad,ATM,80084,2025-09-19,Mobile,30.55,Safe,617771,692,6,No
+100250,6440,Gary Tanner,27,Pune,Online,38781,2025-02-19,ATM Machine,89.93,Safe,745479,827,6,Yes
+100251,6397,Anthony Bush,42,Delhi,ATM,70234,2025-07-16,ATM Machine,51.56,Safe,749016,691,6,No
+100252,8893,Stephanie Booker,64,Hyderabad,UPI,470554,2025-03-03,ATM Machine,2.88,Safe,593230,308,4,No
+100253,2395,Mark Reed,30,Bangalore,ATM,144394,2025-08-13,Laptop,98.45,Fraud,30819,394,3,No
+100254,4630,Alexandria Wilson,38,Delhi,ATM,470245,2025-08-21,Laptop,97.0,Fraud,530444,482,1,Yes
+100255,5736,Brandon Moreno,26,Mumbai,Card Swipe,370057,2025-01-13,ATM Machine,13.02,Safe,803927,816,7,No
+100256,3025,Todd Carpenter,45,Indore,ATM,340488,2025-07-09,Laptop,38.0,Safe,161208,769,10,No
+100257,8684,Chad Dunn,24,Indore,ATM,391049,2025-07-24,Mobile,62.53,Safe,364151,525,4,No
+100258,5564,Javier Chan,27,Indore,ATM,224944,2025-12-23,ATM Machine,11.93,Safe,70537,460,3,Yes
+100259,6848,Cynthia Johnson,28,Pune,Net Banking,326199,2025-08-30,Tablet,25.1,Safe,206293,845,6,Yes
+100260,4764,Mark Gomez,21,Mumbai,UPI,44096,2025-08-20,ATM Machine,83.12,Safe,270335,658,1,Yes
+100261,1966,Eric Edwards,67,Mumbai,Online,316008,2025-03-01,Mobile,42.33,Safe,937275,457,1,No
+100262,5770,Jared Russell,68,Pune,ATM,463088,2025-04-25,ATM Machine,53.26,Safe,252056,637,7,Yes
+100263,6889,Rachel Dennis,74,Hyderabad,ATM,221701,2025-08-23,ATM Machine,39.9,Safe,605042,848,8,No
+100264,6516,Mallory Mcdonald,71,Hyderabad,ATM,368177,2025-02-14,Tablet,74.61,Safe,755154,537,8,No
+100265,8151,Tanner Owens,27,Hyderabad,Card Swipe,232592,2025-05-15,Tablet,79.96,Fraud,357826,321,10,No
+100266,5107,Jennifer Smith,53,Mumbai,Net Banking,430330,2025-06-29,ATM Machine,31.34,Safe,732480,774,8,No
+100267,6457,Lindsey Walter,49,Hyderabad,UPI,40041,2025-11-09,Tablet,61.77,Safe,77153,900,10,No
+100268,7161,Derek Hoover,57,Hyderabad,UPI,280981,2025-05-06,Mobile,72.42,Safe,945884,787,2,No
+100269,9260,Shelby Williams,29,Delhi,ATM,365397,2025-10-29,ATM Machine,95.34,Safe,162471,328,7,No
+100270,3481,Jenny Golden,50,Bangalore,Online,205750,2025-12-22,ATM Machine,77.02,Safe,105486,669,10,No
+100271,8141,Justin Smith,31,Pune,UPI,491305,2025-10-21,Tablet,73.96,Safe,637774,548,8,Yes
+100272,6216,John Gallagher,60,Indore,ATM,21879,2025-01-22,Tablet,59.09,Safe,523104,503,5,No
+100273,1040,Jennifer Clayton,57,Delhi,ATM,385156,2025-04-10,Mobile,86.76,Safe,375646,888,10,No
+100274,5395,Donna Gallegos,19,Hyderabad,Net Banking,136708,2025-03-29,Laptop,2.31,Safe,476271,632,2,No
+100275,6560,Jacob Hughes,49,Mumbai,UPI,320067,2025-10-28,ATM Machine,25.22,Safe,173138,584,7,No
+100276,2424,Cameron Sawyer,53,Hyderabad,Net Banking,53666,2025-01-09,Mobile,80.32,Safe,170041,696,3,Yes
+100277,6365,Jeffrey Watkins,33,Pune,UPI,399949,2025-01-22,Tablet,56.0,Safe,645092,681,5,No
+100278,8298,Nicole Brown,32,Hyderabad,Net Banking,303569,2025-04-15,ATM Machine,47.9,Safe,686181,512,7,Yes
+100279,8920,Jillian Love,64,Indore,UPI,102490,2025-03-13,Mobile,33.74,Safe,176500,452,3,No
+100280,7865,Kathryn Roberson,74,Bangalore,ATM,238542,2025-10-06,ATM Machine,23.5,Safe,47678,717,1,Yes
+100281,3386,Alexandria Roach,73,Hyderabad,UPI,250853,2025-01-02,Mobile,23.79,Safe,576416,759,10,Yes
+100282,5928,Gregory Beasley,29,Hyderabad,Card Swipe,356447,2025-03-24,ATM Machine,76.69,Fraud,337089,416,7,No
+100283,1163,Bruce Ellis,62,Bangalore,Net Banking,257292,2025-07-11,Tablet,82.84,Fraud,118260,785,5,Yes
+100284,4100,Leah Griffith,30,Pune,Online,207085,2025-06-13,ATM Machine,21.04,Safe,173268,623,4,No
+100285,3834,Julia Parker,73,Indore,ATM,295816,2025-12-09,ATM Machine,82.02,Fraud,138438,853,7,No
+100286,6163,Jaime Gonzalez,39,Indore,UPI,400428,2025-11-07,ATM Machine,95.27,Safe,134727,836,4,Yes
+100287,6590,Veronica Allen,57,Pune,ATM,154732,2025-11-29,ATM Machine,24.73,Safe,409082,620,3,No
+100288,3784,Lori Young,35,Bangalore,Card Swipe,235203,2025-03-11,Tablet,81.77,Safe,147415,881,7,Yes
+100289,4477,Roger Rose,51,Indore,Net Banking,324419,2025-02-13,Tablet,45.03,Safe,358112,353,8,No
+100290,3156,Melanie Gordon,42,Indore,ATM,195629,2025-06-30,Tablet,7.28,Safe,358637,900,8,Yes
+100291,7119,Alec Kennedy,66,Hyderabad,ATM,13642,2025-09-22,Tablet,55.05,Safe,890450,506,7,No
+100292,9371,Lisa Riley,54,Bangalore,UPI,492466,2025-07-07,ATM Machine,22.21,Safe,332169,556,6,Yes
+100293,9141,Scott Huffman,33,Indore,UPI,292082,2025-04-15,Tablet,28.67,Safe,33296,415,9,Yes
+100294,3212,Joshua Tucker,51,Bangalore,UPI,336700,2025-11-13,Mobile,3.31,Safe,958318,674,9,Yes
+100295,7364,Stephanie Chapman,61,Hyderabad,UPI,270535,2025-09-12,Laptop,77.19,Safe,355965,589,5,Yes
+100296,7458,Dawn Erickson,19,Bangalore,Net Banking,238786,2025-12-20,ATM Machine,52.45,Safe,598456,847,4,Yes
+100297,1226,Donald Cardenas,27,Hyderabad,Online,327811,2025-05-29,Mobile,49.78,Safe,867408,681,7,Yes
+100298,1436,Brian Schultz,55,Bangalore,UPI,475686,2025-11-22,Mobile,97.84,Safe,707059,590,2,Yes
+100299,5943,Lauren Allen,21,Pune,Card Swipe,288743,2025-03-14,Laptop,12.58,Safe,437543,689,8,No
+100300,1599,Jose Jordan,61,Delhi,Net Banking,418116,2025-02-17,Laptop,39.66,Safe,762316,605,1,Yes
+100301,1478,Anthony Baird,58,Delhi,ATM,116637,2025-01-09,Mobile,44.17,Safe,389016,650,10,No
+100302,7603,Donald Raymond,43,Pune,Net Banking,245893,2025-05-14,Tablet,84.93,Fraud,741188,718,5,No
+100303,1220,Francisco Solomon,49,Bangalore,Card Swipe,476113,2025-04-24,Tablet,72.51,Fraud,383917,304,8,No
+100304,5787,Donna Johnson,39,Hyderabad,Card Swipe,353071,2025-05-29,Laptop,90.39,Safe,190318,380,4,No
+100305,6139,John Parks,29,Bangalore,Net Banking,276501,2025-07-26,ATM Machine,65.68,Safe,614429,536,9,No
+100306,1189,Amber Long DDS,24,Pune,Online,232375,2025-01-09,Tablet,14.63,Safe,465890,345,3,Yes
+100307,1294,Jose Howard,31,Bangalore,Card Swipe,169376,2025-01-07,Laptop,91.99,Safe,177735,877,1,No
+100308,1874,Steven Joseph,31,Bangalore,UPI,53998,2025-12-19,Laptop,90.17,Safe,976698,355,10,Yes
+100309,7860,Mr. Matthew Munoz,22,Indore,Card Swipe,161191,2025-03-23,Mobile,71.04,Fraud,780060,588,1,Yes
+100310,7739,Barbara Anderson,58,Bangalore,Net Banking,468864,2025-03-14,Tablet,39.48,Safe,946440,815,6,Yes
+100311,4315,Carlos Fields,33,Mumbai,Net Banking,89494,2025-02-24,Laptop,48.49,Safe,368354,588,3,No
+100312,8885,Joshua French,39,Indore,Online,86898,2025-04-19,Mobile,85.14,Safe,331361,313,6,Yes
+100313,8094,Colleen Morrison,68,Hyderabad,Net Banking,396309,2025-05-27,ATM Machine,38.75,Safe,844494,780,1,No
+100314,6888,Joseph Brown,57,Hyderabad,ATM,91425,2025-12-30,Mobile,53.4,Safe,573477,656,9,No
+100315,6972,Rebecca Warner,29,Indore,UPI,443938,2025-03-06,Tablet,51.14,Safe,348652,678,2,Yes
+100316,9653,Timothy Acosta,23,Indore,UPI,382384,2025-10-31,Tablet,15.56,Safe,968497,765,7,No
+100317,2711,Jordan Barnett,21,Pune,ATM,238882,2025-07-19,Mobile,96.18,Safe,580971,658,7,Yes
+100318,2846,Maria Lee,57,Hyderabad,Net Banking,210619,2025-04-25,Tablet,90.73,Safe,804998,647,1,No
+100319,5735,Crystal Brown,64,Bangalore,Online,239475,2025-11-18,Mobile,83.27,Fraud,529890,838,9,No
+100320,4234,Thomas Soto,39,Pune,Net Banking,461256,2025-10-25,Mobile,32.19,Safe,279495,772,5,No
+100321,9166,Harold Wilson,52,Delhi,Online,160564,2025-06-21,ATM Machine,76.66,Fraud,544976,594,6,No
+100322,2623,Lindsay Torres,23,Bangalore,Card Swipe,4964,2025-12-15,Laptop,89.83,Safe,847963,356,7,Yes
+100323,7940,Kerry Escobar,45,Delhi,UPI,18482,2025-12-08,Mobile,24.15,Safe,392059,500,7,No
+100324,6007,Cynthia Curry,39,Bangalore,Online,34561,2025-03-16,Tablet,93.71,Safe,527024,509,4,Yes
+100325,9803,Taylor Duncan,73,Pune,Online,407648,2025-01-18,Laptop,71.16,Safe,464051,338,3,No
+100326,2314,William Lambert,62,Pune,Online,208544,2025-03-30,Tablet,51.26,Safe,318053,456,6,No
+100327,8632,Sara Cruz,67,Delhi,Card Swipe,254120,2025-06-01,ATM Machine,80.4,Safe,634791,572,6,No
+100328,3645,Jean Thomas,65,Mumbai,Online,333742,2025-09-27,Laptop,97.07,Safe,492651,845,5,No
+100329,8512,Eric Singh,70,Hyderabad,ATM,206761,2025-02-07,Mobile,76.74,Fraud,186142,889,2,No
+100330,2107,Shannon Miller,19,Bangalore,Online,464579,2025-05-04,Mobile,71.86,Safe,68928,468,3,Yes
+100331,3221,Erik Ho,72,Bangalore,Online,437861,2025-04-12,ATM Machine,36.73,Safe,15949,710,3,No
+100332,2074,Sharon Norris,35,Delhi,ATM,266056,2025-10-25,Tablet,98.75,Safe,129939,389,4,Yes
+100333,9892,Matthew Strong,35,Indore,Net Banking,367990,2025-11-08,Laptop,25.07,Safe,922469,514,8,No
+100334,7446,Dustin Hughes,24,Delhi,Net Banking,135333,2025-05-05,ATM Machine,39.27,Safe,477478,529,4,No
+100335,7516,Ethan Jones,28,Mumbai,Net Banking,98737,2025-07-16,Laptop,95.0,Safe,682826,883,9,No
+100336,6006,Meghan Johnson,49,Indore,Online,490231,2025-01-19,Laptop,63.2,Safe,221984,467,6,No
+100337,2127,David Robles,59,Hyderabad,ATM,253643,2025-07-01,Laptop,95.65,Fraud,574740,891,4,No
+100338,2738,Lauren Sanchez,57,Delhi,ATM,273473,2025-02-17,Tablet,54.2,Safe,56559,407,8,Yes
+100339,9609,Christopher Taylor,39,Hyderabad,Card Swipe,37413,2025-08-29,Laptop,14.35,Safe,763088,773,7,Yes
+100340,1805,Linda Hunt,28,Mumbai,UPI,113844,2025-01-14,Mobile,96.58,Fraud,841064,668,2,Yes
+100341,4245,Melissa Travis,66,Indore,Online,330124,2025-06-30,Mobile,92.74,Fraud,256344,487,5,No
+100342,4484,Jerry Hahn,59,Bangalore,UPI,400812,2025-03-23,ATM Machine,82.99,Safe,272696,736,8,Yes
+100343,5168,Patricia Peterson,58,Bangalore,Card Swipe,348930,2025-04-30,ATM Machine,93.25,Safe,941386,380,3,No
+100344,9227,Matthew Ryan,64,Pune,ATM,346131,2025-09-04,Tablet,46.25,Safe,179428,671,9,Yes
+100345,8075,Brian Rocha,72,Bangalore,Online,18747,2025-08-02,Mobile,79.54,Safe,518513,794,1,No
+100346,5871,Tracy Arnold DVM,28,Delhi,Card Swipe,444107,2025-07-15,ATM Machine,58.96,Safe,301286,637,7,No
+100347,4826,Courtney Parker,20,Indore,Card Swipe,248731,2025-01-28,Tablet,58.42,Safe,119291,341,7,Yes
+100348,4280,Carmen Jones,30,Hyderabad,Net Banking,364679,2025-07-11,Tablet,87.07,Fraud,400858,640,2,Yes
+100349,9962,Jason Bautista,41,Pune,Net Banking,208798,2025-07-25,ATM Machine,55.67,Safe,303835,795,9,No
+100350,7280,Jessica Henderson,45,Bangalore,Card Swipe,348696,2025-01-31,Laptop,61.44,Safe,624780,364,9,Yes
+100351,6634,Patrick Booth,62,Hyderabad,Online,208692,2025-09-04,ATM Machine,5.73,Safe,742339,776,8,Yes
+100352,9551,Kelly Patel,57,Indore,UPI,163586,2025-05-15,Mobile,71.28,Safe,314093,897,7,Yes
+100353,6165,Jacob Anderson,51,Pune,Online,202475,2025-11-20,Mobile,46.81,Safe,269503,329,7,Yes
+100354,1115,Brandi Doyle,40,Mumbai,UPI,341494,2025-12-21,Tablet,41.75,Safe,401657,808,10,Yes
+100355,7458,Lauren Thompson,22,Mumbai,Card Swipe,241670,2025-11-17,Mobile,31.09,Safe,188184,833,8,Yes
+100356,7916,Pamela Carr,59,Hyderabad,UPI,208128,2025-05-19,Tablet,1.78,Safe,289567,383,6,Yes
+100357,2377,Michelle Cline,50,Mumbai,Net Banking,415160,2025-06-28,Laptop,88.33,Safe,910555,753,9,Yes
+100358,6508,Nancy Wright,46,Pune,UPI,81396,2025-08-20,Laptop,49.07,Safe,497374,766,9,No
+100359,5569,James Rush,75,Pune,Online,202887,2025-09-07,ATM Machine,32.79,Safe,835200,470,5,Yes
+100360,2879,Derrick Warren,57,Pune,UPI,258239,2025-10-23,Tablet,16.15,Safe,537386,781,1,Yes
+100361,2412,Andrea Nelson,20,Bangalore,UPI,72130,2025-10-28,ATM Machine,14.79,Safe,969074,790,8,No
+100362,6387,Karen Jimenez,36,Delhi,ATM,100939,2025-09-26,Mobile,45.33,Safe,395641,722,5,Yes
+100363,6190,Lisa Davenport,65,Delhi,UPI,320182,2025-11-30,Mobile,51.6,Safe,798148,617,6,Yes
+100364,7700,Javier Becker,45,Hyderabad,Card Swipe,184024,2025-07-22,Laptop,2.88,Safe,451865,600,8,No
+100365,1352,Edward Arnold,36,Bangalore,ATM,374248,2025-02-15,Laptop,98.06,Fraud,131019,471,6,Yes
+100366,5201,Thomas Mccann,67,Delhi,Card Swipe,429935,2025-08-27,Tablet,55.28,Safe,721130,684,10,No
+100367,8584,Christopher Savage,63,Mumbai,Net Banking,336445,2025-05-09,Tablet,12.62,Safe,975001,755,1,No
+100368,5340,Christopher Clark,57,Pune,UPI,442123,2025-11-02,Laptop,94.92,Safe,934122,363,10,No
+100369,3731,John Rivas,49,Mumbai,UPI,262157,2025-01-02,Mobile,60.3,Safe,826731,566,3,Yes
+100370,1138,Allison Robinson,37,Pune,Online,461937,2025-12-15,Tablet,54.75,Safe,28760,488,2,No
+100371,3465,Elizabeth Rogers,24,Bangalore,Online,206913,2025-05-01,Mobile,8.33,Safe,707429,535,6,No
+100372,4544,Peter Shannon,60,Delhi,Card Swipe,427142,2025-03-20,ATM Machine,54.71,Safe,620008,447,9,Yes
+100373,2465,Christopher Lynch,68,Mumbai,Card Swipe,142430,2025-07-09,Mobile,81.62,Safe,467953,593,7,No
+100374,8605,Jennifer Simpson,50,Mumbai,Online,232550,2025-04-16,Laptop,37.1,Safe,404198,773,4,No
+100375,7617,Anne Torres,73,Hyderabad,UPI,455378,2025-06-11,ATM Machine,76.62,Safe,354027,463,6,Yes
+100376,3418,Joseph Jones,56,Pune,Card Swipe,288036,2025-03-18,Mobile,25.08,Safe,718431,360,4,No
+100377,1155,Taylor Sanchez,41,Bangalore,ATM,4951,2025-09-23,Mobile,28.41,Safe,551788,302,7,Yes
+100378,2552,Jennifer Hernandez,37,Delhi,Net Banking,398981,2025-12-16,Tablet,30.9,Safe,630764,493,4,No
+100379,2375,Sarah Wu,39,Indore,Online,485411,2025-01-07,Tablet,90.49,Safe,714210,321,1,No
+100380,1011,Shannon Dickerson,37,Mumbai,Net Banking,443405,2025-07-02,ATM Machine,86.01,Safe,219767,638,6,No
+100381,5638,Susan Grant,65,Bangalore,Net Banking,179781,2025-09-07,Tablet,50.51,Safe,100900,305,9,No
+100382,1737,Danielle Lee,42,Pune,Online,305403,2025-03-20,Laptop,92.33,Safe,549462,705,10,No
+100383,6752,Danielle Jackson,32,Delhi,Card Swipe,137687,2025-01-11,Tablet,58.27,Safe,621267,438,7,No
+100384,7358,Jason Baker,22,Pune,ATM,331192,2025-04-20,Mobile,78.18,Safe,990911,818,10,No
+100385,2153,Jamie James,28,Hyderabad,ATM,280102,2025-03-14,ATM Machine,21.69,Safe,528909,704,7,Yes
+100386,2556,Jeffery Jones,41,Mumbai,Net Banking,64660,2025-08-20,Tablet,27.73,Safe,694336,784,7,No
+100387,5800,Makayla Ross,38,Mumbai,ATM,18976,2025-12-21,Tablet,77.41,Safe,581325,738,3,Yes
+100388,8356,Brian Evans,31,Hyderabad,Online,43125,2025-01-18,Laptop,65.99,Safe,724024,439,5,Yes
+100389,1032,Kimberly Shea,57,Mumbai,Online,56172,2025-06-18,ATM Machine,74.34,Safe,547869,588,8,No
+100390,9911,Valerie Jimenez,60,Pune,ATM,338236,2025-06-15,Tablet,93.03,Safe,295352,599,4,Yes
+100391,5518,Eugene White,30,Mumbai,Card Swipe,328668,2025-12-04,Mobile,98.57,Fraud,571835,495,5,Yes
+100392,5958,Francisco Reynolds,42,Indore,ATM,486466,2025-12-17,Mobile,85.75,Safe,231362,343,3,No
+100393,7732,Jean Jordan,72,Pune,Online,377451,2025-08-09,Mobile,80.48,Fraud,36301,423,8,No
+100394,4718,Abigail Jackson,71,Indore,UPI,376001,2025-10-13,Tablet,68.67,Safe,757113,854,6,Yes
+100395,1880,Angie Lopez,48,Indore,Card Swipe,187828,2025-03-15,Laptop,81.5,Safe,155978,364,6,No
+100396,4081,Tamara Harrison,53,Hyderabad,Net Banking,133445,2025-02-03,ATM Machine,71.74,Safe,250049,713,7,No
+100397,5772,Heidi Alexander,46,Indore,Net Banking,4420,2025-04-07,Mobile,8.04,Safe,654897,659,8,Yes
+100398,3618,Sharon Lang,59,Delhi,Net Banking,357800,2025-10-08,Tablet,88.16,Safe,672787,615,3,Yes
+100399,5055,Elizabeth Thompson,38,Mumbai,UPI,244123,2025-06-15,Laptop,86.17,Safe,551486,859,5,No
+100400,6199,Dylan Martin,66,Bangalore,Online,102671,2025-06-25,Laptop,90.07,Safe,757959,436,9,Yes
+100401,2052,Brian Frye,46,Mumbai,Card Swipe,178851,2025-03-14,Tablet,88.49,Fraud,129619,335,5,No
+100402,1447,Christopher Chaney,24,Mumbai,ATM,488192,2025-09-23,Mobile,55.61,Safe,932950,772,1,No
+100403,2363,Justin Watson,54,Mumbai,UPI,260478,2025-06-10,Mobile,49.37,Safe,648181,631,8,Yes
+100404,3947,Jade Mendoza,30,Indore,ATM,18182,2025-09-16,Mobile,12.74,Safe,17576,338,7,Yes
+100405,6427,Jacob Knapp,68,Mumbai,Online,264721,2025-06-30,ATM Machine,8.96,Safe,408514,406,7,No
+100406,3656,Michael Jackson,65,Delhi,Online,481861,2025-01-12,Laptop,10.33,Safe,772139,325,5,No
+100407,7218,Cynthia Clark,32,Indore,Card Swipe,28671,2025-05-09,ATM Machine,64.57,Safe,530808,701,8,Yes
+100408,2193,Ashley Wright,68,Delhi,Net Banking,393875,2025-09-06,Tablet,20.83,Safe,389235,613,4,No
+100409,5093,Martha Turner,54,Delhi,ATM,175950,2025-12-31,ATM Machine,85.76,Fraud,806119,445,2,Yes
+100410,2649,James Schwartz,35,Pune,Card Swipe,489297,2025-11-03,Laptop,14.59,Safe,997164,407,8,Yes
+100411,4191,Regina Farmer,51,Bangalore,Card Swipe,19213,2025-08-21,ATM Machine,66.89,Safe,484699,834,10,Yes
+100412,2606,Jennifer Patterson,42,Indore,Card Swipe,101743,2025-12-28,Mobile,22.8,Safe,88498,431,9,No
+100413,4963,Kayla Vasquez,58,Indore,Net Banking,160091,2025-06-09,ATM Machine,35.65,Safe,758730,653,5,No
+100414,8708,Melissa Crosby,48,Pune,Net Banking,9013,2025-09-14,Tablet,69.32,Safe,372903,310,3,No
+100415,3767,Jose Mathews,22,Bangalore,ATM,103399,2025-07-28,Tablet,9.47,Safe,601954,876,8,Yes
+100416,3424,Alicia Diaz,50,Pune,Online,389651,2025-11-06,ATM Machine,9.04,Safe,521444,443,8,No
+100417,7297,Jesse Curtis,36,Bangalore,Net Banking,61290,2025-10-13,Mobile,7.47,Safe,98697,677,4,No
+100418,5946,Erin Schmidt,21,Bangalore,Card Swipe,64573,2025-03-29,Laptop,25.04,Safe,818391,535,4,Yes
+100419,3495,Gabriella Munoz,59,Mumbai,UPI,361219,2025-01-07,ATM Machine,72.53,Safe,69588,655,5,No
+100420,7505,Joshua Bryant,39,Delhi,ATM,283621,2025-05-08,Mobile,39.13,Safe,328963,466,7,No
+100421,3811,Anthony Price,69,Delhi,Online,129528,2025-01-15,Mobile,81.87,Safe,377538,300,10,Yes
+100422,6872,Ms. Holly Miller,41,Mumbai,ATM,446587,2025-06-05,ATM Machine,4.97,Safe,760554,321,1,Yes
+100423,7831,Vernon Rios,57,Pune,Net Banking,370505,2025-08-03,ATM Machine,58.13,Safe,82300,635,4,Yes
+100424,4443,Melissa Farmer,59,Bangalore,ATM,448560,2025-04-20,Laptop,9.84,Safe,588620,892,7,No
+100425,9544,Hannah Chapman,18,Mumbai,ATM,70561,2025-09-01,Mobile,72.4,Safe,983773,747,6,Yes
+100426,3772,David Harris,22,Indore,Card Swipe,214232,2025-10-02,Mobile,1.07,Safe,914498,602,9,Yes
+100427,4076,Ricardo Silva,39,Indore,UPI,131958,2025-04-06,Laptop,26.35,Safe,780861,426,10,Yes
+100428,6515,Samantha Perez,61,Pune,Card Swipe,369298,2025-03-23,ATM Machine,54.43,Safe,744059,374,3,No
+100429,2123,Jeremy Gardner,42,Delhi,Net Banking,305836,2025-07-08,ATM Machine,3.85,Safe,205169,344,3,No
+100430,5518,Mr. Stephen Jones,25,Hyderabad,Card Swipe,306393,2025-10-19,Tablet,55.11,Safe,158303,556,4,Yes
+100431,6841,Jose Russell,41,Bangalore,Net Banking,480038,2025-10-26,Laptop,76.98,Fraud,716649,312,10,No
+100432,6985,Steven Howell,75,Delhi,Card Swipe,177170,2025-04-17,ATM Machine,21.14,Safe,253352,677,9,No
+100433,6901,Jeffrey Koch,40,Indore,UPI,108398,2025-09-10,Laptop,69.22,Safe,857956,899,4,No
+100434,5221,Jonathan Bennett,63,Hyderabad,UPI,439349,2025-03-13,Mobile,91.56,Safe,408064,498,8,Yes
+100435,7150,Bryan Jones,72,Delhi,UPI,199025,2025-01-06,Mobile,39.85,Safe,834324,799,4,Yes
+100436,4082,Matthew Rojas,38,Mumbai,Net Banking,105350,2025-10-18,Laptop,36.67,Safe,501419,704,6,Yes
+100437,4790,Garrett Green,34,Mumbai,Online,36324,2025-12-26,Laptop,57.29,Safe,308849,469,8,No
+100438,9905,Phillip Burns,44,Bangalore,UPI,331977,2025-10-04,Laptop,27.36,Safe,300610,615,3,No
+100439,1920,Joanne Bates,41,Delhi,UPI,251554,2025-10-05,Tablet,1.04,Safe,42194,564,6,Yes
+100440,1192,Jeffrey Jackson,30,Delhi,Net Banking,454902,2025-11-19,Tablet,6.13,Safe,390997,555,8,Yes
+100441,8128,Amy Fields,30,Hyderabad,UPI,467546,2025-02-23,ATM Machine,11.14,Safe,627288,541,8,Yes
+100442,8720,Zachary Dennis,32,Delhi,Online,431118,2025-05-21,Laptop,10.96,Safe,608884,689,4,No
+100443,1070,Oscar Armstrong,58,Hyderabad,ATM,401429,2025-05-27,Tablet,6.51,Safe,744072,853,7,No
+100444,8359,Gary Johnson,19,Delhi,Online,179173,2025-01-06,Mobile,90.56,Fraud,891023,834,6,No
+100445,2132,Micheal Watts Jr.,19,Bangalore,Net Banking,343719,2025-06-04,Laptop,25.39,Safe,60105,803,3,No
+100446,4731,Tara Bush,40,Bangalore,Online,467403,2025-09-27,Mobile,3.99,Safe,589817,479,2,Yes
+100447,7265,Melissa Ferguson,71,Pune,ATM,469752,2025-11-24,ATM Machine,19.41,Safe,514615,378,6,Yes
+100448,3795,Caroline Garza,23,Hyderabad,Net Banking,107606,2025-09-09,Tablet,92.59,Safe,884384,595,4,Yes
+100449,6125,Evan Mullins,56,Mumbai,Online,40079,2025-04-29,ATM Machine,98.84,Safe,737082,622,7,Yes
+100450,1521,Seth Avery,67,Bangalore,UPI,127386,2025-02-12,ATM Machine,62.44,Safe,940275,333,9,No
+100451,5762,Phillip Cooke,24,Mumbai,UPI,375380,2025-09-12,Mobile,79.36,Fraud,636666,766,1,Yes
+100452,3830,James Hardin,49,Pune,Net Banking,479629,2025-11-07,Laptop,75.33,Safe,23978,658,3,No
+100453,9841,Dawn Peterson,52,Hyderabad,UPI,308877,2025-09-07,Laptop,48.13,Safe,401270,438,10,No
+100454,9781,Sarah George,34,Mumbai,ATM,149844,2025-06-18,Tablet,90.11,Fraud,383659,446,8,Yes
+100455,4594,Albert Russo,53,Indore,Online,464050,2025-10-28,Tablet,48.76,Safe,939573,361,9,Yes
+100456,5090,Gina Smith,35,Indore,Card Swipe,356148,2025-11-04,Laptop,72.97,Fraud,969368,783,1,Yes
+100457,6823,Kevin Armstrong,69,Pune,UPI,462594,2025-12-11,Mobile,62.12,Safe,220258,627,9,Yes
+100458,4306,David Ramos,43,Delhi,Net Banking,420560,2025-10-21,Laptop,32.07,Safe,997551,315,7,No
+100459,9932,Joanna Campbell,44,Hyderabad,Card Swipe,281105,2025-10-18,Laptop,38.7,Safe,119864,649,6,Yes
+100460,3213,John Norman,51,Hyderabad,Online,412251,2025-07-23,Laptop,31.55,Safe,499023,497,4,No
+100461,7902,Kayla Fernandez,42,Indore,Net Banking,55596,2025-06-12,Mobile,37.03,Safe,358484,626,3,Yes
+100462,3250,Andrew Warner,46,Hyderabad,UPI,471562,2025-02-23,Mobile,74.42,Fraud,124937,345,9,Yes
+100463,7895,Mark Shah,25,Bangalore,Net Banking,300566,2025-09-13,Laptop,89.94,Safe,446972,358,7,Yes
+100464,2792,Ashley Brown,74,Mumbai,UPI,68698,2025-03-13,Laptop,18.58,Safe,293490,717,9,Yes
+100465,6319,Donald Potter,19,Delhi,Card Swipe,85475,2025-12-21,Tablet,93.2,Safe,270954,369,9,Yes
+100466,9347,Johnathan Richardson,48,Bangalore,UPI,443102,2025-06-29,Tablet,10.34,Safe,952093,850,2,No
+100467,5501,Lauren Lloyd,33,Pune,Card Swipe,348968,2025-02-15,Laptop,92.54,Safe,965008,385,2,Yes
+100468,4694,Steven Williams,56,Delhi,ATM,445505,2025-08-24,Tablet,32.76,Safe,696951,447,2,Yes
+100469,2910,Alison Woods,28,Indore,Net Banking,233963,2025-04-15,ATM Machine,87.03,Fraud,469233,768,3,Yes
+100470,1992,Stacey Guzman,27,Delhi,UPI,354482,2025-06-27,Tablet,55.14,Safe,47336,414,8,No
+100471,4469,Thomas Jones,35,Delhi,UPI,20560,2025-01-17,Laptop,31.78,Safe,497116,434,9,Yes
+100472,8187,Charles Hester,22,Mumbai,ATM,360611,2025-03-29,Mobile,27.15,Safe,182456,588,9,Yes
+100473,9050,Louis Flores,33,Hyderabad,UPI,157273,2025-10-13,ATM Machine,68.14,Safe,986210,521,1,No
+100474,3889,Cheryl Pena,45,Bangalore,UPI,258211,2025-12-08,Mobile,85.29,Safe,444234,686,5,No
+100475,1856,William Bush,73,Bangalore,Net Banking,152578,2025-10-05,Laptop,64.32,Safe,328692,609,6,Yes
+100476,7284,Todd Gonzales,71,Indore,UPI,77306,2025-01-17,Laptop,79.32,Safe,322743,510,1,Yes
+100477,9777,Alejandro Mendoza,27,Hyderabad,Online,43803,2025-12-15,ATM Machine,3.53,Safe,116838,856,7,Yes
+100478,7259,Pamela Howard,37,Delhi,Net Banking,290287,2025-05-13,ATM Machine,32.88,Safe,520616,444,1,Yes
+100479,4651,James Morrison,70,Delhi,UPI,356503,2025-01-30,Laptop,3.27,Safe,690952,325,4,No
+100480,4489,Jennifer Carson,27,Hyderabad,Card Swipe,242860,2025-03-27,Laptop,1.7,Safe,82716,566,3,Yes
+100481,1421,Nancy Davis DDS,22,Bangalore,UPI,266944,2025-05-09,Tablet,7.81,Safe,115053,363,4,Yes
+100482,4204,Jeanne Howard,75,Pune,UPI,343586,2025-07-19,Laptop,49.0,Safe,214161,544,2,Yes
+100483,1025,Kevin Moore,19,Mumbai,UPI,401304,2025-02-20,Mobile,52.17,Safe,339552,480,5,Yes
+100484,4317,Jessica Friedman,21,Bangalore,Card Swipe,389410,2025-08-27,ATM Machine,83.28,Safe,310615,354,6,No
+100485,1208,Alyssa Garcia,56,Bangalore,UPI,307825,2025-05-04,ATM Machine,76.41,Fraud,443716,682,5,Yes
+100486,4455,Suzanne Herrera,51,Pune,ATM,263903,2025-10-28,ATM Machine,5.77,Safe,19794,663,9,No
+100487,3319,Michael Hicks,57,Delhi,ATM,199119,2025-01-08,Tablet,57.15,Safe,84095,602,2,No
+100488,1769,Andrew Cardenas,39,Mumbai,Online,308635,2025-02-03,Laptop,93.71,Fraud,999784,648,2,Yes
+100489,1538,Angela Lee,36,Delhi,Card Swipe,189116,2025-09-18,Laptop,94.86,Safe,780791,512,9,No
+100490,7506,Connie Martin,65,Hyderabad,Card Swipe,167092,2025-11-04,Tablet,40.64,Safe,289929,772,6,No
+100491,2604,Gloria Murray,27,Mumbai,UPI,82463,2025-08-09,Mobile,79.51,Safe,172061,603,5,Yes
+100492,2343,Sarah Smith,31,Bangalore,Online,305413,2025-08-29,Mobile,93.42,Safe,102532,359,10,Yes
+100493,4814,Kristine Woods,71,Indore,Net Banking,60506,2025-12-29,ATM Machine,27.42,Safe,543490,437,4,No
+100494,5272,Alexandra Williams,54,Pune,Card Swipe,366793,2025-11-06,Laptop,2.68,Safe,743231,611,4,Yes
+100495,3213,Paula Robinson,49,Pune,Online,152703,2025-02-11,Laptop,54.22,Safe,999179,784,7,No
+100496,9701,Troy Hill,44,Pune,Net Banking,437593,2025-06-18,Laptop,72.37,Safe,647978,629,4,No
+100497,1649,Heather Thompson,70,Bangalore,UPI,408590,2025-12-15,Laptop,91.76,Safe,72714,765,8,Yes
+100498,2158,Katherine Murray,60,Pune,Online,107365,2025-09-08,Mobile,38.97,Safe,818703,637,8,Yes
+100499,5982,Kelly Davis,26,Mumbai,Net Banking,418778,2025-03-06,Mobile,23.34,Safe,116064,741,2,Yes
+100500,7562,Russell Roman,31,Indore,Card Swipe,163316,2025-07-20,ATM Machine,91.28,Safe,730069,755,7,Yes
+100501,9757,Maria Johnson,65,Delhi,ATM,216037,2025-10-31,Laptop,96.34,Fraud,776985,874,5,Yes
+100502,7508,Joshua Ellis,60,Pune,Net Banking,147538,2025-12-18,Mobile,98.17,Safe,64065,868,9,Yes
+100503,7209,Parker Castillo,67,Mumbai,Online,41103,2025-04-22,Tablet,51.72,Safe,270102,632,2,No
+100504,1640,Sharon Whitehead,57,Bangalore,ATM,293667,2025-06-18,Laptop,68.99,Safe,880474,343,5,Yes
+100505,9196,Richard Rose,36,Bangalore,Net Banking,381614,2025-01-07,ATM Machine,1.98,Safe,248827,377,5,No
+100506,9366,Brenda Martin,58,Indore,Net Banking,262860,2025-03-13,ATM Machine,93.13,Safe,289858,558,10,No
+100507,1072,Lori Reynolds,55,Bangalore,Online,225659,2025-08-27,ATM Machine,72.72,Fraud,342199,431,8,No
+100508,9190,Abigail Mcknight,75,Pune,ATM,203545,2025-04-26,Laptop,68.02,Safe,807040,445,2,No
+100509,7216,Charles Rodriguez,59,Hyderabad,ATM,210949,2025-09-27,ATM Machine,14.13,Safe,459986,433,9,Yes
+100510,8796,Joshua Brooks,24,Hyderabad,UPI,198862,2025-05-28,Mobile,87.12,Fraud,743313,878,4,Yes
+100511,7501,Anthony Mercado MD,59,Bangalore,Online,98802,2025-11-15,Laptop,3.32,Safe,302563,806,4,No
+100512,6157,Emily Bailey,25,Mumbai,Online,150171,2025-07-23,Laptop,22.25,Safe,917063,670,10,Yes
+100513,9450,Gina Juarez,35,Delhi,Card Swipe,222825,2025-12-09,Laptop,73.19,Safe,803630,817,1,Yes
+100514,5491,Christopher Rios,74,Indore,UPI,132254,2025-05-15,Mobile,11.0,Safe,122211,425,3,No
+100515,1691,Laura Estes,28,Delhi,UPI,156314,2025-01-10,Mobile,56.27,Safe,897795,865,5,Yes
+100516,6075,Bridget Cook,45,Mumbai,ATM,432671,2025-07-13,Tablet,64.3,Safe,754040,484,10,Yes
+100517,8953,Teresa Bell,29,Bangalore,ATM,368805,2025-07-26,Laptop,76.36,Safe,21285,671,2,Yes
+100518,7901,William Robbins,64,Pune,Net Banking,183520,2025-02-09,ATM Machine,2.21,Safe,829523,494,6,No
+100519,9009,William Newton,67,Bangalore,Online,193315,2025-03-09,Laptop,26.5,Safe,505671,786,7,No
+100520,2863,Richard Walsh,66,Hyderabad,Card Swipe,420286,2025-02-22,ATM Machine,42.15,Safe,261569,480,1,No
+100521,8309,Michael Ramirez,50,Hyderabad,Card Swipe,11623,2025-04-07,Tablet,11.5,Safe,356933,557,2,Yes
+100522,5001,Amy Taylor,48,Bangalore,Net Banking,185644,2025-08-16,Tablet,28.69,Safe,17203,334,1,No
+100523,7980,Juan Bradley,24,Indore,Net Banking,246384,2025-06-25,Laptop,72.77,Fraud,77943,398,6,No
+100524,7808,Tammie Cameron,32,Indore,Online,54873,2025-05-13,Mobile,38.94,Safe,102051,640,8,No
+100525,8920,Daniel Beard,54,Hyderabad,Card Swipe,113457,2025-10-09,Mobile,99.46,Fraud,358051,507,9,No
+100526,1090,Amy Davis,73,Hyderabad,Online,79861,2025-09-22,ATM Machine,11.27,Safe,95917,896,7,Yes
+100527,8495,Jason Watts,18,Hyderabad,ATM,208177,2025-04-21,Tablet,86.72,Safe,897748,834,2,No
+100528,1885,Ray Smith,43,Delhi,Net Banking,116689,2025-09-09,ATM Machine,89.25,Safe,242536,681,2,No
+100529,2399,Makayla Perez,53,Pune,ATM,490749,2025-01-16,ATM Machine,43.58,Safe,611668,753,10,Yes
+100530,1435,Shawn Simpson,48,Mumbai,ATM,340658,2025-06-17,Mobile,89.39,Safe,321231,407,5,No
+100531,4468,Raymond Craig,51,Pune,ATM,396358,2025-09-19,Laptop,30.86,Safe,344690,784,6,Yes
+100532,7659,Jessica Dean,71,Indore,Online,63116,2025-09-27,ATM Machine,42.01,Safe,829025,321,2,No
+100533,9539,Kent Scott,19,Delhi,Net Banking,6445,2025-08-04,Mobile,71.97,Safe,905603,866,7,No
+100534,8615,Richard Carter,23,Bangalore,Net Banking,353179,2025-08-12,Laptop,88.65,Safe,162247,578,2,Yes
+100535,9413,Haley Mitchell,59,Delhi,ATM,439419,2025-05-30,Mobile,91.78,Fraud,181090,310,6,No
+100536,9673,Kenneth Smith,47,Indore,UPI,395403,2025-12-04,Laptop,38.35,Safe,617556,359,10,No
+100537,5243,Michael Hernandez,54,Bangalore,UPI,410678,2025-07-18,Laptop,28.43,Safe,393291,383,1,No
+100538,1365,Rita Farmer,35,Pune,UPI,204954,2025-06-21,Laptop,23.88,Safe,143142,667,2,No
+100539,2972,Joel Valencia,26,Mumbai,ATM,150828,2025-02-19,Mobile,66.1,Safe,772973,518,3,Yes
+100540,1038,Jessica Long,61,Mumbai,Net Banking,206084,2025-09-05,ATM Machine,85.17,Fraud,845910,822,9,Yes
+100541,6563,Daniel Norman,42,Mumbai,Card Swipe,135023,2025-08-09,Mobile,63.81,Safe,817780,419,2,Yes
+100542,5223,Angela Mosley,24,Pune,UPI,279961,2025-07-19,Mobile,96.02,Safe,922179,670,2,No
+100543,8223,Brandon Ortega,22,Hyderabad,Card Swipe,482370,2025-05-29,ATM Machine,3.61,Safe,795663,560,1,No
+100544,9203,Patricia Day,53,Pune,ATM,296018,2025-02-03,Tablet,43.92,Safe,643940,792,6,No
+100545,6419,Amanda Rivera,49,Indore,Online,323811,2025-01-20,Tablet,10.1,Safe,740575,738,7,No
+100546,3392,Tamara Morris,35,Mumbai,Card Swipe,205627,2025-05-03,Mobile,12.51,Safe,217749,802,10,No
+100547,5085,Lori Trujillo,69,Pune,Online,200954,2025-08-12,Laptop,59.66,Safe,66120,716,6,No
+100548,7384,Cindy Farmer,25,Bangalore,Net Banking,243954,2025-04-28,Tablet,38.35,Safe,704463,307,9,Yes
+100549,7666,Jaime Ramirez,55,Delhi,Card Swipe,216231,2025-03-17,Tablet,13.86,Safe,256639,698,9,No
+100550,7358,Joshua Jacobs,26,Mumbai,Card Swipe,104543,2025-04-02,Mobile,63.71,Safe,981199,700,1,Yes
+100551,3836,Katherine Ward,58,Delhi,Net Banking,45650,2025-12-11,Tablet,5.85,Safe,764947,618,5,Yes
+100552,9319,Bonnie Wyatt,61,Mumbai,Card Swipe,198137,2025-03-30,Tablet,97.35,Safe,549274,358,10,Yes
+100553,1309,Amy Parks,18,Bangalore,Online,419136,2025-11-03,Tablet,86.77,Safe,14342,413,9,No
+100554,8635,Julia Taylor,53,Mumbai,UPI,112267,2025-05-04,Laptop,80.06,Safe,781563,644,3,No
+100555,6634,Kevin Wallace,66,Indore,UPI,321195,2025-09-07,Mobile,70.51,Fraud,132339,435,4,Yes
+100556,9115,Timothy Fields,44,Bangalore,UPI,2122,2025-05-05,Tablet,77.7,Safe,614481,381,1,No
+100557,4788,Carrie Miranda DDS,64,Hyderabad,UPI,442944,2025-01-02,Tablet,16.59,Safe,766324,517,6,Yes
+100558,5002,Bradley Potter,59,Pune,Card Swipe,144243,2025-05-06,Laptop,39.78,Safe,973889,591,4,Yes
+100559,7330,Michael Sanchez,29,Mumbai,Card Swipe,303654,2025-04-23,Tablet,48.64,Safe,10950,850,4,Yes
+100560,2129,Jennifer Watson,45,Indore,Net Banking,27753,2025-08-23,ATM Machine,32.07,Safe,552806,449,1,Yes
+100561,7232,Thomas Brown,42,Indore,ATM,237183,2025-10-27,Mobile,71.0,Safe,841091,444,3,No
+100562,1125,James Jimenez,25,Indore,ATM,159430,2025-05-13,Mobile,86.16,Safe,99750,303,1,Yes
+100563,3015,Kimberly Houston,21,Hyderabad,Online,277214,2025-10-31,Mobile,12.11,Safe,756900,745,3,No
+100564,5879,Tina Wood,54,Hyderabad,Online,286430,2025-04-14,Tablet,88.99,Fraud,776476,556,10,No
+100565,3064,Derek Edwards,46,Pune,Net Banking,404377,2025-02-06,Mobile,57.02,Safe,679858,451,6,Yes
+100566,8211,Michael Shaw,41,Indore,Net Banking,268555,2025-08-22,Laptop,8.06,Safe,91994,878,10,No
+100567,4509,Brian Pierce,37,Hyderabad,Online,121508,2025-01-17,ATM Machine,31.53,Safe,750428,896,4,No
+100568,6776,Michaela Nicholson,75,Delhi,Card Swipe,142773,2025-01-31,Tablet,84.81,Safe,949487,476,6,No
+100569,3740,Benjamin Johnson,52,Delhi,Online,118082,2025-03-02,ATM Machine,78.89,Fraud,156509,774,1,No
+100570,2421,Brad Flores,64,Bangalore,Card Swipe,129161,2025-08-05,Laptop,85.41,Safe,47950,411,2,Yes
+100571,3979,William Howard,20,Indore,Card Swipe,226845,2025-12-14,Laptop,82.45,Fraud,295088,529,1,No
+100572,2283,Angela Hall,64,Indore,UPI,442692,2025-03-25,Mobile,46.9,Safe,904697,499,5,No
+100573,9398,Paul Stanley,61,Delhi,Online,60552,2025-12-03,Tablet,6.83,Safe,875556,701,3,Yes
+100574,7844,Kristi Waller,50,Delhi,Net Banking,414412,2025-09-14,ATM Machine,46.95,Safe,389270,366,9,No
+100575,4155,Ashley Thornton,65,Hyderabad,ATM,179329,2025-01-14,Mobile,16.03,Safe,799307,795,4,No
+100576,2419,Matthew Brooks,73,Hyderabad,UPI,285827,2025-09-30,Tablet,44.27,Safe,527754,308,9,No
+100577,4243,Kara Gonzalez,69,Pune,Card Swipe,30944,2025-09-30,Tablet,58.01,Safe,318513,504,5,Yes
+100578,9987,Kristin Green,55,Delhi,Card Swipe,149601,2025-09-11,Laptop,83.42,Fraud,622758,724,1,Yes
+100579,1327,Jasmine Johnson,43,Hyderabad,Card Swipe,117659,2025-09-10,ATM Machine,77.82,Safe,762374,878,2,No
+100580,7209,Olivia Moore,20,Bangalore,UPI,431202,2025-11-04,Tablet,57.43,Safe,273911,726,6,Yes
+100581,7091,Elizabeth Mckee,60,Mumbai,UPI,284807,2025-12-11,Laptop,6.34,Safe,911164,335,5,No
+100582,4215,Joseph Houston,35,Hyderabad,Online,415908,2025-12-26,Mobile,81.41,Safe,274108,497,3,No
+100583,7894,Stephen Powell,72,Pune,ATM,429353,2025-03-19,Tablet,75.38,Fraud,885195,855,8,No
+100584,4618,Jason Tate,43,Hyderabad,UPI,121836,2025-03-27,Laptop,74.19,Fraud,997701,580,6,No
+100585,6558,Francisco Sanchez,21,Delhi,UPI,111450,2025-08-21,ATM Machine,82.38,Safe,165596,441,4,Yes
+100586,6119,Nancy Smith,53,Pune,ATM,364525,2025-04-09,Laptop,17.02,Safe,625823,608,6,Yes
+100587,3600,Anthony Jordan,50,Indore,Card Swipe,261609,2025-02-08,ATM Machine,83.33,Safe,353762,343,3,Yes
+100588,2686,Jody Price,53,Pune,Card Swipe,476266,2025-11-13,Laptop,75.19,Fraud,200122,611,5,Yes
+100589,3890,John Allen,64,Mumbai,Online,165108,2025-11-11,Tablet,22.34,Safe,420235,654,1,Yes
+100590,3289,Brett Morgan,42,Indore,Card Swipe,274296,2025-07-08,ATM Machine,69.55,Safe,171336,688,1,Yes
+100591,6692,John Hansen,41,Delhi,ATM,156308,2025-08-01,Mobile,85.7,Fraud,256182,446,10,Yes
+100592,2954,Anna Gomez,27,Bangalore,ATM,206553,2025-02-25,Mobile,99.29,Safe,625674,663,3,No
+100593,4387,Jesse Wright,42,Indore,Online,166558,2025-06-07,Tablet,46.6,Safe,869384,640,8,No
+100594,2778,Megan Brooks,26,Mumbai,Net Banking,372472,2025-03-13,Laptop,59.23,Safe,156271,426,2,Yes
+100595,9788,Tara Thompson,24,Delhi,Online,195397,2025-12-12,Laptop,62.13,Safe,979791,697,5,No
+100596,9996,John Howard,56,Indore,Online,347961,2025-02-14,Tablet,14.21,Safe,706087,432,1,Yes
+100597,4641,Alexander Mccoy,49,Pune,Online,356248,2025-01-04,ATM Machine,1.56,Safe,166188,455,7,No
+100598,4778,Diane Sloan,42,Hyderabad,Online,353712,2025-10-04,Tablet,73.51,Safe,879765,443,3,No
+100599,2995,Lisa Davis,47,Bangalore,Net Banking,312744,2025-05-08,Laptop,93.26,Safe,123371,548,2,No
+100600,7533,Alexandra Hughes,57,Mumbai,UPI,430543,2025-12-07,Tablet,9.09,Safe,517410,482,6,No
+100601,2075,Veronica Kline,33,Mumbai,UPI,465499,2025-10-13,Laptop,72.67,Safe,677350,401,10,No
+100602,1104,Peter Jenkins,36,Bangalore,ATM,493382,2025-06-29,Tablet,20.02,Safe,672516,857,9,Yes
+100603,3677,Anita Wells,34,Mumbai,UPI,388336,2025-05-23,ATM Machine,83.2,Safe,219166,772,2,No
+100604,5547,Lisa Garcia,28,Bangalore,Net Banking,259686,2025-05-08,Tablet,58.37,Safe,844962,677,4,Yes
+100605,6151,Daniel Black,61,Hyderabad,Online,493981,2025-01-24,Laptop,35.74,Safe,188182,686,4,No
+100606,8410,Grace Allison,65,Hyderabad,ATM,229993,2025-10-03,Tablet,10.48,Safe,202368,731,1,No
+100607,9098,Mark Barnes,29,Bangalore,Net Banking,292054,2025-07-13,Laptop,40.32,Safe,669796,815,1,Yes
+100608,1963,Teresa Robinson,30,Mumbai,Net Banking,187459,2025-12-08,Tablet,65.3,Safe,960202,778,2,No
+100609,1495,Aaron Flores,65,Mumbai,Net Banking,45051,2025-07-05,ATM Machine,25.47,Safe,98610,662,4,No
+100610,5097,Derek Whitaker,33,Mumbai,Online,470436,2025-08-22,ATM Machine,14.61,Safe,648546,517,4,Yes
+100611,5381,Brian Holden,56,Indore,Card Swipe,196007,2025-04-25,Laptop,79.01,Safe,467775,654,4,No
+100612,2531,Erika Chang,70,Hyderabad,UPI,374019,2025-10-08,Mobile,66.52,Safe,77419,356,5,No
+100613,9902,Amanda Mullins,24,Bangalore,Net Banking,309320,2025-11-23,Mobile,45.4,Safe,614479,374,6,No
+100614,3872,Edwin Mcmahon Jr.,64,Mumbai,ATM,414288,2025-06-19,Tablet,77.86,Safe,836428,514,6,No
+100615,1160,Allison Garcia,25,Mumbai,ATM,461335,2025-11-25,Mobile,70.14,Safe,926729,394,2,Yes
+100616,4744,Austin Koch,21,Mumbai,UPI,258319,2025-09-05,Tablet,54.8,Safe,432682,463,9,No
+100617,9024,Justin Sutton,21,Delhi,Net Banking,113615,2025-12-22,Mobile,90.21,Fraud,260687,432,8,No
+100618,3573,Mary Banks,64,Delhi,UPI,77641,2025-04-23,ATM Machine,69.73,Safe,701430,366,1,Yes
+100619,9476,Shelby Schmidt,21,Pune,Net Banking,161076,2025-01-23,ATM Machine,78.97,Fraud,231546,847,2,Yes
+100620,6304,Daniel Lopez,45,Indore,UPI,118466,2025-08-24,Laptop,91.0,Safe,340134,828,6,No
+100621,7059,Timothy Herrera,19,Hyderabad,Card Swipe,312501,2025-12-12,ATM Machine,70.77,Safe,204969,476,10,Yes
+100622,8014,Malik Glass,61,Hyderabad,Card Swipe,168069,2025-10-27,Laptop,44.12,Safe,368675,792,8,No
+100623,2358,Felicia Marquez,28,Pune,Online,271740,2025-12-03,Laptop,37.48,Safe,574796,802,1,No
+100624,4611,Erin Gibson,54,Bangalore,Online,372299,2025-07-10,Tablet,93.29,Safe,718299,551,2,No
+100625,2896,Jennifer Lawson,28,Indore,ATM,48897,2025-01-14,Laptop,5.06,Safe,366946,851,8,No
+100626,8165,Brian Johnson,59,Hyderabad,UPI,493909,2025-12-24,Tablet,67.04,Safe,249362,661,4,No
+100627,4444,Michael Sanford,41,Bangalore,Online,96761,2025-02-16,ATM Machine,4.27,Safe,534731,512,4,Yes
+100628,7181,Gabrielle Paul,47,Pune,Card Swipe,86091,2025-08-30,Mobile,37.32,Safe,28516,742,10,No
+100629,9420,Maria Hensley,44,Pune,UPI,311961,2025-05-22,Laptop,73.62,Fraud,322523,598,5,No
+100630,1665,Ricky Lin,57,Pune,Online,262632,2025-04-09,Laptop,65.9,Safe,37130,886,4,Yes
+100631,4694,Gary Woodard,59,Pune,UPI,79313,2025-08-25,Laptop,5.25,Safe,814244,704,5,Yes
+100632,5360,Rebecca Jordan,58,Bangalore,ATM,287800,2025-12-09,Tablet,49.53,Safe,221090,532,1,No
+100633,8550,David Olson,23,Indore,Net Banking,374998,2025-07-15,ATM Machine,31.4,Safe,87041,336,3,No
+100634,4735,Chad Hanson II,75,Mumbai,Card Swipe,499123,2025-09-17,Tablet,92.82,Safe,505698,535,10,No
+100635,5843,Johnny Smith,64,Mumbai,UPI,355840,2025-01-16,Tablet,98.31,Safe,657613,700,5,Yes
+100636,2401,Kevin Jacobs,37,Pune,Online,429535,2025-08-25,Tablet,50.23,Safe,468792,499,10,No
+100637,9402,Roy Hamilton,27,Pune,UPI,397214,2025-02-20,Tablet,85.96,Safe,598673,733,9,No
+100638,8747,Lisa Martin,46,Hyderabad,Net Banking,102999,2025-04-11,Mobile,57.62,Safe,218888,522,8,No
+100639,1813,Lori Lutz,62,Mumbai,Online,392853,2025-02-15,ATM Machine,73.78,Safe,888461,306,2,Yes
+100640,1907,Kyle Chapman,27,Hyderabad,ATM,179929,2025-02-07,Laptop,93.41,Fraud,575023,476,8,No
+100641,4497,Alex Ramirez,52,Bangalore,Net Banking,375917,2025-11-18,Mobile,98.81,Fraud,847530,740,6,Yes
+100642,3498,Martin Reese,49,Bangalore,Net Banking,8213,2025-05-26,Mobile,51.45,Safe,857152,755,3,No
+100643,1640,Rachel Villegas,66,Indore,UPI,28939,2025-01-25,Laptop,93.62,Safe,913929,401,1,Yes
+100644,5099,Sarah Tapia,22,Pune,Online,333375,2025-02-04,Mobile,25.72,Safe,837766,384,4,Yes
+100645,6467,Todd Jones,68,Delhi,ATM,475510,2025-03-22,Mobile,16.61,Safe,43168,662,1,Yes
+100646,2724,Brian Gibbs,63,Delhi,ATM,379501,2025-08-15,ATM Machine,35.68,Safe,91724,886,5,Yes
+100647,6594,Roger Pham,43,Pune,Net Banking,413611,2025-01-28,Tablet,80.6,Safe,586755,485,10,Yes
+100648,1919,Ronnie Leblanc,33,Mumbai,Card Swipe,69151,2025-12-16,Mobile,7.82,Safe,241803,365,6,No
+100649,9169,Jenna Farley DDS,62,Indore,Net Banking,32569,2025-02-28,Mobile,12.35,Safe,772426,877,10,Yes
+100650,8359,Tara Hunter,50,Pune,Card Swipe,115357,2025-05-03,ATM Machine,96.18,Fraud,914711,527,6,Yes
+100651,5733,Dana Ware,55,Delhi,Card Swipe,369990,2025-10-30,ATM Machine,19.28,Safe,579794,574,9,No
+100652,2487,Michael Martinez,66,Delhi,Net Banking,13211,2025-08-22,Mobile,84.98,Safe,206473,536,7,Yes
+100653,3389,Brandon Butler,57,Pune,Online,447631,2025-04-27,Laptop,72.28,Safe,614928,854,1,No
+100654,4308,Joshua Bryant,75,Indore,ATM,242982,2025-05-25,Mobile,92.91,Fraud,432726,343,8,No
+100655,1752,Jennifer Jones,69,Delhi,Card Swipe,113558,2025-08-27,Mobile,78.82,Safe,452760,814,5,Yes
+100656,6755,Katie Taylor,22,Pune,UPI,92743,2025-02-25,Mobile,52.87,Safe,142287,728,6,Yes
+100657,8165,Nicole Sellers,44,Mumbai,Card Swipe,377623,2025-09-04,Laptop,49.69,Safe,574777,790,10,Yes
+100658,1675,Dr. David Kelley,42,Delhi,ATM,233096,2025-03-26,Mobile,64.59,Safe,813942,347,3,No
+100659,8981,Margaret Fisher,54,Pune,ATM,286178,2025-05-02,ATM Machine,80.86,Fraud,434795,561,1,No
+100660,6950,Greg Davis,75,Indore,UPI,262373,2025-04-28,Tablet,82.72,Safe,904356,827,4,No
+100661,6648,Christopher Chen,44,Hyderabad,Net Banking,194519,2025-04-15,Mobile,31.33,Safe,323155,544,6,No
+100662,7787,April Meyer,19,Pune,ATM,58515,2025-03-10,Tablet,38.56,Safe,149609,643,5,No
+100663,1614,Marissa Sparks DVM,46,Mumbai,UPI,116093,2025-04-09,ATM Machine,23.38,Safe,297398,859,4,Yes
+100664,2744,William Walker,44,Pune,UPI,141875,2025-02-18,Mobile,83.2,Safe,211352,536,7,Yes
+100665,2786,James Jordan,41,Delhi,Card Swipe,212552,2025-09-01,Tablet,13.23,Safe,746243,557,2,No
+100666,8294,Jessica Frazier,72,Mumbai,Card Swipe,185760,2025-10-01,Tablet,75.87,Safe,300740,731,7,No
+100667,2676,Ryan Gross,37,Mumbai,Net Banking,316651,2025-06-26,Tablet,75.47,Safe,165947,495,2,No
+100668,9183,Diana Thomas,47,Mumbai,Net Banking,92410,2025-09-30,Laptop,41.44,Safe,627694,365,5,No
+100669,9737,Donald Poole,63,Pune,Card Swipe,319363,2025-09-09,Laptop,13.49,Safe,892430,601,10,Yes
+100670,3231,Mary Parrish,33,Pune,ATM,396187,2025-08-15,Laptop,3.43,Safe,734996,531,4,No
+100671,4586,Matthew Avery,29,Hyderabad,UPI,329222,2025-03-31,ATM Machine,75.24,Fraud,282986,309,3,No
+100672,7311,Mrs. Tracy Moore,19,Mumbai,Online,433242,2025-07-31,ATM Machine,76.44,Safe,606116,802,6,Yes
+100673,6495,Stephen Ramirez,41,Hyderabad,UPI,238915,2025-11-13,Mobile,34.05,Safe,418983,690,1,Yes
+100674,7257,Kimberly Horn,35,Delhi,Net Banking,430080,2025-12-27,ATM Machine,72.89,Safe,32535,830,4,No
+100675,8801,Peter Mcdonald,71,Delhi,Card Swipe,199464,2025-09-26,ATM Machine,76.25,Safe,74634,572,4,Yes
+100676,8074,Tracey Love,66,Delhi,Online,401397,2025-03-22,Mobile,61.76,Safe,214714,447,10,Yes
+100677,7204,Duane Rosario,23,Hyderabad,UPI,73673,2025-10-29,Laptop,76.69,Safe,973741,369,4,Yes
+100678,4254,Kyle Cummings,26,Delhi,UPI,97728,2025-12-23,Mobile,81.16,Safe,208295,748,5,No
+100679,9227,Judith Hayes,62,Pune,Net Banking,452858,2025-12-08,Mobile,48.01,Safe,981756,315,1,No
+100680,2919,Janice Martin,46,Delhi,Card Swipe,274156,2025-02-16,Mobile,53.02,Safe,170397,570,9,No
+100681,3416,Arthur Acevedo,59,Delhi,Card Swipe,170044,2025-07-17,Mobile,62.31,Safe,228126,611,8,No
+100682,3384,Shannon Figueroa,49,Hyderabad,ATM,305266,2025-01-08,Tablet,1.36,Safe,819387,780,9,No
+100683,9741,William Jackson,42,Hyderabad,UPI,269392,2025-07-05,ATM Machine,87.82,Fraud,60420,447,2,No
+100684,5731,Mrs. Beverly Conway,31,Hyderabad,ATM,210896,2025-11-05,Tablet,4.13,Safe,177118,437,1,No
+100685,2097,Peter Howard,39,Mumbai,UPI,325630,2025-02-24,Tablet,42.39,Safe,41633,691,1,Yes
+100686,1173,Nancy Douglas,52,Hyderabad,ATM,160011,2025-05-06,Tablet,86.58,Fraud,333908,370,8,Yes
+100687,8789,Joseph Vazquez,22,Indore,UPI,318320,2025-08-11,Tablet,83.98,Safe,913359,400,2,Yes
+100688,5980,Justin Evans,62,Pune,ATM,47883,2025-09-14,Tablet,94.04,Safe,152437,662,4,No
+100689,2439,Holly Gonzalez,43,Bangalore,ATM,173593,2025-02-14,Laptop,45.91,Safe,274064,712,10,No
+100690,8715,Sarah Bailey,31,Pune,Net Banking,22263,2025-07-15,Tablet,92.56,Safe,38434,766,3,Yes
+100691,3119,Carol Moore,71,Bangalore,UPI,233184,2025-03-26,Tablet,23.26,Safe,302885,615,4,Yes
+100692,1197,Tiffany Vargas,73,Mumbai,Net Banking,144493,2025-07-04,Laptop,85.22,Safe,439652,488,4,No
+100693,2266,Edward Nelson,55,Indore,UPI,446257,2025-08-31,Tablet,38.89,Safe,744623,705,2,No
+100694,9396,Ronnie Stanton,45,Hyderabad,ATM,304416,2025-01-30,Mobile,29.8,Safe,711578,736,6,No
+100695,7834,Allison Leblanc,38,Indore,Card Swipe,170913,2025-03-01,Laptop,78.74,Fraud,410224,547,1,Yes
+100696,7156,Maria Melendez,58,Mumbai,Card Swipe,1206,2025-03-18,Mobile,99.25,Safe,137115,832,3,Yes
+100697,1638,Jason Grant,56,Hyderabad,Card Swipe,86856,2025-09-22,Mobile,49.46,Safe,947305,866,5,Yes
+100698,6927,Sonya Romero,64,Indore,Online,195813,2025-10-24,ATM Machine,63.79,Safe,349518,777,10,Yes
+100699,6614,Tommy Byrd,34,Hyderabad,Card Swipe,486767,2025-02-14,Laptop,35.88,Safe,388228,588,5,No
+100700,1409,Philip Williams,34,Hyderabad,UPI,405820,2025-02-21,Mobile,72.64,Safe,98815,593,9,No
+100701,1229,Ashley West,58,Indore,Card Swipe,268404,2025-11-21,Tablet,12.07,Safe,559217,401,3,No
+100702,5408,Kelly Gordon,67,Pune,UPI,26473,2025-08-01,Laptop,60.33,Safe,937076,434,7,No
+100703,8632,David Johnson,43,Pune,ATM,289630,2025-09-21,Mobile,83.11,Fraud,952222,354,6,No
+100704,7302,Joshua Lopez,45,Delhi,Card Swipe,189429,2025-08-21,Laptop,66.82,Safe,829504,732,2,No
+100705,7863,Mrs. Debbie Diaz,44,Pune,ATM,427884,2025-08-02,Mobile,13.63,Safe,878706,459,4,Yes
+100706,3017,Melissa Bernard,60,Pune,Net Banking,302510,2025-10-13,Laptop,38.3,Safe,623649,662,3,Yes
+100707,8448,Richard Cox,33,Delhi,Online,26795,2025-12-23,Mobile,55.75,Safe,111342,473,3,Yes
+100708,9435,Joseph Hicks,68,Delhi,Card Swipe,249989,2025-08-18,Laptop,28.74,Safe,968322,586,2,Yes
+100709,3384,Lindsey Edwards,54,Mumbai,UPI,149219,2025-04-07,Mobile,36.62,Safe,920203,320,10,Yes
+100710,7276,Mary Smith,38,Indore,Card Swipe,403848,2025-02-20,Mobile,88.42,Fraud,276117,709,1,No
+100711,3586,Thomas Smith,19,Bangalore,Online,199561,2025-01-16,ATM Machine,43.84,Safe,417370,865,7,Yes
+100712,4221,William Mcdonald,31,Hyderabad,ATM,132717,2025-10-29,Laptop,78.43,Safe,566966,336,9,Yes
+100713,1508,Chris Barnes,74,Bangalore,ATM,268278,2025-06-19,Laptop,51.19,Safe,75062,681,3,No
+100714,7722,Erica King,31,Pune,Card Swipe,57740,2025-12-31,Mobile,50.28,Safe,816815,452,9,Yes
+100715,6175,Nicole Cook,64,Indore,Card Swipe,359317,2025-05-02,ATM Machine,98.53,Safe,176390,803,9,No
+100716,2208,Linda Ward,29,Delhi,UPI,125152,2025-01-17,Mobile,22.16,Safe,623741,873,1,No
+100717,2857,Antonio Turner,65,Hyderabad,Net Banking,282699,2025-11-09,Tablet,75.73,Safe,284050,344,7,No
+100718,9119,Dr. Jeffrey Sherman,65,Pune,ATM,239323,2025-10-24,Mobile,42.29,Safe,595872,714,6,No
+100719,2468,David Trevino,27,Pune,Net Banking,31305,2025-07-14,Laptop,94.44,Safe,617194,816,6,Yes
+100720,8353,Cory Spence,22,Pune,ATM,460352,2025-06-02,ATM Machine,41.25,Safe,417911,796,7,No
+100721,3057,Linda Johnson MD,54,Bangalore,Net Banking,156546,2025-10-08,Laptop,50.92,Safe,641877,626,5,No
+100722,4341,Daniel Bell,68,Pune,Online,456357,2025-05-30,Tablet,74.69,Safe,564869,427,7,Yes
+100723,8862,Steven May,74,Mumbai,ATM,389329,2025-11-26,Mobile,71.22,Fraud,589279,323,1,No
+100724,1691,Gary Lee,67,Indore,Online,80425,2025-10-10,Laptop,79.33,Safe,368222,401,1,Yes
+100725,3543,Dean Allen,70,Mumbai,ATM,456038,2025-08-25,ATM Machine,80.09,Fraud,169183,813,1,No
+100726,4907,Deborah Ward,31,Delhi,ATM,11942,2025-04-06,Laptop,68.62,Safe,478530,307,8,No
+100727,6354,James Rios,70,Delhi,UPI,281758,2025-11-23,ATM Machine,45.97,Safe,170507,620,4,No
+100728,5646,Mark Adams,64,Mumbai,UPI,467146,2025-05-20,Tablet,81.85,Safe,294765,675,1,No
+100729,9205,Jackson Rivas,19,Bangalore,Online,162493,2025-11-30,Laptop,85.68,Safe,683723,597,9,No
+100730,2007,Heather Pitts,33,Indore,Card Swipe,451300,2025-03-13,ATM Machine,15.25,Safe,104042,326,7,No
+100731,1228,Vincent Wilson,41,Delhi,UPI,274322,2025-04-22,Tablet,70.87,Safe,440778,430,10,No
+100732,2439,Sean Barnett,32,Bangalore,ATM,40113,2025-10-26,ATM Machine,4.3,Safe,520002,840,10,No
+100733,5336,Gregory Rivera,57,Hyderabad,ATM,43410,2025-08-13,Laptop,42.29,Safe,583499,556,4,No
+100734,9841,Charles Freeman,32,Mumbai,Net Banking,279397,2025-12-22,Tablet,73.28,Fraud,587930,560,1,Yes
+100735,3723,Joe Chambers,62,Hyderabad,Online,221109,2025-03-23,ATM Machine,65.88,Safe,997866,821,2,No
+100736,3457,Anthony Stevens,34,Mumbai,Online,50137,2025-11-08,Tablet,45.7,Safe,149826,720,4,No
+100737,3075,Scott Fletcher,59,Mumbai,Card Swipe,495439,2025-03-05,Laptop,7.77,Safe,548764,648,4,Yes
+100738,9926,Kevin Phillips,74,Mumbai,Card Swipe,176078,2025-07-14,Tablet,88.41,Fraud,802607,407,4,Yes
+100739,5579,Laura Pham,38,Indore,Net Banking,203034,2025-10-24,Mobile,11.78,Safe,979885,455,1,Yes
+100740,2299,Martin Salazar,42,Mumbai,Card Swipe,152502,2025-10-30,ATM Machine,75.05,Safe,41497,886,2,No
+100741,8690,Mark Joseph,65,Hyderabad,ATM,309491,2025-07-30,Mobile,8.84,Safe,537020,322,1,Yes
+100742,3014,Jeffrey Thomas,62,Indore,Online,320160,2025-01-27,Tablet,35.08,Safe,918968,788,6,No
+100743,6742,James Cook,30,Bangalore,Net Banking,369191,2025-12-12,ATM Machine,39.73,Safe,831343,794,8,No
+100744,6179,Jamie Ramsey,68,Hyderabad,UPI,93929,2025-01-09,Tablet,55.98,Safe,842605,542,2,Yes
+100745,4400,Jennifer Sanders,35,Indore,Card Swipe,444420,2025-01-07,Laptop,2.29,Safe,520368,697,9,Yes
+100746,1138,Amy Molina,29,Mumbai,UPI,261173,2025-09-29,Mobile,9.64,Safe,689063,585,7,Yes
+100747,2710,Kaitlin Phillips,24,Mumbai,Online,147972,2025-03-28,Laptop,18.83,Safe,731003,733,3,No
+100748,7423,Diane Schaefer,74,Bangalore,Card Swipe,359070,2025-05-11,ATM Machine,57.42,Safe,733322,688,7,Yes
+100749,7950,Amy Smith,68,Pune,Card Swipe,497172,2025-10-05,Mobile,48.01,Safe,827399,557,1,No
+100750,8402,Tiffany Shaw,49,Pune,Net Banking,422910,2025-11-05,Tablet,84.51,Safe,183997,786,6,No
+100751,2174,Stacy Hernandez,45,Mumbai,Card Swipe,216570,2025-04-21,Mobile,92.77,Fraud,197770,862,1,No
+100752,1255,Joseph White,29,Hyderabad,ATM,288479,2025-11-23,Laptop,11.24,Safe,124850,697,8,No
+100753,1830,Michael Sherman,24,Pune,Card Swipe,53455,2025-06-17,Mobile,52.14,Safe,570517,675,2,No
+100754,8258,John Adams,19,Delhi,ATM,145719,2025-10-21,ATM Machine,20.49,Safe,162516,432,5,No
+100755,5665,Claudia Miller,32,Hyderabad,UPI,406032,2025-06-09,Tablet,57.32,Safe,198984,306,7,Yes
+100756,3965,Roberto Randolph,48,Pune,UPI,359469,2025-11-21,ATM Machine,84.3,Safe,833519,429,9,Yes
+100757,9894,Jack Cook,50,Pune,Net Banking,405490,2025-06-03,Laptop,94.97,Safe,568170,342,6,No
+100758,2621,Sarah Porter,43,Hyderabad,ATM,48116,2025-11-26,Laptop,72.65,Safe,387550,328,2,Yes
+100759,8420,Marvin Santos,23,Delhi,Net Banking,148509,2025-11-28,Laptop,62.72,Safe,76334,683,9,Yes
+100760,8049,Robert Schwartz,64,Mumbai,Card Swipe,171225,2025-03-26,Tablet,90.19,Safe,395628,545,10,Yes
+100761,3524,Stacey Kramer,19,Bangalore,ATM,482244,2025-12-13,Tablet,71.04,Safe,483139,563,3,Yes
+100762,2187,Caitlin Adkins,22,Pune,ATM,476223,2025-11-17,ATM Machine,15.95,Safe,880430,534,10,No
+100763,7277,Jonathan Mitchell,58,Pune,UPI,382602,2025-06-17,Tablet,94.53,Safe,276043,882,2,Yes
+100764,1492,Aaron Hunt,52,Bangalore,ATM,390760,2025-06-19,Tablet,54.45,Safe,65752,324,4,Yes
+100765,6701,Jessica Torres,50,Hyderabad,UPI,146617,2025-03-03,Tablet,79.98,Safe,484653,835,5,Yes
+100766,7826,Marc Klein,49,Delhi,ATM,175045,2025-03-19,Mobile,49.59,Safe,462226,307,6,Yes
+100767,9838,Judy Spencer,73,Bangalore,Card Swipe,180232,2025-12-18,Laptop,32.11,Safe,602415,333,1,No
+100768,6263,Dean Wolfe,29,Mumbai,Card Swipe,293169,2025-12-20,Tablet,49.13,Safe,405549,680,5,No
+100769,1451,Katherine Gilbert,69,Pune,Online,490899,2025-04-01,ATM Machine,70.1,Fraud,10864,708,6,Yes
+100770,2597,Gary Snyder,34,Bangalore,ATM,68274,2025-06-06,Laptop,69.58,Safe,12479,546,9,No
+100771,3174,William Smith,20,Bangalore,Net Banking,154938,2025-12-10,Mobile,87.46,Safe,51488,791,3,No
+100772,9381,Eddie Barnett,33,Hyderabad,ATM,202745,2025-03-20,Tablet,10.89,Safe,235693,662,2,Yes
+100773,6337,Nicholas Webster,48,Hyderabad,UPI,189977,2025-09-08,Mobile,16.3,Safe,285582,645,10,Yes
+100774,2282,Kelly Moore,25,Indore,UPI,34300,2025-05-02,ATM Machine,54.8,Safe,98225,866,10,No
+100775,1520,Jessica Lucas,30,Indore,Net Banking,414265,2025-02-11,Tablet,77.6,Safe,843767,508,10,No
+100776,2420,Amy Garcia,24,Hyderabad,ATM,207498,2025-11-28,Laptop,1.75,Safe,651966,407,2,Yes
+100777,8851,Kevin Huerta,48,Indore,ATM,273176,2025-11-05,Laptop,44.15,Safe,854018,553,2,Yes
+100778,5388,Adam Christensen,36,Mumbai,Card Swipe,395960,2025-06-26,ATM Machine,88.15,Fraud,613757,688,5,No
+100779,8310,Alexis Phillips,69,Indore,Net Banking,385505,2025-06-15,Tablet,24.38,Safe,726245,606,6,Yes
+100780,4736,Brian Foster,19,Bangalore,Net Banking,143702,2025-06-01,ATM Machine,23.86,Safe,259731,865,7,No
+100781,3689,Kayla Acosta,39,Hyderabad,Net Banking,183812,2025-07-18,ATM Machine,89.95,Fraud,759387,899,4,No
+100782,4635,Tiffany Smith,68,Mumbai,Card Swipe,345415,2025-12-19,Mobile,17.09,Safe,910455,856,1,No
+100783,4074,Mitchell White,73,Delhi,Card Swipe,473203,2025-10-09,Mobile,36.8,Safe,402959,479,10,Yes
+100784,7460,Amber Delgado,68,Pune,Online,498428,2025-10-26,Mobile,13.44,Safe,780110,434,5,Yes
+100785,8617,Pamela Estrada,22,Indore,ATM,279437,2025-03-05,Mobile,17.26,Safe,835749,791,7,Yes
+100786,3445,Erica Sosa,53,Indore,Card Swipe,138496,2025-07-08,Tablet,16.28,Safe,387244,652,2,Yes
+100787,1012,John Mclean,72,Hyderabad,Card Swipe,403078,2025-12-07,ATM Machine,30.04,Safe,852403,614,2,No
+100788,6696,Robert Jones,21,Delhi,ATM,305749,2025-11-25,Mobile,70.27,Fraud,177158,886,7,No
+100789,8785,Anna Massey,71,Hyderabad,ATM,262789,2025-03-09,Laptop,51.37,Safe,735323,876,3,Yes
+100790,9608,Kenneth Armstrong,26,Indore,Net Banking,355564,2025-06-10,Tablet,94.19,Safe,968150,358,3,Yes
+100791,8369,Joseph Hobbs,34,Delhi,Online,327967,2025-10-19,Mobile,97.62,Safe,204119,668,2,No
+100792,7613,Terry Brown,40,Hyderabad,ATM,444807,2025-09-25,Mobile,98.76,Safe,266878,857,8,Yes
+100793,6342,Rebecca Johnson,71,Bangalore,Card Swipe,384136,2025-08-04,Laptop,75.99,Safe,915115,899,10,No
+100794,4484,Kyle Drake,62,Delhi,Card Swipe,154530,2025-07-09,Tablet,70.65,Fraud,827830,762,2,No
+100795,1343,Amanda Welch,39,Hyderabad,Card Swipe,149636,2025-09-17,Tablet,59.66,Safe,565857,787,8,Yes
+100796,3888,Jacob Hoffman,50,Hyderabad,UPI,177717,2025-05-10,Tablet,86.63,Safe,250363,813,5,Yes
+100797,5158,Scott Boyd,39,Delhi,UPI,211345,2025-12-04,Laptop,19.29,Safe,483170,525,6,Yes
+100798,4568,Amy Mitchell,46,Mumbai,Card Swipe,356156,2025-08-27,ATM Machine,7.67,Safe,204267,620,9,Yes
+100799,8466,Jeremiah Lopez,48,Pune,ATM,181874,2025-09-12,ATM Machine,29.45,Safe,910599,731,7,Yes
+100800,3303,Allison Woods,56,Indore,Card Swipe,389464,2025-03-23,ATM Machine,90.78,Safe,606176,307,1,No
+100801,2387,Renee Day,56,Mumbai,Net Banking,7755,2025-04-04,ATM Machine,28.45,Safe,470746,736,6,No
+100802,7516,Jon Hanson,40,Hyderabad,Online,151764,2025-11-26,Laptop,6.31,Safe,648983,790,6,Yes
+100803,4400,David Fields,71,Pune,Online,311324,2025-08-14,Laptop,89.77,Safe,15559,352,6,Yes
+100804,7828,Steven Harrell,23,Bangalore,Card Swipe,138493,2025-02-23,ATM Machine,88.32,Safe,930345,533,2,No
+100805,9658,William Bates,39,Delhi,UPI,220612,2025-03-12,Laptop,44.9,Safe,502214,645,7,No
+100806,6116,Thomas Pearson,31,Pune,UPI,437922,2025-02-07,Laptop,99.8,Safe,253335,427,6,Yes
+100807,8825,Denise Burke,20,Indore,Card Swipe,277126,2025-01-20,ATM Machine,89.34,Fraud,696269,325,6,No
+100808,4764,Randy Lee,58,Mumbai,Online,415441,2025-07-07,Laptop,69.06,Safe,936719,531,3,No
+100809,4092,Lauren Fox,52,Delhi,UPI,386660,2025-08-18,Mobile,53.75,Safe,885117,712,10,No
+100810,7140,Karen Rodriguez,49,Mumbai,Online,452781,2025-07-28,Laptop,9.57,Safe,206345,376,10,No
+100811,2356,Chloe Mejia,32,Bangalore,Net Banking,341922,2025-08-03,ATM Machine,31.73,Safe,159189,336,4,Yes
+100812,5707,James Mccormick,63,Mumbai,Card Swipe,279821,2025-03-04,Tablet,52.13,Safe,83942,502,4,No
+100813,6121,Pamela Allen,62,Delhi,Card Swipe,274027,2025-03-15,Laptop,52.43,Safe,465981,373,7,Yes
+100814,5739,Megan Adams,65,Pune,Card Swipe,289933,2025-08-02,Tablet,76.32,Safe,79564,383,5,No
+100815,9750,Brad Gonzalez,74,Mumbai,Net Banking,440384,2025-03-04,ATM Machine,79.29,Safe,295356,696,6,Yes
+100816,4316,Elizabeth Robinson,72,Hyderabad,Card Swipe,250324,2025-02-04,Tablet,57.0,Safe,906278,731,2,Yes
+100817,2882,Wayne Davis,73,Hyderabad,UPI,498979,2025-10-28,Laptop,68.2,Safe,882307,515,10,Yes
+100818,7099,Katherine Moore,29,Pune,ATM,294496,2025-07-26,Tablet,24.11,Safe,134021,672,10,Yes
+100819,3764,Alex Waller,51,Pune,UPI,484582,2025-02-17,Mobile,20.92,Safe,481220,710,8,No
+100820,4597,Melissa Lee,41,Bangalore,Online,18966,2025-08-30,ATM Machine,39.0,Safe,625167,846,6,Yes
+100821,9180,Joseph Williams DDS,42,Delhi,Card Swipe,409288,2025-03-15,ATM Machine,40.13,Safe,805233,495,7,Yes
+100822,9693,Melinda Owens,44,Pune,Card Swipe,380554,2025-07-11,ATM Machine,7.21,Safe,578893,694,5,Yes
+100823,3816,Dustin Rice,67,Hyderabad,Online,242468,2025-03-06,ATM Machine,73.03,Fraud,559032,556,10,Yes
+100824,3480,Jonathan Morris,19,Mumbai,ATM,360206,2025-11-06,ATM Machine,73.99,Fraud,267518,416,4,Yes
+100825,6141,Marc Gross PhD,68,Bangalore,UPI,399326,2025-11-06,ATM Machine,92.3,Safe,821946,645,9,Yes
+100826,2990,Brett Hill,53,Delhi,ATM,275740,2025-01-31,Mobile,20.1,Safe,981615,581,5,No
+100827,3158,Danielle Parsons,26,Indore,Card Swipe,125926,2025-03-04,ATM Machine,63.47,Safe,357902,305,9,Yes
+100828,9186,April Williams,51,Delhi,Online,202127,2025-07-02,Tablet,15.06,Safe,137448,498,4,No
+100829,2261,Richard Rice,63,Mumbai,Card Swipe,390443,2025-09-10,Tablet,30.98,Safe,900966,774,8,Yes
+100830,3768,Danielle Daugherty,36,Delhi,ATM,218465,2025-09-29,Mobile,14.47,Safe,116273,717,2,No
+100831,6140,Connor Shepherd,50,Mumbai,Online,340151,2025-12-20,Laptop,83.49,Fraud,967823,496,1,Yes
+100832,6898,Corey Sawyer,21,Mumbai,Card Swipe,398906,2025-09-23,Tablet,15.08,Safe,221615,487,5,Yes
+100833,6104,William Boyd,21,Hyderabad,ATM,158655,2025-06-26,Mobile,88.89,Safe,67710,803,7,No
+100834,2923,Theresa Jennings,39,Pune,Card Swipe,217389,2025-09-06,ATM Machine,46.45,Safe,760115,567,3,No
+100835,3973,Richard Ray,70,Pune,ATM,242982,2025-11-20,ATM Machine,15.81,Safe,746670,503,3,Yes
+100836,7468,Michael Charles,54,Mumbai,UPI,406079,2025-02-19,Tablet,89.25,Fraud,582425,386,6,No
+100837,2578,Lee Romero,36,Bangalore,UPI,63507,2025-08-29,Mobile,7.01,Safe,176185,388,9,No
+100838,5567,Jennifer Lee,24,Delhi,Online,233153,2025-10-06,Laptop,76.88,Fraud,904347,313,5,Yes
+100839,6826,Patricia Ford,54,Hyderabad,Card Swipe,95115,2025-12-22,ATM Machine,50.79,Safe,753379,592,8,No
+100840,1189,Jacob Prince,41,Bangalore,ATM,235075,2025-01-03,Tablet,6.57,Safe,580950,807,1,Yes
+100841,3093,Jerry Conley,20,Delhi,Online,267086,2025-04-29,Laptop,60.68,Safe,913184,821,5,Yes
+100842,1593,Amanda Daniel,70,Indore,Card Swipe,498973,2025-04-12,ATM Machine,14.52,Safe,371126,704,9,No
+100843,1237,Victoria Welch,75,Indore,UPI,142992,2025-11-13,ATM Machine,9.6,Safe,731661,469,5,No
+100844,3794,Ryan Ballard,24,Delhi,Net Banking,395826,2025-05-03,Laptop,23.07,Safe,260208,621,5,Yes
+100845,4015,Shawn Wolfe,34,Mumbai,Online,452957,2025-11-25,Laptop,5.29,Safe,680196,855,2,No
+100846,4942,Brent Newman,44,Bangalore,UPI,312077,2025-09-09,Mobile,29.3,Safe,534471,445,10,Yes
+100847,2573,Jessica Nguyen,60,Mumbai,Card Swipe,277011,2025-07-03,Mobile,64.33,Safe,809662,391,3,No
+100848,8641,Kimberly Mcdaniel,40,Delhi,UPI,213246,2025-01-17,Tablet,28.51,Safe,172287,628,2,No
+100849,3991,Nicholas Griffin,68,Mumbai,ATM,358382,2025-02-09,Tablet,84.89,Safe,416075,499,8,No
+100850,3804,David Dodson,62,Pune,ATM,227773,2025-05-07,Laptop,4.69,Safe,234473,513,7,No
+100851,4449,Pamela Harris,30,Hyderabad,ATM,266205,2025-01-06,ATM Machine,91.17,Fraud,615006,752,6,No
+100852,8358,Cheryl Mccormick,66,Delhi,Net Banking,255277,2025-01-06,Laptop,26.82,Safe,306524,792,4,Yes
+100853,9105,Brett Thompson,55,Mumbai,ATM,58062,2025-01-08,Tablet,32.81,Safe,871239,614,7,Yes
+100854,8807,William Alvarado,67,Pune,Net Banking,201677,2025-03-12,Laptop,58.29,Safe,939770,824,4,No
+100855,7671,Christopher Allen,73,Pune,ATM,496179,2025-11-05,Tablet,51.65,Safe,479105,862,6,No
+100856,6830,Jennifer Roberts,59,Mumbai,UPI,293231,2025-07-06,Mobile,61.12,Safe,675279,400,5,No
+100857,4279,Megan Weeks,75,Mumbai,Online,399999,2025-07-02,ATM Machine,46.2,Safe,564370,712,8,No
+100858,2881,Charles Durham,32,Indore,Net Banking,346250,2025-11-16,Mobile,70.16,Fraud,24592,340,9,Yes
+100859,2908,Travis Newton,25,Mumbai,UPI,358992,2025-12-06,ATM Machine,13.23,Safe,451909,334,6,No
+100860,3533,Rhonda Garcia,26,Bangalore,Card Swipe,294061,2025-07-17,Mobile,28.4,Safe,518345,412,4,Yes
+100861,3873,Kimberly Reyes,58,Mumbai,Net Banking,473542,2025-12-31,ATM Machine,94.9,Fraud,632733,858,7,Yes
+100862,1415,Seth Esparza,26,Pune,ATM,159082,2025-02-16,Tablet,50.93,Safe,961489,371,6,No
+100863,2626,Randall Anderson,64,Indore,Online,258042,2025-02-23,Laptop,72.92,Safe,81893,815,7,Yes
+100864,8652,Alexander Reilly,38,Mumbai,Card Swipe,182228,2025-10-02,ATM Machine,81.61,Fraud,439967,336,8,Yes
+100865,4418,Sarah Arellano DVM,30,Pune,ATM,34343,2025-03-15,ATM Machine,84.42,Safe,41165,802,2,No
+100866,6240,Sarah Madden,26,Indore,UPI,365301,2025-06-01,Tablet,62.41,Safe,405430,686,1,No
+100867,9290,Jeffrey Baker,55,Hyderabad,ATM,333757,2025-12-15,Tablet,38.3,Safe,92310,623,8,Yes
+100868,5265,David Dougherty,23,Mumbai,Online,460745,2025-07-18,Laptop,34.79,Safe,167983,892,10,Yes
+100869,7821,Kenneth Brown,51,Mumbai,UPI,19628,2025-06-10,Laptop,96.29,Safe,649895,440,8,No
+100870,8356,Ryan Sanchez,33,Mumbai,UPI,10459,2025-01-10,ATM Machine,60.13,Safe,582991,623,9,Yes
+100871,8545,Brandon Alvarado,55,Mumbai,Net Banking,10755,2025-04-14,ATM Machine,62.61,Safe,976677,600,2,Yes
+100872,3174,Brittany Mueller,26,Mumbai,UPI,437407,2025-12-28,Tablet,37.22,Safe,875901,392,4,No
+100873,6319,Sharon Turner,38,Delhi,UPI,402042,2025-04-06,Mobile,22.79,Safe,488244,836,3,Yes
+100874,9077,Sarah Contreras,61,Pune,Card Swipe,494831,2025-05-03,ATM Machine,58.1,Safe,141696,725,1,Yes
+100875,4448,Jennifer Martinez,57,Delhi,Net Banking,383172,2025-09-22,Mobile,68.14,Safe,108412,334,2,Yes
+100876,9069,Phillip Dillon,58,Hyderabad,UPI,317481,2025-04-24,Mobile,95.41,Safe,893200,377,3,Yes
+100877,7226,Dr. Vanessa Williams,25,Pune,Net Banking,470376,2025-05-12,ATM Machine,6.55,Safe,449691,610,1,No
+100878,3446,Katrina Schultz,70,Indore,UPI,293667,2025-04-09,Tablet,81.2,Safe,245300,431,10,Yes
+100879,6736,Sarah Johnston,41,Mumbai,Card Swipe,54377,2025-02-20,Tablet,73.75,Safe,434817,478,7,Yes
+100880,8811,Vicki Davila,55,Indore,ATM,303730,2025-06-27,ATM Machine,85.79,Safe,159916,575,7,Yes
+100881,6720,Tyler Tyler,53,Mumbai,Net Banking,344766,2025-04-28,Mobile,86.52,Fraud,769222,372,7,Yes
+100882,5767,Frederick Spears,47,Mumbai,Online,238462,2025-02-19,Laptop,57.13,Safe,714812,541,4,No
+100883,7693,Roger Salas,64,Bangalore,Online,273003,2025-05-24,Tablet,28.58,Safe,878814,596,3,Yes
+100884,2251,Deborah Schwartz,46,Mumbai,ATM,212107,2025-07-15,ATM Machine,46.57,Safe,370214,530,5,No
+100885,8248,Keith Watson,54,Bangalore,UPI,379183,2025-06-23,Laptop,85.46,Fraud,429229,774,10,No
+100886,3578,Faith Rivera,22,Bangalore,Net Banking,122728,2025-06-18,Laptop,86.8,Safe,264136,634,6,No
+100887,8720,Andrea Parker,30,Bangalore,Online,16292,2025-02-01,Laptop,56.48,Safe,741369,874,5,No
+100888,1420,James Cooper,62,Delhi,UPI,177117,2025-06-02,Tablet,38.1,Safe,386368,698,8,No
+100889,6318,Travis Wallace,27,Hyderabad,Online,405717,2025-04-21,ATM Machine,27.48,Safe,76084,593,6,No
+100890,1733,Whitney Coleman,30,Bangalore,Net Banking,133377,2025-03-30,Laptop,59.18,Safe,396197,728,8,No
+100891,2132,Tiffany Andrews,70,Hyderabad,UPI,439247,2025-02-28,ATM Machine,98.86,Safe,267800,556,8,Yes
+100892,6332,Zoe Mills,47,Indore,UPI,86399,2025-11-13,Tablet,41.02,Safe,26147,778,3,No
+100893,4095,Christopher Miller,49,Indore,Net Banking,124803,2025-11-03,Tablet,6.68,Safe,59121,597,3,Yes
+100894,3098,Marie Green,53,Indore,Card Swipe,436036,2025-10-31,ATM Machine,81.83,Safe,338498,494,8,No
+100895,1272,Matthew Shaffer,46,Hyderabad,UPI,407049,2025-04-05,ATM Machine,43.74,Safe,446866,534,2,Yes
+100896,7240,Desiree Roberts,67,Bangalore,Online,173000,2025-05-15,Tablet,19.82,Safe,846169,413,3,Yes
+100897,4396,Teresa Spencer,58,Bangalore,Card Swipe,2988,2025-07-29,ATM Machine,37.91,Safe,990436,396,8,Yes
+100898,2242,Dennis Wilson,37,Mumbai,ATM,96150,2025-04-16,Mobile,94.23,Safe,420362,855,2,Yes
+100899,2593,Melissa Smith,38,Mumbai,Net Banking,153625,2025-05-08,Tablet,20.71,Safe,797876,488,5,Yes
+100900,5417,Dennis Ramirez,25,Delhi,Online,198536,2025-09-05,Mobile,34.58,Safe,488589,341,8,Yes
+100901,9978,Nancy Strickland,64,Mumbai,Card Swipe,71087,2025-11-12,Tablet,95.17,Safe,637773,824,3,Yes
+100902,8299,Lynn Clarke,27,Hyderabad,Card Swipe,414098,2025-11-16,Mobile,68.6,Safe,684797,612,1,Yes
+100903,5949,Debra Sanchez,71,Hyderabad,Net Banking,254144,2025-10-03,ATM Machine,45.37,Safe,651243,625,4,Yes
+100904,4133,Tracy Collins,20,Bangalore,ATM,116967,2025-06-11,Mobile,79.08,Safe,101336,616,4,No
+100905,8569,Melinda Howell,39,Hyderabad,UPI,358850,2025-08-09,ATM Machine,57.16,Safe,912381,449,4,No
+100906,7040,Katrina Wilson,74,Indore,ATM,148473,2025-11-19,Mobile,24.05,Safe,61797,734,2,No
+100907,1040,Felicia Green,46,Delhi,Card Swipe,309112,2025-12-29,Laptop,70.51,Safe,495419,471,3,Yes
+100908,1959,Bryan Patterson,64,Mumbai,Net Banking,201138,2025-10-20,Tablet,87.03,Safe,820036,628,3,Yes
+100909,6976,Valerie Patrick,58,Pune,Online,412278,2025-01-11,Tablet,49.52,Safe,897226,502,2,Yes
+100910,9677,Christopher Oconnell,31,Pune,Card Swipe,170938,2025-12-16,Mobile,50.8,Safe,876891,552,1,Yes
+100911,8312,Walter Jimenez,73,Hyderabad,UPI,82955,2025-05-24,Mobile,67.52,Safe,919948,532,6,Yes
+100912,2339,Caitlin Scott,66,Mumbai,Online,460903,2025-09-28,Mobile,11.78,Safe,246516,815,1,Yes
+100913,9411,Dawn Wong,68,Hyderabad,Net Banking,403324,2025-09-22,Mobile,94.36,Fraud,129507,752,1,Yes
+100914,6534,Claudia Beck DVM,26,Indore,Online,348581,2025-12-10,Tablet,97.73,Fraud,842465,473,5,No
+100915,7997,Scott Anderson,31,Hyderabad,Online,268236,2025-04-27,Mobile,30.48,Safe,691245,314,5,No
+100916,9566,Lawrence Coleman,47,Delhi,Net Banking,348302,2025-08-28,Tablet,34.35,Safe,457062,504,7,Yes
+100917,7504,Nathan Townsend,51,Bangalore,ATM,190643,2025-03-29,ATM Machine,32.16,Safe,984460,605,10,No
+100918,1197,Carlos Bauer,59,Indore,UPI,253671,2025-12-06,ATM Machine,72.53,Safe,391263,604,10,Yes
+100919,4640,Tyler Rivera,19,Bangalore,Online,71683,2025-05-03,Mobile,20.1,Safe,375949,546,8,No
+100920,4514,Daniel Cunningham,35,Mumbai,UPI,90984,2025-04-02,ATM Machine,94.54,Safe,241469,536,7,No
+100921,3095,Julia Ewing,26,Hyderabad,ATM,388037,2025-07-07,ATM Machine,83.22,Safe,585441,698,2,No
+100922,2939,Susan Robertson,53,Delhi,Card Swipe,341252,2025-09-29,Tablet,84.02,Safe,167301,880,1,Yes
+100923,8443,Christopher Thomas,41,Bangalore,Card Swipe,205538,2025-03-21,Mobile,29.63,Safe,352793,691,8,No
+100924,7655,Wendy Scott,37,Mumbai,UPI,365407,2025-07-14,ATM Machine,29.15,Safe,320349,711,7,No
+100925,8842,Bill Brown,68,Bangalore,Online,131389,2025-03-07,Mobile,92.03,Safe,935838,479,3,Yes
+100926,2155,Paige Martinez,30,Indore,Card Swipe,270564,2025-02-27,Tablet,1.94,Safe,15226,814,3,Yes
+100927,8174,Miranda Gonzalez,33,Hyderabad,Net Banking,248515,2025-08-26,Mobile,21.72,Safe,83655,816,3,No
+100928,4433,Cody Baker,54,Hyderabad,UPI,26283,2025-02-17,Laptop,15.6,Safe,949682,450,4,Yes
+100929,1641,Keith Guerra,45,Hyderabad,ATM,294448,2025-03-19,Mobile,58.4,Safe,189547,620,7,No
+100930,6467,Patricia Jimenez,28,Indore,Card Swipe,378175,2025-08-18,Mobile,2.6,Safe,264673,678,3,Yes
+100931,9964,Jennifer Holmes,66,Hyderabad,Card Swipe,275989,2025-08-21,Mobile,71.91,Fraud,934619,583,2,Yes
+100932,5618,Katie Herrera,24,Mumbai,ATM,336690,2025-08-24,Laptop,39.47,Safe,180188,426,1,No
+100933,6467,Kristy Wilson,75,Hyderabad,Card Swipe,39861,2025-08-07,Tablet,63.28,Safe,882152,733,5,No
+100934,9918,Gerald Bradford,24,Hyderabad,UPI,352984,2025-11-09,Mobile,48.02,Safe,722029,604,4,No
+100935,4400,Holly Murphy,57,Hyderabad,ATM,234536,2025-01-04,Mobile,93.11,Safe,556602,897,6,No
+100936,1828,Brandon Vasquez,49,Delhi,Net Banking,497392,2025-08-29,Mobile,77.03,Safe,199020,384,4,Yes
+100937,4182,Cynthia Hansen,44,Indore,Card Swipe,169208,2025-05-24,Tablet,45.6,Safe,235836,449,6,No
+100938,4267,Warren Perez,34,Pune,Net Banking,170569,2025-11-20,Mobile,40.68,Safe,964096,451,3,No
+100939,4991,Stephanie White,21,Mumbai,ATM,490089,2025-10-14,Mobile,59.9,Safe,469393,582,1,Yes
+100940,8460,Alexander Lee,55,Indore,UPI,422846,2025-03-07,ATM Machine,46.96,Safe,451066,718,1,Yes
+100941,8582,Catherine Padilla,32,Pune,Net Banking,368536,2025-01-23,Mobile,54.95,Safe,775882,632,2,Yes
+100942,2597,James Todd,50,Mumbai,Online,495587,2025-05-12,Mobile,8.57,Safe,252571,833,8,Yes
+100943,8455,Nancy Johnson,48,Indore,Net Banking,118612,2025-01-31,ATM Machine,28.3,Safe,250353,782,5,Yes
+100944,7175,Karen Santana,23,Bangalore,UPI,490839,2025-08-04,Mobile,70.25,Fraud,85369,852,6,Yes
+100945,4304,Allison Wood,58,Hyderabad,Net Banking,422792,2025-10-16,Tablet,76.33,Safe,527917,451,2,No
+100946,3253,Dennis Smith,19,Bangalore,ATM,7936,2025-04-17,Tablet,71.73,Safe,49906,505,10,No
+100947,2306,Carolyn Cunningham,27,Delhi,Net Banking,279906,2025-07-12,ATM Machine,15.08,Safe,518029,461,1,No
+100948,4633,Natalie Garrison,35,Mumbai,Online,457214,2025-10-30,Mobile,52.86,Safe,563016,377,5,No
+100949,6322,Robert Gomez,60,Mumbai,Net Banking,216490,2025-05-06,Mobile,49.1,Safe,592566,493,6,Yes
+100950,5843,Marissa Perez,50,Hyderabad,Net Banking,16892,2025-02-03,ATM Machine,38.75,Safe,365529,886,1,Yes
+100951,9730,Daniel Thompson,31,Indore,Net Banking,124917,2025-08-13,ATM Machine,22.69,Safe,750272,638,2,Yes
+100952,8815,Nicholas Cook,42,Mumbai,Net Banking,231621,2025-02-10,Mobile,80.72,Fraud,275724,490,10,No
+100953,8609,Beth Preston,54,Hyderabad,UPI,4230,2025-06-12,Laptop,6.17,Safe,692168,462,10,No
+100954,9353,Jeffrey Horn,60,Hyderabad,ATM,271710,2025-09-19,Laptop,6.63,Safe,867359,795,1,Yes
+100955,7267,Nicholas Peterson,75,Hyderabad,Net Banking,410257,2025-09-30,ATM Machine,56.27,Safe,609958,781,2,Yes
+100956,1267,Ricardo Gregory,27,Delhi,Online,177362,2025-06-18,Mobile,37.7,Safe,620875,504,5,Yes
+100957,1357,Kevin Tran,57,Pune,ATM,352405,2025-02-10,ATM Machine,95.75,Fraud,182937,758,6,No
+100958,2734,Natalie Diaz,68,Delhi,Card Swipe,438631,2025-08-10,Tablet,93.02,Safe,541875,869,7,No
+100959,8335,Crystal Velazquez,45,Hyderabad,Online,197916,2025-07-10,Mobile,47.54,Safe,70549,680,10,No
+100960,2487,Tanya Evans,71,Indore,Net Banking,329998,2025-03-09,Tablet,68.99,Safe,116047,899,5,Yes
+100961,3423,Jonathan Sanchez,67,Pune,Online,438039,2025-05-12,Tablet,77.28,Safe,615835,431,9,Yes
+100962,8184,Scott Hernandez,19,Bangalore,Card Swipe,241452,2025-11-29,ATM Machine,85.32,Fraud,423711,418,4,No
+100963,6018,Rodney Garcia,64,Pune,Net Banking,180754,2025-08-26,Tablet,74.65,Safe,721460,324,3,Yes
+100964,5422,Michael Kirby,26,Pune,Online,173893,2025-10-06,ATM Machine,36.67,Safe,176458,596,6,No
+100965,2645,Lee Fuentes,35,Hyderabad,Card Swipe,208849,2025-02-12,Laptop,71.01,Safe,332672,589,7,No
+100966,7470,Jonathan Garcia,31,Mumbai,UPI,240658,2025-07-19,Laptop,87.64,Safe,758634,582,3,No
+100967,5720,Ryan Graham,54,Bangalore,Net Banking,455626,2025-07-12,Mobile,98.41,Fraud,133085,806,6,Yes
+100968,4855,Bobby Hodges,56,Hyderabad,Card Swipe,414474,2025-11-06,Mobile,78.44,Safe,508148,710,2,Yes
+100969,2821,Sandra Mills,23,Hyderabad,UPI,258280,2025-05-04,ATM Machine,76.59,Safe,742184,741,6,Yes
+100970,1796,Karen Cunningham,55,Pune,Net Banking,344694,2025-03-19,Tablet,7.54,Safe,582403,417,3,Yes
+100971,7855,Laura Faulkner,70,Delhi,ATM,226861,2025-10-20,Tablet,28.56,Safe,88140,322,9,Yes
+100972,5050,Mr. Matthew Payne,70,Delhi,Card Swipe,2131,2025-08-05,Laptop,40.41,Safe,57144,305,8,Yes
+100973,8402,Brett Smith,42,Bangalore,Net Banking,33165,2025-08-25,Tablet,10.65,Safe,444080,672,2,Yes
+100974,7089,Kevin Osborne,42,Delhi,Card Swipe,53265,2025-03-20,Tablet,25.46,Safe,96564,758,4,Yes
+100975,8944,Lisa Rush,64,Delhi,UPI,325172,2025-02-07,Laptop,40.02,Safe,848952,856,10,No
+100976,4034,Robert Taylor,51,Hyderabad,UPI,197679,2025-01-24,Tablet,8.9,Safe,916795,365,1,Yes
+100977,9344,Todd Anderson,35,Hyderabad,UPI,237836,2025-10-21,ATM Machine,83.52,Fraud,347618,409,10,No
+100978,4437,Joseph Oconnell,39,Bangalore,Net Banking,46062,2025-02-14,Tablet,28.38,Safe,809524,764,3,No
+100979,9133,Anthony Richardson,65,Hyderabad,Net Banking,28794,2025-11-09,ATM Machine,29.0,Safe,920246,353,6,Yes
+100980,2427,Tamara Landry MD,37,Delhi,UPI,109339,2025-10-28,ATM Machine,92.68,Safe,196042,417,8,No
+100981,7835,Michaela Preston,30,Delhi,UPI,216465,2025-09-14,Tablet,4.19,Safe,182391,706,9,No
+100982,1098,Jamie Henderson,48,Hyderabad,Net Banking,2066,2025-03-27,Mobile,79.7,Safe,42872,557,4,No
+100983,2185,Yesenia Gordon,53,Bangalore,ATM,474178,2025-02-17,Tablet,44.47,Safe,866424,796,9,Yes
+100984,5438,John Jackson,68,Mumbai,ATM,239826,2025-02-15,ATM Machine,69.83,Safe,532400,386,7,No
+100985,9588,Kurt George,45,Pune,Online,369445,2025-09-11,Mobile,20.61,Safe,707761,526,5,Yes
+100986,2429,Barbara Maynard,34,Mumbai,Card Swipe,38165,2025-11-03,Mobile,76.67,Safe,452076,617,2,No
+100987,2734,Sarah Reynolds,33,Mumbai,Net Banking,28432,2025-03-13,Tablet,40.25,Safe,592430,381,9,No
+100988,6066,Jose Carroll,46,Mumbai,Online,404728,2025-08-03,Laptop,82.37,Fraud,738928,673,5,No
+100989,4889,Tiffany Howard,63,Mumbai,Card Swipe,99956,2025-02-22,Tablet,19.02,Safe,519745,728,3,Yes
+100990,9204,Pamela Smith,33,Hyderabad,ATM,292311,2025-08-23,Laptop,80.42,Safe,71235,327,10,No
+100991,3335,Maria West,70,Mumbai,ATM,256759,2025-05-12,ATM Machine,83.1,Safe,835971,590,5,No
+100992,8624,Sean Contreras,44,Pune,Net Banking,498632,2025-08-06,Mobile,54.21,Safe,924839,824,2,Yes
+100993,2844,David Jenkins,30,Mumbai,Card Swipe,480280,2025-12-15,Laptop,81.57,Safe,298160,751,10,Yes
+100994,5870,Kathleen Robinson,37,Indore,Net Banking,293449,2025-12-29,Mobile,67.92,Safe,400745,598,10,Yes
+100995,1025,Tanya Sandoval,64,Bangalore,UPI,229135,2025-07-11,Laptop,85.25,Safe,530238,787,7,Yes
+100996,8777,Jennifer Torres,25,Mumbai,Online,217607,2025-12-28,Tablet,55.86,Safe,164615,442,7,Yes
+100997,7290,Aaron Gray,60,Indore,Card Swipe,420549,2025-01-24,Tablet,87.58,Safe,265543,577,10,Yes
+100998,5860,Christine Huff,43,Bangalore,UPI,465789,2025-10-08,ATM Machine,75.41,Safe,815822,803,2,No
+100999,1135,Peter Hall,51,Pune,Online,73441,2025-08-20,Tablet,28.52,Safe,582557,311,5,Yes
+101000,3647,Aaron Reynolds Jr.,22,Hyderabad,UPI,296239,2025-07-03,ATM Machine,74.43,Safe,642455,376,5,Yes
+101001,3871,Thomas Mills,58,Pune,Online,261602,2025-12-05,Laptop,99.33,Safe,336318,374,3,No
+101002,8353,Margaret Carey,50,Pune,Net Banking,245665,2025-09-09,Tablet,23.61,Safe,280311,305,6,Yes
+101003,4481,Daniel Brooks,24,Delhi,Online,436261,2025-10-05,Tablet,88.73,Fraud,281678,429,1,No
+101004,4218,Mr. Ralph Bowman MD,46,Hyderabad,Online,310934,2025-07-24,ATM Machine,76.43,Fraud,15119,643,2,Yes
+101005,9651,Alexis Meyer,64,Pune,Net Banking,240525,2025-10-12,Tablet,12.29,Safe,860910,487,6,Yes
+101006,9558,Mark Smith,29,Pune,Online,385933,2025-07-31,Laptop,97.43,Safe,240338,789,1,Yes
+101007,6083,Janice Vega,60,Mumbai,Card Swipe,287702,2025-01-09,ATM Machine,98.39,Safe,75049,884,4,No
+101008,2833,Andre Cook,58,Delhi,Online,296364,2025-10-08,Laptop,49.87,Safe,881748,438,9,No
+101009,1561,Ronald Snyder,63,Delhi,Card Swipe,285348,2025-10-25,Mobile,61.31,Safe,565127,779,3,Yes
+101010,2669,Julie Dixon DDS,64,Hyderabad,Online,293137,2025-11-01,Laptop,19.8,Safe,556888,315,8,Yes
+101011,4471,Rachel Matthews,50,Pune,Net Banking,263174,2025-05-11,Tablet,76.81,Safe,54009,890,9,Yes
+101012,9805,Joyce Novak,73,Bangalore,ATM,313738,2025-04-04,Tablet,70.14,Safe,809730,302,9,No
+101013,6639,Jeffrey Horton,52,Indore,Card Swipe,123351,2025-11-23,ATM Machine,50.28,Safe,241527,841,3,No
+101014,1153,Jesus Reed,48,Indore,Net Banking,488273,2025-09-29,Mobile,16.84,Safe,315316,842,9,Yes
+101015,3683,Benjamin Smith,24,Hyderabad,UPI,344650,2025-05-14,ATM Machine,22.23,Safe,460882,586,4,No
+101016,8762,Manuel Todd MD,30,Bangalore,Net Banking,451764,2025-07-26,Laptop,96.08,Fraud,432631,627,1,No
+101017,5233,Sarah Calhoun,57,Pune,UPI,362221,2025-10-30,ATM Machine,14.02,Safe,516722,824,7,Yes
+101018,1278,Christie Johnson,43,Mumbai,Online,209942,2025-07-17,ATM Machine,22.43,Safe,464306,812,9,Yes
+101019,3838,Tanya Lee,19,Pune,ATM,455633,2025-09-24,Mobile,34.32,Safe,653760,492,4,Yes
+101020,7435,Joel Davis,68,Mumbai,Net Banking,267854,2025-11-23,ATM Machine,39.97,Safe,624308,387,1,Yes
+101021,5497,Gary Fox,52,Indore,Card Swipe,211365,2025-11-12,Mobile,78.64,Safe,220740,322,1,Yes
+101022,9986,Jessica Robinson,56,Bangalore,ATM,394147,2025-05-13,Mobile,82.78,Safe,777339,781,8,Yes
+101023,2646,Ryan Vasquez,32,Hyderabad,Card Swipe,212681,2025-03-28,ATM Machine,14.24,Safe,721731,340,2,Yes
+101024,4792,Erin Walton,49,Hyderabad,UPI,448046,2025-10-02,Mobile,44.99,Safe,239217,856,10,Yes
+101025,7327,Shawna Miller,20,Mumbai,UPI,422854,2025-02-16,Mobile,4.23,Safe,791926,757,5,Yes
+101026,2222,Michelle Smith,59,Delhi,UPI,115843,2025-08-13,ATM Machine,90.13,Fraud,973364,345,2,No
+101027,7031,Tracey Noble,24,Indore,UPI,115917,2025-06-12,Laptop,1.64,Safe,189712,640,5,Yes
+101028,6715,Melissa Munoz,70,Pune,UPI,16116,2025-12-17,ATM Machine,87.23,Safe,551865,507,10,Yes
+101029,6409,Eric Marshall,38,Indore,Card Swipe,474719,2025-12-10,Mobile,83.98,Fraud,570222,648,4,Yes
+101030,9047,Justin Williams,28,Mumbai,Card Swipe,354007,2025-11-05,Tablet,18.89,Safe,828586,665,9,Yes
+101031,7701,John Burke,71,Pune,UPI,341339,2025-04-20,Mobile,82.58,Fraud,482872,424,6,Yes
+101032,5583,Douglas Munoz,34,Delhi,ATM,235875,2025-06-22,Mobile,44.81,Safe,495607,740,2,Yes
+101033,7597,Tiffany Miller,27,Delhi,UPI,494888,2025-05-07,Tablet,51.04,Safe,834897,831,1,Yes
+101034,7193,Brandon Clark,25,Mumbai,Net Banking,449890,2025-04-11,Laptop,58.34,Safe,322630,754,4,Yes
+101035,2032,Alexandria Mercer,41,Pune,ATM,333137,2025-09-26,Tablet,75.05,Safe,191204,842,8,No
+101036,9784,Jennifer Lang,43,Mumbai,Card Swipe,199806,2025-10-23,ATM Machine,66.83,Safe,556355,481,6,Yes
+101037,2565,Michael Diaz,34,Mumbai,Online,312932,2025-01-20,ATM Machine,83.64,Safe,855533,385,9,No
+101038,9660,Bryan Hanson,59,Mumbai,Online,215618,2025-02-27,ATM Machine,65.55,Safe,91936,764,1,Yes
+101039,8277,Elizabeth Clarke,32,Delhi,UPI,402480,2025-11-12,ATM Machine,5.13,Safe,176146,305,7,No
+101040,2301,Dustin Mendoza,52,Pune,ATM,280906,2025-02-07,Mobile,22.55,Safe,68669,510,7,No
+101041,2508,Aaron Fitzgerald,56,Bangalore,Net Banking,35281,2025-06-05,Mobile,74.01,Safe,621486,530,9,Yes
+101042,1864,Scott Gonzalez,41,Pune,ATM,407050,2025-10-15,ATM Machine,97.65,Safe,264218,726,7,No
+101043,6795,Carrie Fernandez,38,Mumbai,ATM,412870,2025-11-07,ATM Machine,43.86,Safe,990498,760,6,No
+101044,3101,Russell Benton,58,Hyderabad,Card Swipe,277234,2025-05-12,Laptop,41.9,Safe,123362,344,5,Yes
+101045,7684,Melissa Bailey,54,Delhi,UPI,309575,2025-05-21,Tablet,40.51,Safe,846528,421,2,No
+101046,3311,Sharon Powell,19,Bangalore,UPI,120884,2025-05-29,Mobile,12.47,Safe,132478,478,7,Yes
+101047,2297,Michael Odonnell,53,Indore,ATM,150838,2025-06-29,Tablet,69.51,Safe,786497,310,2,No
+101048,5138,Travis Harris,38,Mumbai,Card Swipe,313484,2025-06-28,Tablet,83.94,Fraud,806225,432,9,No
+101049,7536,Vanessa Davis,33,Mumbai,ATM,108643,2025-11-14,Mobile,95.75,Safe,98676,304,7,Yes
+101050,9354,Debra Lewis PhD,40,Delhi,ATM,407566,2025-08-09,Laptop,75.81,Fraud,35395,743,6,No
+101051,1522,Paul Byrd,61,Delhi,Card Swipe,173460,2025-04-03,Mobile,92.07,Safe,52987,449,4,Yes
+101052,9702,Mrs. Lindsey Lopez MD,74,Bangalore,Net Banking,24910,2025-07-15,Tablet,94.13,Safe,80790,647,3,Yes
+101053,4642,Dr. Edward Gutierrez,21,Bangalore,Net Banking,238588,2025-10-24,ATM Machine,28.08,Safe,326579,866,6,Yes
+101054,7502,Claudia Francis,74,Indore,ATM,20934,2025-07-04,Laptop,98.98,Safe,423010,407,4,Yes
+101055,2626,Kristina Finley,72,Hyderabad,Card Swipe,151901,2025-08-17,ATM Machine,88.48,Fraud,824780,457,7,No
+101056,8792,Matthew Phillips,46,Indore,Online,81692,2025-10-13,ATM Machine,26.23,Safe,354193,867,3,No
+101057,7082,Nicholas Wilson,41,Delhi,UPI,81780,2025-02-13,Laptop,67.87,Safe,424085,406,4,Yes
+101058,3845,Seth Williams,55,Mumbai,UPI,351514,2025-10-19,Mobile,60.94,Safe,259125,700,9,No
+101059,2229,Kelly Lane,26,Hyderabad,Net Banking,329356,2025-12-02,Mobile,6.79,Safe,705875,899,9,Yes
+101060,8837,Joseph Rivera,69,Indore,Card Swipe,200473,2025-03-02,Tablet,75.2,Fraud,280933,733,10,Yes
+101061,4376,Philip Bell,43,Indore,UPI,20226,2025-08-29,ATM Machine,61.59,Safe,903591,753,3,Yes
+101062,3463,Jordan Young,55,Bangalore,Card Swipe,323422,2025-11-28,Mobile,21.16,Safe,290519,734,6,No
+101063,8865,Michele Powell,61,Hyderabad,ATM,235513,2025-01-09,Tablet,96.19,Fraud,988414,815,6,No
+101064,3487,Brian Paul,47,Bangalore,Online,480428,2025-06-28,Mobile,71.93,Fraud,284499,315,4,Yes
+101065,2440,Victor Parker,18,Hyderabad,Card Swipe,350808,2025-12-08,Laptop,17.07,Safe,205407,308,3,No
+101066,7549,Emily Allen,46,Pune,Net Banking,396956,2025-02-05,ATM Machine,22.5,Safe,309407,411,8,No
+101067,2476,Latoya Robinson,44,Hyderabad,ATM,109916,2025-11-16,Mobile,78.78,Safe,394082,748,5,Yes
+101068,6234,Tracy Fuller,37,Indore,Net Banking,49189,2025-02-09,Tablet,70.23,Safe,266159,714,5,Yes
+101069,8986,Daniel Sandoval,51,Bangalore,Online,422826,2025-03-21,ATM Machine,85.22,Safe,402556,523,6,No
+101070,2234,Jessica Walters,67,Mumbai,Net Banking,89313,2025-01-16,Tablet,38.24,Safe,714174,701,3,No
+101071,7831,Joshua Bates,20,Bangalore,Online,159344,2025-10-17,Mobile,5.26,Safe,887594,707,3,No
+101072,9535,Kaitlin King,59,Delhi,ATM,203676,2025-11-28,Mobile,17.26,Safe,831425,563,2,No
+101073,8345,Ariana Preston,52,Bangalore,Net Banking,405970,2025-09-30,Mobile,54.04,Safe,314197,326,1,Yes
+101074,7599,Angela Murphy,69,Mumbai,Online,312660,2025-02-04,Laptop,45.46,Safe,89647,785,2,No
+101075,8891,Benjamin Singh,28,Bangalore,UPI,441952,2025-12-01,Mobile,46.83,Safe,988851,441,1,Yes
+101076,8993,Maria Ortiz,68,Bangalore,Online,37061,2025-04-15,Tablet,63.98,Safe,562677,635,9,Yes
+101077,8821,Joshua Morris,34,Bangalore,ATM,318200,2025-01-07,ATM Machine,81.04,Safe,255323,568,1,Yes
+101078,4209,Stephanie Ellis,31,Hyderabad,Online,175140,2025-11-17,Tablet,85.92,Fraud,141446,836,8,Yes
+101079,9866,Stacey Suarez,30,Bangalore,ATM,213773,2025-06-25,Laptop,95.99,Fraud,246010,829,2,Yes
+101080,5084,Theresa Moore,70,Pune,UPI,67073,2025-06-21,ATM Machine,29.46,Safe,242803,572,9,No
+101081,8630,Lawrence Weaver,32,Delhi,UPI,308225,2025-04-03,Laptop,74.62,Fraud,422348,545,5,Yes
+101082,1189,Kevin Morales,25,Bangalore,Net Banking,350912,2025-04-03,Laptop,4.28,Safe,529088,564,5,Yes
+101083,8827,Zachary Hall,52,Indore,Net Banking,260767,2025-09-08,Laptop,17.65,Safe,798763,605,9,Yes
+101084,8763,Maria Hampton,53,Pune,Online,492971,2025-06-13,Tablet,85.09,Fraud,492814,370,6,No
+101085,7558,Diana Hodges,34,Delhi,Card Swipe,496604,2025-04-04,Mobile,51.38,Safe,844766,640,5,Yes
+101086,3977,Sara Garcia,67,Hyderabad,Card Swipe,233978,2025-01-26,Laptop,25.05,Safe,876975,813,8,No
+101087,7741,Katherine Martin,48,Indore,UPI,419604,2025-11-17,Laptop,72.25,Safe,99476,639,3,No
+101088,4870,Jessica Butler,64,Delhi,ATM,484529,2025-09-30,Tablet,57.59,Safe,302019,518,1,No
+101089,7247,Jamie Oconnell PhD,62,Pune,ATM,348195,2025-09-20,Tablet,90.3,Safe,313658,426,4,Yes
+101090,4214,Robert Bishop,60,Hyderabad,Online,391269,2025-10-03,Mobile,36.59,Safe,256916,844,6,Yes
+101091,7352,Isabel Taylor,56,Mumbai,Card Swipe,458240,2025-02-10,Tablet,96.97,Fraud,777679,431,10,Yes
+101092,8313,Jeremiah Henderson,26,Delhi,Card Swipe,304219,2025-04-23,ATM Machine,22.4,Safe,183949,481,1,Yes
+101093,6211,Michael Nelson,53,Hyderabad,Online,51615,2025-12-16,Mobile,96.71,Safe,787381,531,6,No
+101094,3211,George Lopez,69,Bangalore,UPI,162147,2025-06-08,Tablet,70.28,Safe,719896,686,8,Yes
+101095,1857,Sarah Gonzales,38,Indore,Online,260514,2025-09-17,Laptop,26.34,Safe,313493,622,10,Yes
+101096,6858,Amanda Edwards,24,Hyderabad,Online,204324,2025-07-24,Mobile,79.45,Safe,305335,753,8,No
+101097,5646,Lee Green,33,Hyderabad,Card Swipe,140512,2025-09-21,Laptop,76.43,Safe,105381,434,9,No
+101098,4018,Christine Medina,73,Bangalore,ATM,434062,2025-05-06,Mobile,97.02,Fraud,788252,789,1,Yes
+101099,1772,Matthew Hicks,66,Bangalore,Net Banking,391282,2025-03-26,Mobile,71.91,Fraud,60744,408,10,No
+101100,1021,John Williams,37,Indore,Net Banking,412281,2025-05-28,Mobile,36.54,Safe,794022,619,10,Yes
+101101,7110,Jermaine Simmons,62,Pune,Online,362638,2025-07-08,Laptop,99.89,Fraud,24614,634,5,Yes
+101102,9529,John Bell,45,Delhi,ATM,395648,2025-05-17,ATM Machine,96.71,Safe,619633,509,4,No
+101103,1227,Kathleen Herring,72,Delhi,Online,190947,2025-05-23,Mobile,59.99,Safe,674084,419,3,No
+101104,9263,Anna Jackson,40,Mumbai,Online,147699,2025-09-15,Laptop,75.38,Safe,784436,511,10,Yes
+101105,4547,Nicole Atkinson,63,Pune,Net Banking,275991,2025-10-22,Tablet,6.84,Safe,865986,389,8,Yes
+101106,1430,Julie Richardson,42,Mumbai,ATM,161073,2025-05-01,Laptop,84.0,Safe,977392,763,4,Yes
+101107,8388,Brooke Thompson,21,Hyderabad,ATM,338641,2025-07-22,Laptop,93.64,Safe,680893,660,3,Yes
+101108,5208,Kelly Mayer,31,Indore,Net Banking,261845,2025-07-30,ATM Machine,96.84,Safe,679695,614,3,Yes
+101109,6939,Mark Bass,23,Pune,Card Swipe,325053,2025-06-13,ATM Machine,79.56,Fraud,217148,784,7,Yes
+101110,1094,Sergio Price,19,Indore,ATM,236414,2025-01-28,Tablet,50.67,Safe,409253,815,5,No
+101111,1147,Joel Cole,75,Delhi,ATM,373745,2025-03-25,Mobile,85.05,Safe,934717,489,5,No
+101112,6948,Elijah Turner,75,Mumbai,ATM,105186,2025-11-24,Laptop,65.96,Safe,836686,777,7,Yes
+101113,3212,Christopher Adams,20,Bangalore,ATM,460798,2025-04-26,Mobile,14.47,Safe,628215,690,7,No
+101114,2017,Sharon Avery,59,Bangalore,ATM,265672,2025-01-24,Laptop,71.89,Safe,935869,360,3,Yes
+101115,6354,Kelly Morris,29,Delhi,Card Swipe,271248,2025-05-17,Laptop,43.29,Safe,453889,590,6,Yes
+101116,9333,Christina Brown,53,Hyderabad,Net Banking,220564,2025-09-13,Laptop,87.63,Fraud,897762,794,6,Yes
+101117,5482,Becky Robles,41,Pune,Net Banking,125646,2025-08-04,ATM Machine,77.63,Safe,375033,874,1,No
+101118,9507,Curtis Hall,59,Delhi,Card Swipe,210192,2025-04-03,Mobile,46.89,Safe,917268,674,6,Yes
+101119,4951,Alejandro Keller,22,Indore,Card Swipe,335761,2025-01-12,Tablet,44.04,Safe,93444,587,2,Yes
+101120,4926,Michael Clark,41,Mumbai,Card Swipe,31179,2025-02-10,Mobile,3.85,Safe,452302,711,4,Yes
+101121,3712,Jeremy Alexander,24,Indore,Card Swipe,296381,2025-07-02,Mobile,78.19,Fraud,131027,839,8,Yes
+101122,1218,John Contreras,70,Indore,Online,58564,2025-03-19,ATM Machine,97.02,Safe,383467,485,1,Yes
+101123,7250,Ronald Taylor,32,Hyderabad,Card Swipe,228449,2025-02-17,Mobile,5.7,Safe,338034,342,8,No
+101124,5262,Spencer Ramirez,62,Indore,Card Swipe,472565,2025-11-06,Laptop,19.82,Safe,243883,677,1,No
+101125,1187,Tina Smith,50,Hyderabad,Card Swipe,405582,2025-12-22,Mobile,39.37,Safe,597410,465,5,Yes
+101126,2774,Jessica Patel,45,Delhi,Card Swipe,393509,2025-09-01,Mobile,42.45,Safe,385906,665,3,Yes
+101127,4744,Stephanie Moore,19,Delhi,Net Banking,291479,2025-07-18,Tablet,58.71,Safe,742102,857,10,Yes
+101128,8851,Matthew Vincent,28,Delhi,Card Swipe,102629,2025-09-12,Tablet,51.26,Safe,212551,498,4,No
+101129,5750,Mr. Cole Diaz,58,Indore,UPI,448300,2025-06-15,Laptop,28.38,Safe,890159,768,3,No
+101130,1366,Amy Williams,32,Bangalore,ATM,373609,2025-01-07,Mobile,55.06,Safe,275811,365,8,No
+101131,8619,Kathleen Luna,56,Delhi,Net Banking,220230,2025-04-21,Laptop,20.81,Safe,571091,652,6,Yes
+101132,3687,Christian Vasquez,59,Indore,Card Swipe,364603,2025-02-04,Mobile,97.08,Safe,256759,495,1,No
+101133,9206,Christopher Bell,47,Delhi,ATM,149538,2025-09-18,ATM Machine,72.45,Fraud,872607,770,1,Yes
+101134,7858,Ashley Cox,32,Delhi,ATM,369102,2025-01-03,Laptop,8.94,Safe,963928,616,8,Yes
+101135,9839,Scott Clark,62,Delhi,Card Swipe,340129,2025-07-04,Mobile,33.53,Safe,91375,406,4,Yes
+101136,1482,Catherine Rodriguez,21,Mumbai,Card Swipe,447384,2025-11-21,ATM Machine,43.45,Safe,902866,357,4,Yes
+101137,5548,Jack Mendoza,37,Pune,UPI,395398,2025-05-09,ATM Machine,72.81,Fraud,811187,644,6,No
+101138,9766,Katherine Mays,51,Delhi,UPI,120845,2025-10-08,ATM Machine,90.11,Safe,762480,345,5,No
+101139,5302,Laura Houston,26,Pune,ATM,201371,2025-09-28,Mobile,81.59,Safe,286614,774,9,No
+101140,2071,Paul Hogan,33,Hyderabad,Online,349489,2025-05-04,Mobile,40.98,Safe,179137,734,2,Yes
+101141,7778,Corey Holland,65,Bangalore,ATM,338900,2025-07-24,ATM Machine,6.26,Safe,181538,432,1,Yes
+101142,6491,Tyler Jones,41,Indore,UPI,445760,2025-03-25,Tablet,20.42,Safe,682942,556,1,No
+101143,9416,Barbara Smith,28,Indore,ATM,274418,2025-06-26,Tablet,94.05,Safe,713509,397,9,Yes
+101144,1656,Douglas White,22,Hyderabad,Card Swipe,283282,2025-12-08,Laptop,49.35,Safe,218255,742,4,Yes
+101145,2292,Margaret Chavez,60,Pune,Net Banking,4060,2025-12-14,Tablet,73.33,Safe,951039,695,6,No
+101146,6023,Emily Colon,41,Bangalore,Online,380166,2025-10-06,Mobile,69.29,Safe,140890,834,2,Yes
+101147,1346,Corey Myers,35,Delhi,ATM,382535,2025-10-26,Mobile,30.08,Safe,641409,452,7,Yes
+101148,2300,Andrew Brown,50,Pune,ATM,324694,2025-09-08,ATM Machine,60.23,Safe,420202,638,4,No
+101149,6781,Benjamin Barnes,67,Delhi,ATM,231455,2025-12-20,Mobile,74.29,Safe,243705,768,5,Yes
+101150,3936,Amy Santiago,64,Pune,Card Swipe,82761,2025-11-09,Tablet,26.92,Safe,175475,544,9,Yes
+101151,1447,Crystal Hudson,59,Indore,ATM,202221,2025-03-14,Mobile,21.67,Safe,711045,544,7,No
+101152,3775,Emily Martin,46,Indore,UPI,169048,2025-02-14,Mobile,93.31,Fraud,926032,638,2,No
+101153,2164,Zachary Shields,53,Mumbai,ATM,163010,2025-05-09,Laptop,36.45,Safe,229761,564,3,No
+101154,4949,Samuel Hernandez,24,Indore,Net Banking,487524,2025-03-24,Mobile,4.06,Safe,655036,762,10,No
+101155,4677,Mary Gutierrez,68,Pune,ATM,355953,2025-04-13,ATM Machine,34.54,Safe,375713,772,4,Yes
+101156,6110,Jacqueline Hess,23,Mumbai,Card Swipe,447201,2025-02-12,ATM Machine,33.85,Safe,601966,309,10,No
+101157,3186,Alexis Santos,58,Mumbai,Net Banking,460333,2025-09-30,ATM Machine,74.27,Fraud,63558,618,5,Yes
+101158,7582,Jennifer Sharp,53,Mumbai,ATM,107550,2025-10-31,Tablet,83.91,Safe,940452,679,3,Yes
+101159,5819,Latoya Palmer,22,Hyderabad,Online,494285,2025-11-30,Tablet,72.28,Fraud,419196,411,5,Yes
+101160,8035,Randall Carroll,72,Hyderabad,UPI,182090,2025-01-17,Laptop,94.16,Safe,433332,589,10,No
+101161,8896,Edwin Roberts,43,Indore,Net Banking,489795,2025-12-12,Mobile,59.66,Safe,435331,370,9,Yes
+101162,6410,Timothy Rodriguez,50,Pune,Net Banking,3323,2025-01-07,Tablet,96.25,Safe,115593,603,5,No
+101163,9115,Angela Cohen,54,Delhi,Card Swipe,324999,2025-03-10,Laptop,4.26,Safe,974818,549,1,Yes
+101164,7827,Jonathon Brown,42,Hyderabad,ATM,209636,2025-01-06,Laptop,49.7,Safe,703891,304,7,No
+101165,4224,Jason Harris,64,Delhi,UPI,125634,2025-02-26,ATM Machine,78.52,Fraud,390283,642,5,No
+101166,7903,Teresa Owens,71,Bangalore,Card Swipe,183136,2025-08-19,ATM Machine,68.62,Safe,114324,670,4,No
+101167,3214,Virginia Jensen,74,Indore,Net Banking,199483,2025-12-11,Mobile,13.83,Safe,996216,607,6,Yes
+101168,2523,Jessica Simpson,55,Delhi,Net Banking,237488,2026-01-01,Mobile,24.95,Safe,430904,637,4,Yes
+101169,3362,Alan Mason,68,Bangalore,Card Swipe,347224,2025-07-14,Tablet,70.37,Fraud,859956,583,3,Yes
+101170,5352,Brooke Johnson,27,Bangalore,ATM,181956,2025-06-19,Tablet,62.45,Safe,253714,697,3,Yes
+101171,2812,Mitchell Weeks,22,Bangalore,Card Swipe,459237,2025-06-03,Laptop,84.43,Fraud,936862,662,4,No
+101172,5147,Ariel Hughes,35,Pune,ATM,491054,2025-06-30,Laptop,16.65,Safe,981068,813,6,Yes
+101173,8717,Sarah Vance,57,Hyderabad,Online,269048,2025-01-06,Laptop,44.15,Safe,53659,435,3,Yes
+101174,1283,Mark Brooks,23,Hyderabad,ATM,365253,2025-11-29,ATM Machine,34.18,Safe,570421,842,6,Yes
+101175,8558,Diane York,58,Delhi,UPI,420059,2025-06-26,ATM Machine,29.77,Safe,265909,428,5,Yes
+101176,6317,Michelle Atkins,32,Mumbai,Online,88100,2025-01-03,Tablet,4.78,Safe,592396,347,4,No
+101177,3677,Jamie Jones,39,Hyderabad,ATM,244329,2025-04-25,ATM Machine,17.68,Safe,16718,888,4,No
+101178,4401,Shari Raymond,57,Bangalore,Card Swipe,23964,2025-11-25,Laptop,27.47,Safe,543643,562,8,No
+101179,5436,Kevin Gibson,35,Delhi,Online,245034,2025-04-17,ATM Machine,1.06,Safe,737939,562,9,No
+101180,8230,Jennifer Smith,49,Indore,Card Swipe,52096,2025-04-05,Mobile,51.34,Safe,897824,502,6,Yes
+101181,8044,Logan Smith,69,Bangalore,Net Banking,157338,2025-12-27,ATM Machine,19.22,Safe,428642,897,1,Yes
+101182,1317,Kristy Thomas,41,Pune,ATM,70561,2025-04-22,ATM Machine,88.48,Safe,213824,580,4,No
+101183,3904,Michael Jacobson,72,Pune,Card Swipe,362080,2025-12-04,Tablet,77.06,Fraud,904372,504,1,No
+101184,1435,Kristy Reyes,20,Hyderabad,ATM,290749,2025-03-12,Laptop,75.48,Safe,443575,337,9,No
+101185,2709,Nicole Bennett,68,Bangalore,Card Swipe,255080,2025-09-02,Tablet,78.25,Safe,945167,682,2,Yes
+101186,6825,Jennifer Burns,19,Pune,Card Swipe,66360,2025-10-15,Laptop,29.15,Safe,53096,867,7,Yes
+101187,7003,Stacey Conley,48,Indore,Online,237845,2025-07-13,Tablet,93.08,Fraud,547806,601,3,No
+101188,2295,Joseph Robles,51,Bangalore,Online,392787,2025-10-14,ATM Machine,62.92,Safe,704692,634,6,No
+101189,9408,Grant James,63,Hyderabad,UPI,72502,2025-09-10,Tablet,46.07,Safe,580365,739,10,Yes
+101190,8176,Melinda Franco,33,Delhi,Online,51396,2025-11-17,Mobile,35.97,Safe,732988,545,9,Yes
+101191,6969,Michael Oliver,57,Bangalore,Net Banking,217305,2025-10-16,Laptop,58.92,Safe,161326,751,2,Yes
+101192,5083,Donald Hill,22,Pune,Net Banking,396708,2025-10-05,ATM Machine,49.85,Safe,546650,867,6,Yes
+101193,5003,Jessica Jones,40,Bangalore,UPI,385658,2025-08-22,Tablet,89.29,Safe,742377,874,9,No
+101194,5732,Daniel Gonzalez,67,Pune,Online,293797,2025-04-06,Mobile,79.61,Safe,569650,848,4,No
+101195,9565,Michael Lambert,65,Bangalore,Net Banking,350398,2025-08-14,Mobile,43.25,Safe,425947,548,10,No
+101196,5242,Jessica Perry,33,Hyderabad,Card Swipe,46155,2025-10-16,Tablet,32.42,Safe,632431,382,10,Yes
+101197,4219,Sharon Butler,55,Bangalore,ATM,399960,2025-04-03,Mobile,89.38,Fraud,909284,372,1,No
+101198,1396,John Young,46,Mumbai,Online,174276,2025-04-11,Laptop,91.19,Safe,930383,303,2,Yes
+101199,2823,Julie Jones,41,Bangalore,UPI,438163,2025-06-04,Mobile,55.5,Safe,790469,457,8,Yes
+101200,5198,Mark Malone,64,Pune,Net Banking,226061,2025-02-07,ATM Machine,9.28,Safe,748853,853,3,No
+101201,9129,Kevin Anderson,55,Mumbai,Net Banking,95729,2025-09-12,ATM Machine,86.8,Safe,44459,894,10,No
+101202,1625,Dennis Caldwell,74,Hyderabad,Card Swipe,136623,2025-05-08,Mobile,39.82,Safe,555697,315,1,No
+101203,6701,Dean Jones,42,Indore,Online,244866,2025-11-27,ATM Machine,4.78,Safe,585869,393,10,Yes
+101204,5407,Keith Moore,56,Pune,Online,201517,2025-04-02,ATM Machine,66.63,Safe,881853,465,2,Yes
+101205,3634,Joan Cook,38,Pune,UPI,400582,2025-03-29,ATM Machine,34.85,Safe,676004,839,10,Yes
+101206,2512,Jordan Gilbert,39,Delhi,Net Banking,365272,2025-01-11,Laptop,10.12,Safe,148072,610,9,Yes
+101207,8029,George King,50,Delhi,ATM,347098,2025-08-29,Laptop,93.94,Safe,249883,749,1,No
+101208,8881,Joseph Lopez,36,Mumbai,ATM,81477,2025-03-13,Mobile,46.42,Safe,187684,830,6,No
+101209,9174,Mr. Douglas Roach,24,Bangalore,Net Banking,279370,2025-02-17,Tablet,3.04,Safe,35073,756,1,No
+101210,3399,Amber Davis,39,Bangalore,UPI,51168,2025-04-24,ATM Machine,30.21,Safe,364350,430,6,Yes
+101211,5438,Dana Cobb,60,Hyderabad,ATM,279541,2025-04-19,Laptop,53.99,Safe,406371,854,9,No
+101212,5992,Kevin Jones,59,Hyderabad,ATM,101205,2025-01-11,Laptop,90.06,Safe,52647,368,10,No
+101213,6240,Darryl Wilson,72,Bangalore,Net Banking,208893,2025-04-12,Mobile,4.99,Safe,460079,581,1,Yes
+101214,8807,Brenda Garrison,56,Indore,UPI,413622,2025-12-29,Mobile,18.89,Safe,496171,755,7,No
+101215,9592,Rachel Skinner,41,Bangalore,Card Swipe,203199,2025-01-25,Tablet,85.48,Fraud,109333,722,2,No
+101216,4331,Antonio Morales,74,Delhi,UPI,405461,2025-11-15,ATM Machine,9.33,Safe,172735,534,10,Yes
+101217,6069,Dr. Troy Gomez II,53,Delhi,Net Banking,169330,2025-12-29,Tablet,16.85,Safe,309962,354,7,Yes
+101218,2367,Christina Williams,53,Delhi,UPI,386860,2025-05-31,Mobile,11.65,Safe,859129,807,5,Yes
+101219,2550,Dennis Foster,55,Indore,ATM,23297,2025-09-06,Laptop,63.63,Safe,760429,492,7,No
+101220,7492,Mackenzie Smith,62,Pune,Net Banking,310036,2025-12-07,Laptop,90.3,Safe,752662,381,2,Yes
+101221,1035,Christopher Holmes,34,Bangalore,ATM,401194,2025-06-07,Mobile,94.22,Safe,625071,730,5,No
+101222,4651,Christopher Green,22,Delhi,ATM,269997,2025-10-19,Tablet,70.71,Fraud,815162,683,2,No
+101223,4908,Nichole Christian,39,Pune,UPI,454661,2025-06-28,ATM Machine,87.37,Safe,163017,659,6,No
+101224,8993,Alexis Lewis,54,Hyderabad,Online,45960,2025-10-07,Mobile,83.94,Safe,44506,559,1,No
+101225,3267,Ruth Jackson,39,Bangalore,Card Swipe,154741,2025-10-25,ATM Machine,85.08,Fraud,719094,436,6,No
+101226,6921,Tiffany Aguirre,63,Bangalore,Online,254404,2025-04-22,ATM Machine,74.48,Safe,699999,656,2,Yes
+101227,9115,Alicia Howard,38,Pune,ATM,387730,2025-11-08,Mobile,94.0,Fraud,169447,464,1,No
+101228,9955,Brenda Harper DVM,31,Delhi,Net Banking,252625,2025-12-24,Laptop,48.05,Safe,923725,491,3,No
+101229,8526,Deborah Harrington,47,Mumbai,UPI,474483,2025-02-28,Tablet,22.67,Safe,122099,539,1,Yes
+101230,4679,Cory Carter,61,Mumbai,Online,400944,2025-11-10,ATM Machine,85.13,Safe,108151,759,7,No
+101231,6146,Thomas Jackson,47,Pune,Card Swipe,381851,2025-10-14,Laptop,42.89,Safe,669960,825,2,Yes
+101232,9411,Lawrence Villa,34,Delhi,ATM,578,2025-03-29,ATM Machine,46.87,Safe,158713,804,8,No
+101233,6394,Kenneth Soto,63,Bangalore,ATM,244942,2025-03-02,Laptop,45.57,Safe,547232,392,3,Yes
+101234,6476,Marisa Williams,68,Mumbai,Net Banking,336175,2025-11-16,Laptop,88.0,Fraud,244162,342,4,No
+101235,4155,Edward Mueller,20,Mumbai,ATM,235304,2025-11-08,ATM Machine,14.45,Safe,672281,861,2,Yes
+101236,6649,Christopher Mcdonald,37,Indore,ATM,424789,2025-11-08,ATM Machine,5.82,Safe,860650,443,8,No
+101237,3769,Charles Patton,41,Pune,ATM,296769,2025-10-15,Laptop,15.6,Safe,792839,792,7,Yes
+101238,5083,Shannon Medina,53,Pune,Card Swipe,121622,2025-03-28,Laptop,84.82,Safe,367755,457,10,Yes
+101239,2299,Gerald Rogers MD,48,Indore,Online,290295,2025-09-04,Laptop,7.23,Safe,329942,579,8,Yes
+101240,5242,Ryan Rios,73,Delhi,Card Swipe,183501,2025-07-07,Mobile,12.53,Safe,102617,476,3,Yes
+101241,2586,Regina Nguyen,60,Delhi,Card Swipe,304060,2025-11-26,ATM Machine,67.74,Safe,101664,724,7,Yes
+101242,1538,Michelle Roberts,42,Delhi,UPI,12447,2025-10-22,Laptop,87.58,Safe,238333,531,2,No
+101243,2360,Robert Jenkins,65,Delhi,Card Swipe,152899,2025-02-27,Tablet,61.56,Safe,617951,382,8,No
+101244,5779,Christopher Roman,43,Mumbai,ATM,85546,2025-11-06,Tablet,43.56,Safe,519144,300,7,No
+101245,2880,Jessica Hill,68,Hyderabad,Online,312777,2025-03-08,Tablet,52.58,Safe,775836,794,8,No
+101246,9665,Catherine Salas,20,Mumbai,Online,6768,2025-10-25,Mobile,41.24,Safe,991288,421,4,No
+101247,1647,Wendy Howard,42,Indore,Net Banking,205063,2025-07-05,ATM Machine,80.1,Fraud,726525,843,5,Yes
+101248,5760,Dakota Green,34,Hyderabad,UPI,369632,2025-06-20,Laptop,87.37,Safe,834782,360,6,Yes
+101249,7152,James Cook,70,Pune,Online,181293,2025-02-11,ATM Machine,83.25,Safe,721993,358,6,Yes
+101250,3609,Kelly Sherman,30,Hyderabad,UPI,115125,2025-07-19,Tablet,42.78,Safe,676888,630,10,No
+101251,1382,Sarah Higgins,24,Hyderabad,UPI,377885,2025-06-01,Laptop,91.44,Safe,521031,672,7,Yes
+101252,5867,Holly Tran,28,Bangalore,Online,460677,2025-02-08,ATM Machine,94.21,Safe,554016,456,8,Yes
+101253,9068,Anthony Tran,34,Delhi,ATM,57482,2025-05-12,Laptop,50.22,Safe,313453,680,5,Yes
+101254,8153,Sandra Ryan,68,Indore,Card Swipe,451943,2025-04-27,ATM Machine,93.27,Safe,425168,550,2,No
+101255,9532,Mark Rivera,53,Pune,ATM,117763,2025-03-11,Mobile,24.17,Safe,554048,340,2,No
+101256,5579,Nathan Harper,51,Indore,Online,267669,2025-06-23,Tablet,90.96,Fraud,643253,400,5,Yes
+101257,8336,Jennifer Wilson,48,Mumbai,Online,166380,2025-06-19,Mobile,55.63,Safe,703242,348,2,No
+101258,2521,Karen Diaz,54,Delhi,Card Swipe,119473,2025-02-22,Tablet,91.1,Fraud,779530,514,5,Yes
+101259,2846,Stacey Mason,50,Mumbai,Online,446897,2025-11-02,Laptop,96.43,Fraud,615028,396,9,No
+101260,5908,Melissa Gentry,66,Mumbai,Card Swipe,178456,2025-06-10,Tablet,71.94,Fraud,438163,343,4,No
+101261,2156,Jordan Glover,50,Bangalore,UPI,206360,2025-02-03,Laptop,97.66,Fraud,965695,553,6,Yes
+101262,9685,Stephen Woods,52,Indore,Card Swipe,9571,2025-12-20,Mobile,62.08,Safe,790562,604,7,No
+101263,4046,Brandy Smith,24,Bangalore,Net Banking,134505,2025-09-18,Mobile,28.46,Safe,958334,556,9,Yes
+101264,2471,Dr. Douglas Walters,59,Mumbai,Card Swipe,419807,2025-09-17,ATM Machine,73.96,Safe,220794,518,2,Yes
+101265,4145,Kimberly Taylor,58,Mumbai,Online,290895,2025-06-04,Mobile,78.05,Fraud,135345,363,2,No
+101266,4522,Crystal Evans,35,Bangalore,Online,488353,2025-11-10,Tablet,58.78,Safe,271787,433,8,Yes
+101267,1202,Gary Giles,44,Mumbai,ATM,370119,2025-08-26,Laptop,83.34,Safe,429712,737,6,Yes
+101268,8266,Benjamin Fisher,31,Indore,Online,311581,2025-02-22,Mobile,51.19,Safe,228413,719,7,No
+101269,9914,Lorraine Fisher,66,Delhi,Online,201184,2025-02-18,Mobile,4.44,Safe,192055,617,5,Yes
+101270,5759,Janet Munoz,52,Mumbai,Card Swipe,56196,2025-08-16,ATM Machine,56.12,Safe,911663,888,5,No
+101271,3534,Brittany Grant,69,Delhi,UPI,116543,2025-06-01,Mobile,88.48,Safe,651605,847,10,No
+101272,5917,Sara Wyatt,48,Delhi,Online,54988,2025-03-02,ATM Machine,46.6,Safe,411573,750,1,Yes
+101273,2326,David Bryant,37,Hyderabad,Online,52567,2025-03-21,Laptop,90.35,Safe,328395,352,1,Yes
+101274,3930,Levi Long,50,Delhi,UPI,174355,2025-12-02,Mobile,61.41,Safe,337280,522,7,No
+101275,1103,Renee Jones,39,Hyderabad,UPI,134788,2025-07-06,Mobile,45.29,Safe,37741,898,2,Yes
+101276,6124,Reginald Reed,42,Hyderabad,Net Banking,371356,2025-07-27,Mobile,64.88,Safe,971807,774,1,Yes
+101277,2748,John Davis MD,51,Mumbai,UPI,107019,2025-07-28,Mobile,38.44,Safe,608504,318,1,No
+101278,2714,Christopher Moore,28,Delhi,Online,433019,2025-10-11,Mobile,45.74,Safe,486193,435,2,Yes
+101279,4579,Daniel Riley,19,Pune,Net Banking,263416,2025-12-05,Mobile,12.07,Safe,970966,629,9,No
+101280,4250,Maureen Lawrence,19,Indore,ATM,258120,2025-06-04,Mobile,23.75,Safe,998933,592,4,No
+101281,7195,Jose Shah,61,Indore,UPI,224176,2025-03-18,ATM Machine,70.42,Fraud,531223,872,2,No
+101282,7435,Ethan Moore,19,Delhi,Online,233321,2025-10-24,Mobile,51.74,Safe,627609,334,1,Yes
+101283,2365,Roy Johnson,18,Bangalore,Card Swipe,246210,2025-01-05,ATM Machine,13.55,Safe,548035,395,1,Yes
+101284,8479,Dennis Wilkinson,36,Delhi,Net Banking,208252,2025-08-30,Mobile,79.53,Safe,323424,644,4,No
+101285,2685,Lindsey Torres,23,Mumbai,ATM,496597,2025-03-18,Laptop,80.51,Safe,801041,615,1,No
+101286,4476,Alan Lee,63,Hyderabad,ATM,316034,2025-01-08,ATM Machine,98.49,Safe,680326,421,10,No
+101287,3255,Andrea Johnson,20,Delhi,ATM,84756,2025-05-06,Mobile,32.09,Safe,922987,871,6,No
+101288,7147,Sara Brooks,62,Mumbai,UPI,207031,2025-05-24,Tablet,72.05,Safe,93733,687,3,No
+101289,7973,Colton Curry,69,Indore,UPI,353812,2025-12-10,Tablet,23.0,Safe,162246,635,5,No
+101290,7770,Amber Allen,41,Pune,UPI,13922,2025-01-10,Mobile,44.13,Safe,74668,400,6,No
+101291,6766,Dawn Adams,21,Delhi,Net Banking,299265,2025-05-31,Laptop,56.66,Safe,935714,471,2,Yes
+101292,2166,Cynthia Petersen,22,Mumbai,Net Banking,371380,2025-10-02,Laptop,28.73,Safe,994640,418,6,Yes
+101293,8652,Amanda Barrett,25,Mumbai,Card Swipe,359238,2025-02-19,Mobile,54.49,Safe,982801,322,5,No
+101294,9721,Angela King,66,Hyderabad,Online,80908,2025-02-01,Mobile,58.87,Safe,683947,363,5,No
+101295,3416,Lynn Carroll,21,Mumbai,ATM,446213,2025-10-14,Mobile,15.19,Safe,935806,856,8,No
+101296,6476,Christopher Hansen,69,Pune,ATM,364488,2025-08-07,Tablet,42.3,Safe,391649,404,5,No
+101297,3596,Lori Gates,58,Indore,Card Swipe,175397,2025-10-25,Laptop,26.06,Safe,330137,334,2,Yes
+101298,7263,Monique Norris,63,Pune,Online,284686,2025-05-05,Mobile,68.39,Safe,854015,836,2,No
+101299,6329,Cory Miller,34,Bangalore,Net Banking,308170,2025-04-19,Laptop,87.01,Fraud,597527,441,8,Yes
+101300,9986,Alicia Ibarra,73,Pune,UPI,84799,2025-01-29,Mobile,16.18,Safe,874107,458,3,Yes
+101301,1277,Claire Richardson,26,Bangalore,Net Banking,448084,2025-08-02,Laptop,72.36,Fraud,604262,789,5,Yes
+101302,7862,John Richardson,57,Hyderabad,Online,48609,2025-04-30,ATM Machine,17.41,Safe,62049,489,3,Yes
+101303,6417,Cindy Herman MD,26,Indore,Card Swipe,209706,2025-06-29,Mobile,84.12,Safe,980786,809,4,Yes
+101304,3968,Amanda Johnson,72,Delhi,Online,24773,2025-11-21,Tablet,67.25,Safe,262355,567,7,Yes
+101305,7711,Christine Blair,60,Delhi,UPI,215075,2025-07-04,ATM Machine,93.27,Safe,41481,522,2,Yes
+101306,3264,Christopher Best,44,Mumbai,Card Swipe,466834,2025-01-25,ATM Machine,15.2,Safe,281071,450,9,Yes
+101307,1333,Megan Harris,44,Delhi,UPI,61838,2025-10-02,Tablet,7.68,Safe,280499,472,1,No
+101308,6186,Christina Lang,33,Bangalore,Net Banking,401810,2025-01-16,ATM Machine,25.4,Safe,527229,574,10,Yes
+101309,6656,Amy Nash,31,Indore,UPI,163439,2025-06-11,ATM Machine,56.01,Safe,97122,421,6,No
+101310,7127,Kevin Potter,52,Hyderabad,Card Swipe,288702,2025-06-30,Laptop,72.49,Safe,207314,644,5,No
+101311,6390,Elizabeth Salas,25,Indore,Net Banking,277755,2025-07-14,Tablet,2.93,Safe,462716,419,6,No
+101312,7487,Corey Williams,49,Bangalore,Online,48872,2025-04-01,Laptop,63.11,Safe,472781,504,7,Yes
+101313,9942,Richard Lawson,61,Hyderabad,ATM,293582,2025-04-08,Laptop,95.22,Safe,183508,888,8,Yes
+101314,6934,Jennifer White,63,Indore,Online,338677,2025-05-11,Mobile,20.1,Safe,799120,309,2,No
+101315,1463,Maureen Stewart,41,Mumbai,UPI,384387,2025-04-27,Mobile,26.06,Safe,672711,379,6,Yes
+101316,3283,Michael Brown,24,Pune,Online,160764,2025-08-02,Mobile,50.36,Safe,659106,345,3,Yes
+101317,9002,Dr. Kyle Ward,35,Mumbai,ATM,252999,2025-12-25,ATM Machine,82.97,Fraud,21280,626,1,Yes
+101318,6661,Carmen Bryant,39,Delhi,ATM,329420,2025-12-07,Laptop,77.29,Safe,357288,306,3,Yes
+101319,9654,James Price II,27,Mumbai,UPI,308475,2025-03-10,Laptop,80.43,Safe,550260,677,8,No
+101320,6130,Courtney Ayala,30,Mumbai,Card Swipe,362895,2025-05-08,ATM Machine,58.96,Safe,854685,765,8,No
+101321,4320,Kim Rogers,56,Mumbai,Card Swipe,226015,2025-10-05,Laptop,94.63,Fraud,140258,341,2,Yes
+101322,6844,Donald Ford,21,Pune,Net Banking,439134,2025-01-05,Tablet,76.68,Safe,90951,661,10,Yes
+101323,3864,Paul Riley,55,Delhi,UPI,350378,2025-06-03,Tablet,27.15,Safe,183645,598,10,No
+101324,9421,Robert Ward,61,Hyderabad,Card Swipe,313678,2025-10-06,ATM Machine,84.87,Safe,787296,682,4,No
+101325,5361,Beth Perez,60,Bangalore,Card Swipe,186772,2025-02-28,Tablet,1.4,Safe,638099,621,2,No
+101326,5385,Traci Hickman MD,67,Indore,ATM,449635,2025-06-06,ATM Machine,6.47,Safe,762123,607,1,Yes
+101327,6638,Katelyn Medina,28,Mumbai,Net Banking,261904,2025-02-12,Tablet,76.11,Safe,19675,669,7,No
+101328,7928,Carol Bradley,59,Bangalore,ATM,25190,2025-04-04,ATM Machine,40.02,Safe,702801,751,9,Yes
+101329,4216,Eduardo Mitchell,48,Bangalore,Card Swipe,281894,2025-07-29,ATM Machine,72.28,Fraud,852295,571,6,No
+101330,8434,Emily Boyd,40,Indore,ATM,473771,2025-06-23,ATM Machine,71.62,Safe,573607,774,2,No
+101331,4802,Samantha Collins,30,Indore,Net Banking,374253,2025-09-06,Tablet,94.31,Safe,563123,877,8,Yes
+101332,8330,Cathy Wolfe,71,Mumbai,Card Swipe,398602,2025-07-29,Laptop,6.56,Safe,74639,711,6,No
+101333,4660,April Kennedy,43,Hyderabad,ATM,50075,2025-09-06,Mobile,15.2,Safe,876203,447,4,No
+101334,1189,Kimberly Jensen,31,Delhi,Net Banking,59628,2025-06-19,Tablet,61.06,Safe,490728,516,8,No
+101335,2784,Troy Blair,74,Bangalore,Net Banking,99648,2025-03-11,Tablet,62.36,Safe,556995,627,6,Yes
+101336,3621,Mackenzie Welch,45,Indore,Online,80766,2025-06-18,Laptop,81.51,Safe,486142,347,10,No
+101337,5872,Julie Young,38,Indore,UPI,479697,2025-09-01,Mobile,94.57,Fraud,941729,489,9,No
+101338,7006,Benjamin Larson,72,Delhi,UPI,40032,2025-08-01,Laptop,42.33,Safe,399813,681,9,No
+101339,3168,Carol James,70,Mumbai,UPI,246712,2025-04-09,Mobile,79.18,Safe,53197,630,6,Yes
+101340,7244,Elizabeth Butler,59,Bangalore,Card Swipe,184934,2025-04-27,ATM Machine,44.69,Safe,962209,507,1,Yes
+101341,6233,Johnny Diaz,20,Mumbai,Card Swipe,274054,2025-06-24,ATM Machine,23.42,Safe,209986,634,6,No
+101342,1540,Jennifer Clarke,53,Delhi,ATM,355436,2025-05-22,Tablet,97.58,Fraud,731512,563,8,No
+101343,6275,Mark Roberson,56,Bangalore,ATM,197261,2025-03-21,ATM Machine,77.68,Safe,150465,548,1,No
+101344,3345,Laurie Jones,20,Mumbai,ATM,448632,2025-02-08,Tablet,89.31,Fraud,950279,336,7,Yes
+101345,9373,Nathan Lee,70,Pune,Online,344229,2025-12-27,Tablet,31.21,Safe,619171,403,7,Yes
+101346,5530,Debbie Martinez,62,Delhi,Net Banking,68760,2025-12-18,ATM Machine,9.7,Safe,361343,691,10,Yes
+101347,4668,Nicholas Thompson,63,Indore,Net Banking,319753,2025-01-07,Laptop,18.38,Safe,35928,791,8,No
+101348,8822,Ryan Brown,64,Pune,Card Swipe,37778,2025-12-30,Tablet,12.75,Safe,450939,635,6,No
+101349,7773,Matthew Jones,74,Delhi,Online,69518,2025-07-31,ATM Machine,79.01,Safe,393950,567,10,Yes
+101350,4376,Victor Thompson,34,Bangalore,ATM,163228,2025-10-24,Mobile,96.76,Safe,267450,368,7,Yes
+101351,8852,Timothy Travis,66,Mumbai,UPI,218541,2025-12-24,Tablet,62.64,Safe,224724,814,2,No
+101352,6898,John Davis,47,Bangalore,ATM,324581,2025-08-16,Laptop,48.72,Safe,755704,893,4,No
+101353,8375,Logan Roy,53,Bangalore,ATM,353469,2025-02-22,ATM Machine,93.73,Fraud,420127,690,9,Yes
+101354,7752,Paula Martinez,30,Delhi,Card Swipe,485694,2025-05-17,Tablet,65.99,Safe,518418,806,2,No
+101355,9619,John Hernandez,70,Pune,Card Swipe,348825,2025-07-21,Laptop,80.05,Safe,51377,474,6,No
+101356,2191,Marcus Garcia,58,Indore,ATM,417324,2025-10-24,ATM Machine,35.57,Safe,902989,408,9,No
+101357,7180,Steven Vaughn,66,Delhi,Online,263392,2025-09-16,Tablet,96.35,Fraud,621381,721,2,No
+101358,1847,Dr. Megan Mccarty,29,Pune,Net Banking,281625,2025-05-10,Tablet,78.36,Safe,716517,599,4,No
+101359,5129,Christopher Lowe,74,Hyderabad,Card Swipe,272883,2025-06-30,ATM Machine,91.84,Safe,984287,372,8,No
+101360,6584,Thomas Cardenas,32,Hyderabad,Net Banking,201515,2025-05-07,ATM Machine,99.05,Fraud,114356,858,5,Yes
+101361,4636,Bradley Schmidt,53,Mumbai,UPI,82819,2025-06-14,Tablet,98.62,Safe,995261,380,6,Yes
+101362,1278,Larry Barton,22,Delhi,UPI,432498,2025-01-16,Laptop,47.35,Safe,598549,687,10,No
+101363,9695,Joshua Ibarra,36,Hyderabad,Card Swipe,190346,2025-09-18,Tablet,26.24,Safe,298597,589,1,Yes
+101364,6376,Michelle Long,41,Mumbai,Net Banking,291796,2025-01-21,ATM Machine,19.22,Safe,107368,566,8,No
+101365,5185,Ms. Leslie Pope,28,Delhi,UPI,100094,2025-03-18,Mobile,22.29,Safe,225810,753,2,Yes
+101366,5562,Troy Martinez,50,Hyderabad,Card Swipe,308213,2025-12-30,Tablet,4.79,Safe,362554,725,9,Yes
+101367,5079,Kelly Ramos,71,Delhi,Net Banking,456899,2025-02-13,ATM Machine,77.74,Safe,945297,571,3,No
+101368,6344,Michelle Meyer,27,Delhi,Card Swipe,62877,2025-03-18,Laptop,87.75,Safe,226635,698,6,Yes
+101369,4056,Jamie Peterson,20,Delhi,ATM,383134,2025-01-17,ATM Machine,91.07,Fraud,963751,777,1,No
+101370,3269,Elizabeth Todd,52,Indore,Online,216679,2025-04-16,Laptop,95.55,Fraud,232531,458,7,Yes
+101371,1381,Joanne Reyes,72,Delhi,Net Banking,356784,2025-04-21,Tablet,24.53,Safe,847727,475,2,No
+101372,5275,Sharon Cantu,49,Mumbai,Net Banking,33082,2025-12-26,ATM Machine,29.8,Safe,236843,803,1,No
+101373,8048,Robert Hardin,31,Indore,ATM,461436,2025-02-20,Laptop,66.6,Safe,205710,388,7,No
+101374,1509,Christina Lopez,61,Indore,ATM,272101,2025-12-11,Laptop,88.44,Fraud,318764,550,3,No
+101375,8782,Christine Campbell,48,Pune,Net Banking,413395,2025-06-19,Tablet,85.19,Fraud,45171,503,10,No
+101376,9815,Nicholas Wallace,41,Mumbai,Card Swipe,340449,2025-10-15,Mobile,95.87,Fraud,373340,362,6,Yes
+101377,1335,Laura Nunez,45,Hyderabad,Card Swipe,226839,2025-11-01,Mobile,70.15,Safe,328890,404,4,No
+101378,8258,Monica Sanders,31,Delhi,UPI,278040,2025-12-08,Tablet,22.93,Safe,887779,508,5,Yes
+101379,6822,Kyle Wilcox,35,Indore,Card Swipe,402288,2025-11-07,Mobile,96.64,Fraud,861634,636,7,Yes
+101380,6826,Christopher Osborne,50,Bangalore,Online,93291,2025-11-07,Tablet,81.19,Safe,814399,580,1,Yes
+101381,8722,Jennifer Chang,52,Pune,Card Swipe,166715,2025-06-06,ATM Machine,57.4,Safe,34834,447,1,No
+101382,7239,Linda Hart,49,Delhi,Card Swipe,171307,2025-12-04,Laptop,8.51,Safe,484671,815,5,Yes
+101383,4095,Brenda Taylor,71,Delhi,Card Swipe,240393,2025-07-07,Mobile,7.33,Safe,385826,509,8,No
+101384,4800,Benjamin Hernandez,41,Pune,Online,327209,2025-07-31,Tablet,11.23,Safe,974543,611,7,Yes
+101385,5083,Brandi Knox,56,Bangalore,UPI,43802,2025-09-30,Tablet,61.39,Safe,67675,743,10,No
+101386,6971,Barbara Baker,40,Pune,Online,288264,2025-11-21,Laptop,34.17,Safe,388001,690,8,No
+101387,9346,Albert Simmons,42,Hyderabad,UPI,160783,2025-07-12,Mobile,94.74,Fraud,104223,554,7,No
+101388,6720,Barbara Perez,36,Mumbai,Card Swipe,284532,2025-08-29,Tablet,92.73,Safe,278010,693,1,Yes
+101389,5947,Linda Fuentes,46,Bangalore,Online,224536,2025-10-03,Tablet,95.57,Safe,666471,728,8,No
+101390,6316,Justin Patrick,61,Pune,Online,299014,2025-07-24,Laptop,99.26,Fraud,577769,822,6,No
+101391,4839,Sarah Sullivan,33,Pune,UPI,138955,2025-02-23,Tablet,27.56,Safe,362546,827,5,Yes
+101392,8097,Timothy Powell,56,Hyderabad,Net Banking,77537,2025-06-20,Mobile,59.07,Safe,69507,789,5,Yes
+101393,9994,Michelle Jones,75,Hyderabad,Online,21578,2025-07-11,Mobile,10.95,Safe,159132,701,2,Yes
+101394,5183,Travis Watson,65,Bangalore,Card Swipe,100952,2025-08-29,ATM Machine,87.8,Safe,379375,376,6,Yes
+101395,5812,Mark Marshall,58,Delhi,ATM,23051,2025-10-31,Tablet,2.94,Safe,851887,426,10,No
+101396,3119,Nicole Massey,29,Hyderabad,UPI,89671,2025-10-21,ATM Machine,77.21,Safe,144694,481,1,Yes
+101397,2901,Shane Brown,33,Hyderabad,Net Banking,276136,2025-07-25,Mobile,6.32,Safe,308376,900,6,Yes
+101398,6117,Michael Barker,30,Indore,UPI,141491,2025-11-28,Tablet,72.16,Fraud,919446,618,7,Yes
+101399,8306,Andrea Romero,51,Bangalore,Online,417767,2025-12-20,Mobile,91.18,Fraud,774355,575,7,No
+101400,5817,Bobby Evans,24,Pune,Online,489130,2025-11-13,Laptop,32.69,Safe,226563,673,7,Yes
+101401,6225,Alexander Jones,64,Delhi,Net Banking,300945,2025-04-25,Mobile,79.66,Safe,539207,868,8,No
+101402,1164,Tammy Carter,56,Delhi,Card Swipe,315260,2025-05-15,ATM Machine,42.99,Safe,961058,714,8,Yes
+101403,9145,Kaitlyn Burton,72,Indore,ATM,482706,2025-09-12,Tablet,18.35,Safe,693465,446,3,No
+101404,9988,Craig Monroe,28,Pune,UPI,498259,2025-12-16,Laptop,59.88,Safe,298521,561,10,No
+101405,1061,Matthew Marsh,52,Bangalore,Online,30748,2025-09-12,ATM Machine,65.45,Safe,511922,843,8,No
+101406,3884,Jennifer Smith,40,Indore,Card Swipe,19831,2025-12-29,ATM Machine,74.38,Safe,344193,895,5,Yes
+101407,8690,Kathryn Stewart,33,Bangalore,UPI,253547,2025-05-02,ATM Machine,55.63,Safe,535262,797,4,No
+101408,6171,Lisa Young,51,Hyderabad,Net Banking,123053,2025-12-22,Tablet,89.74,Fraud,278991,374,8,No
+101409,8421,Reginald White,75,Pune,Net Banking,204830,2025-08-08,ATM Machine,98.96,Safe,644395,645,7,No
+101410,9505,Alan Wilson,68,Mumbai,Card Swipe,453973,2025-07-24,Laptop,90.43,Fraud,785145,322,7,Yes
+101411,3690,Matthew Estes,28,Mumbai,Card Swipe,369569,2025-11-19,ATM Machine,92.28,Safe,342641,685,6,Yes
+101412,6091,Jeremiah Turner,22,Indore,Net Banking,65966,2025-03-31,Mobile,54.81,Safe,126677,596,2,Yes
+101413,9567,Aaron Cooper,27,Hyderabad,UPI,25474,2025-03-19,Tablet,29.72,Safe,165710,832,4,Yes
+101414,4270,Brenda Gray,29,Mumbai,Card Swipe,70916,2026-01-01,Laptop,95.65,Safe,795027,594,1,Yes
+101415,1539,Jackson Noble,19,Mumbai,Card Swipe,191832,2025-06-16,ATM Machine,24.27,Safe,329412,501,1,Yes
+101416,5412,Victor Alvarez,57,Delhi,UPI,446847,2025-07-01,ATM Machine,14.72,Safe,972654,846,2,Yes
+101417,9982,Emily Lopez,63,Hyderabad,Net Banking,39776,2025-12-15,ATM Machine,72.46,Safe,503191,447,4,No
+101418,3125,Mr. Christopher Pacheco DDS,59,Indore,ATM,192287,2025-02-24,Tablet,12.11,Safe,869846,440,8,No
+101419,9103,Derrick Williams,34,Hyderabad,ATM,313529,2025-09-01,Laptop,62.38,Safe,115114,492,10,No
+101420,4031,Sonya Jones,44,Delhi,Net Banking,15493,2025-06-24,Mobile,75.36,Safe,820321,472,3,No
+101421,5846,Edwin Allen,75,Delhi,UPI,387171,2025-06-06,Tablet,84.91,Fraud,271412,518,3,Yes
+101422,1769,Brenda Bailey,43,Pune,Online,461378,2025-12-02,Tablet,91.99,Safe,75517,793,5,Yes
+101423,6008,Victoria Miller,62,Bangalore,Online,498840,2025-09-22,ATM Machine,28.35,Safe,707984,652,6,No
+101424,7968,Anthony Morris,49,Hyderabad,UPI,319209,2025-06-04,ATM Machine,55.36,Safe,570664,528,5,No
+101425,3463,Alan Reyes,68,Delhi,Net Banking,304675,2025-07-06,Laptop,92.82,Safe,179895,892,7,No
+101426,2051,Carol Jenkins,60,Bangalore,Card Swipe,269294,2025-10-30,Tablet,68.98,Safe,469647,587,4,No
+101427,8293,Mr. David Morgan,52,Pune,UPI,294618,2025-01-26,Tablet,18.36,Safe,756735,315,1,Yes
+101428,4569,Yolanda Moreno,75,Hyderabad,Online,462146,2025-02-25,ATM Machine,97.05,Fraud,408689,837,6,No
+101429,1609,Christopher Sims,44,Hyderabad,Online,339130,2025-10-10,Laptop,98.65,Safe,952707,777,1,Yes
+101430,1636,Jacqueline Harrison,70,Pune,UPI,405917,2025-06-06,Laptop,20.78,Safe,985746,455,2,Yes
+101431,3101,Natalie Anderson,57,Delhi,Online,312858,2025-01-26,Mobile,42.66,Safe,983960,366,1,No
+101432,2595,Melissa Lee,25,Pune,ATM,173043,2025-09-07,Mobile,91.15,Fraud,667087,340,6,No
+101433,7495,Christian Reynolds,38,Indore,ATM,190806,2025-06-17,ATM Machine,15.86,Safe,461368,832,9,Yes
+101434,3495,Christine Bonilla,25,Delhi,Net Banking,496692,2025-07-02,Mobile,99.85,Safe,548763,598,6,Yes
+101435,5250,Jennifer Thomas,49,Bangalore,UPI,445200,2025-03-01,ATM Machine,87.97,Safe,908405,434,7,No
+101436,5675,Keith Anderson,47,Hyderabad,Card Swipe,282299,2025-12-20,Tablet,26.52,Safe,615867,625,7,Yes
+101437,6155,Tammy Fox,51,Delhi,Online,250165,2025-02-12,Mobile,8.64,Safe,134315,325,7,Yes
+101438,5305,Jacob Montoya,18,Bangalore,Card Swipe,179275,2025-10-22,ATM Machine,14.6,Safe,889593,783,2,No
+101439,5269,Tiffany Wilson,62,Bangalore,Card Swipe,336440,2025-08-02,Tablet,72.37,Safe,200654,735,6,No
+101440,3556,Terrance Haynes,28,Mumbai,Online,82604,2025-06-28,Tablet,37.81,Safe,332203,664,4,Yes
+101441,3077,Julie Powers,71,Bangalore,Online,365993,2025-11-05,Mobile,88.76,Safe,169247,329,8,No
+101442,2728,Maria Barker,40,Bangalore,Card Swipe,246345,2025-01-11,ATM Machine,96.29,Safe,740352,477,4,Yes
+101443,5385,Linda Anderson,51,Mumbai,ATM,82939,2025-04-06,ATM Machine,44.68,Safe,741231,817,8,Yes
+101444,8785,Christopher Fisher,28,Delhi,Online,439871,2025-03-28,Laptop,17.06,Safe,80634,311,2,Yes
+101445,2427,Abigail Scott,61,Bangalore,UPI,49696,2025-12-26,Tablet,69.23,Safe,622512,871,5,Yes
+101446,7589,Sonya Mason,62,Indore,Online,394886,2025-09-25,Mobile,82.32,Fraud,307249,900,10,No
+101447,9707,Angela Castro,61,Delhi,Net Banking,174809,2025-10-23,Laptop,90.05,Safe,903082,643,8,Yes
+101448,3506,Thomas Stevenson,36,Pune,UPI,201826,2025-08-30,Tablet,24.69,Safe,854653,529,6,No
+101449,1358,David Mcintosh,28,Indore,Card Swipe,9558,2025-06-14,ATM Machine,17.7,Safe,774732,886,6,Yes
+101450,6052,Mathew Gonzalez,20,Hyderabad,Online,352526,2025-05-17,Laptop,66.34,Safe,819572,766,5,No
+101451,1106,Willie Silva,46,Pune,Card Swipe,396365,2025-07-19,Mobile,94.2,Safe,986446,559,10,No
+101452,6186,James Henderson,20,Delhi,Online,261470,2025-05-28,Mobile,90.58,Safe,310560,426,10,Yes
+101453,7814,Michael Fernandez,66,Pune,ATM,16370,2025-04-25,Laptop,36.28,Safe,968023,636,3,No
+101454,5536,Cynthia Johnson,52,Pune,Net Banking,414125,2025-01-12,Laptop,24.74,Safe,556404,696,4,No
+101455,1908,Anthony Roberts,25,Hyderabad,Net Banking,406569,2025-03-28,Laptop,74.43,Fraud,687339,837,1,No
+101456,4730,Valerie Lee,20,Delhi,Net Banking,207648,2025-12-12,Mobile,25.63,Safe,454388,845,9,No
+101457,6112,Jeffery Roach,67,Hyderabad,UPI,87035,2025-08-16,Mobile,8.59,Safe,279804,736,10,Yes
+101458,6682,Jessica Morgan,61,Indore,UPI,254058,2025-02-27,Laptop,96.72,Safe,49408,766,7,Yes
+101459,6475,Amy Patrick,62,Bangalore,UPI,351523,2025-10-22,Mobile,52.74,Safe,342786,495,6,No
+101460,4518,Matthew Forbes,54,Indore,Card Swipe,317449,2025-08-14,ATM Machine,22.15,Safe,226167,885,2,No
+101461,2880,Timothy Valdez,31,Indore,Card Swipe,18933,2025-08-29,ATM Machine,37.75,Safe,701979,708,4,No
+101462,6070,Vernon David,40,Bangalore,Net Banking,289670,2025-12-17,Laptop,85.25,Safe,754838,365,8,No
+101463,9018,Kevin Jacobs,56,Bangalore,Online,127143,2025-01-25,Mobile,18.2,Safe,248621,383,7,No
+101464,3895,David Smith,75,Mumbai,Card Swipe,212226,2025-09-14,ATM Machine,64.77,Safe,577927,695,4,No
+101465,4257,Danny Hurst,36,Delhi,Card Swipe,93385,2025-05-14,Tablet,35.1,Safe,775983,634,4,No
+101466,5398,Mathew Diaz,69,Mumbai,UPI,128026,2025-09-29,Tablet,41.2,Safe,205924,729,2,Yes
+101467,7351,Dalton Hopkins,38,Delhi,Online,349220,2025-08-05,Laptop,21.34,Safe,404262,757,4,Yes
+101468,8907,Michael Johnston,40,Indore,Card Swipe,207446,2025-04-16,Mobile,13.67,Safe,667524,576,4,No
+101469,1381,Joel Carroll,60,Delhi,ATM,494794,2025-06-08,ATM Machine,95.73,Safe,803668,882,2,No
+101470,2242,Walter Stafford,56,Mumbai,Net Banking,387447,2025-06-19,ATM Machine,78.48,Fraud,632404,665,1,Yes
+101471,5379,Melanie Williams,53,Hyderabad,Online,282189,2025-10-09,Tablet,37.75,Safe,655652,592,1,No
+101472,5749,Dr. Terri Taylor,51,Delhi,UPI,113763,2025-06-16,ATM Machine,42.91,Safe,854008,566,5,No
+101473,4457,Sarah Wilson,43,Mumbai,Online,388662,2025-12-30,Laptop,88.05,Fraud,239351,833,9,Yes
+101474,4103,Jennifer Ross,47,Indore,Net Banking,454716,2025-03-12,Mobile,57.27,Safe,349263,636,7,Yes
+101475,4004,Samantha Decker,51,Indore,UPI,75408,2025-03-15,Mobile,64.6,Safe,23023,668,2,Yes
+101476,9983,Brian Grimes,62,Indore,Card Swipe,355774,2025-07-30,Tablet,27.95,Safe,463621,467,5,No
+101477,5517,Courtney Harrington,41,Hyderabad,Online,229420,2025-01-14,ATM Machine,77.33,Fraud,589399,761,2,No
+101478,9131,Melissa Haas,44,Delhi,UPI,154491,2025-03-08,ATM Machine,81.07,Safe,700044,385,6,Yes
+101479,1211,Beth Snyder MD,22,Bangalore,Card Swipe,408916,2025-06-28,Mobile,39.17,Safe,400856,408,8,No
+101480,6961,Lisa Byrd,63,Mumbai,Online,227824,2025-01-31,Mobile,83.23,Safe,962370,326,7,No
+101481,9301,Barbara Lopez,52,Delhi,Online,41753,2025-09-29,Mobile,43.65,Safe,829660,324,8,Yes
+101482,9049,Lori Hill,25,Indore,Net Banking,198831,2025-08-22,Mobile,83.1,Fraud,798834,380,9,Yes
+101483,7928,Sarah Garza,60,Hyderabad,Online,3947,2025-05-09,Mobile,77.83,Safe,904034,697,1,Yes
+101484,4678,Emily Gardner,72,Bangalore,Net Banking,461350,2025-10-10,Mobile,76.86,Fraud,476034,845,2,No
+101485,1879,Joshua Jones,75,Hyderabad,Online,384628,2025-06-28,Laptop,81.34,Safe,685814,782,6,No
+101486,3018,Evan Lucas,59,Mumbai,UPI,412023,2025-05-01,Tablet,32.64,Safe,462754,554,2,No
+101487,1539,Sara Knight,33,Indore,UPI,46121,2025-08-19,Mobile,17.0,Safe,587374,575,9,No
+101488,7358,David Johnson,62,Delhi,Online,329417,2025-09-10,Mobile,93.24,Fraud,95635,700,4,No
+101489,2298,Sarah Morrison,40,Indore,Card Swipe,263743,2025-09-08,Tablet,28.01,Safe,932489,333,5,No
+101490,6686,Phillip Bates,70,Mumbai,Net Banking,392499,2025-08-17,ATM Machine,89.16,Safe,883693,475,2,No
+101491,4553,Andre Boyd,46,Pune,UPI,488476,2025-01-26,ATM Machine,87.17,Fraud,872110,478,3,Yes
+101492,4548,Jose Snyder,23,Hyderabad,UPI,201764,2025-11-25,ATM Machine,99.06,Fraud,211594,425,8,Yes
+101493,9192,Abigail Jones,44,Indore,Online,132324,2025-04-12,Mobile,80.09,Fraud,106230,426,4,No
+101494,9202,Kevin Morales,59,Bangalore,UPI,248833,2025-02-06,Mobile,89.07,Fraud,377602,491,3,No
+101495,1893,Brandon Tucker,19,Bangalore,Net Banking,229063,2025-08-18,Tablet,55.68,Safe,335418,504,5,No
+101496,8178,Amanda Cole,64,Hyderabad,Net Banking,487834,2025-09-12,Mobile,99.73,Safe,558190,536,3,Yes
+101497,5441,Chelsea Johnston,19,Hyderabad,ATM,418970,2025-07-14,ATM Machine,76.5,Safe,135704,775,5,No
+101498,2232,Mrs. Terri Tran,47,Pune,Card Swipe,424306,2025-09-23,ATM Machine,36.15,Safe,721823,724,9,No
+101499,2021,Chad Brock,45,Pune,ATM,388471,2025-07-19,Mobile,97.82,Safe,516507,329,4,No
+101500,6453,Daniel Elliott,30,Pune,ATM,428435,2025-08-29,Tablet,53.39,Safe,871808,433,8,No
+101501,7042,John Vincent,73,Mumbai,UPI,455076,2025-10-07,ATM Machine,13.3,Safe,151752,734,6,No
+101502,2844,Kenneth White,62,Indore,ATM,76020,2025-12-14,ATM Machine,52.46,Safe,946114,746,2,No
+101503,2517,Courtney Davis,60,Mumbai,Card Swipe,302017,2025-02-12,Mobile,87.19,Fraud,620360,727,2,Yes
+101504,4264,Carrie Thomas,20,Hyderabad,ATM,210084,2025-05-18,Mobile,8.89,Safe,424555,328,7,No
+101505,6056,Courtney Mills,22,Pune,Card Swipe,104182,2025-04-05,Tablet,38.4,Safe,480140,837,7,Yes
+101506,7520,Taylor Johnson,52,Delhi,ATM,457612,2025-07-13,Tablet,14.33,Safe,984273,756,8,No
+101507,9406,Randy Mills,18,Pune,Net Banking,483500,2025-12-31,Laptop,78.19,Fraud,734100,535,4,No
+101508,1898,Seth Woods,58,Bangalore,Online,44037,2025-04-21,Laptop,87.08,Safe,367619,779,3,Yes
+101509,9316,Ashley Baker,34,Pune,ATM,147493,2025-02-25,ATM Machine,42.9,Safe,447745,367,4,No
+101510,4373,Ashley Carr,65,Bangalore,Online,213082,2025-12-04,ATM Machine,13.55,Safe,354477,669,5,No
+101511,1138,Brian Potter,69,Delhi,ATM,492344,2025-08-10,Tablet,41.73,Safe,702055,490,8,No
+101512,6988,Victoria Delgado,71,Bangalore,Net Banking,136464,2025-07-18,Laptop,20.96,Safe,298402,790,2,No
+101513,3290,Eddie Rice,34,Bangalore,Card Swipe,138883,2025-02-09,ATM Machine,68.04,Safe,471056,853,9,Yes
+101514,5286,Michael Campbell,58,Delhi,Card Swipe,216174,2025-07-11,Laptop,75.83,Safe,377235,480,7,No
+101515,8817,Stephen Hebert,41,Hyderabad,ATM,265968,2025-12-07,ATM Machine,82.14,Fraud,627886,868,2,No
+101516,8167,Reginald Moore,52,Hyderabad,ATM,16046,2025-08-05,Tablet,69.51,Safe,349666,534,9,No
+101517,4911,Brett Barton,35,Delhi,Online,252698,2025-02-24,ATM Machine,94.26,Fraud,110898,839,7,No
+101518,8271,Sharon Goodwin,62,Indore,Card Swipe,351613,2025-01-26,ATM Machine,96.69,Safe,429113,554,8,No
+101519,5033,Angela Ramos,55,Pune,Card Swipe,289636,2025-08-02,ATM Machine,63.45,Safe,502869,651,5,No
+101520,5075,David Russo,32,Pune,Online,382822,2025-07-15,Tablet,17.02,Safe,987956,528,5,Yes
+101521,6129,Mia Davis,20,Bangalore,UPI,129176,2025-03-12,Tablet,99.01,Safe,175266,771,4,Yes
+101522,8074,Jason Stephens,38,Bangalore,UPI,19148,2025-08-17,Tablet,17.75,Safe,49458,588,5,No
+101523,8762,Kathryn Ward,60,Indore,UPI,243584,2025-03-14,Tablet,34.97,Safe,265647,880,4,Yes
+101524,9475,Michelle Wilson,44,Indore,Card Swipe,41490,2025-10-18,ATM Machine,83.65,Safe,730986,392,9,No
+101525,3841,Devin Mueller,59,Pune,Online,90327,2025-12-10,ATM Machine,46.63,Safe,912894,700,8,Yes
+101526,3910,Sarah Rivera,55,Hyderabad,ATM,54862,2025-01-20,Laptop,86.41,Safe,143615,643,1,Yes
+101527,6222,Ms. Holly Sparks,47,Delhi,UPI,137787,2025-06-11,Mobile,60.1,Safe,982912,585,3,Yes
+101528,5747,Stacy Lozano,24,Indore,Net Banking,377127,2025-10-18,Mobile,99.1,Fraud,178402,751,8,Yes
+101529,3792,Craig Henderson,36,Mumbai,UPI,166735,2025-11-21,ATM Machine,47.88,Safe,237498,678,5,Yes
+101530,1509,Jerry Thompson,72,Bangalore,Online,481508,2025-09-07,Tablet,5.59,Safe,483081,346,4,No
+101531,1628,James Maddox,40,Indore,Online,337127,2025-03-29,Laptop,38.52,Safe,284530,820,8,No
+101532,1746,Raymond Carpenter,74,Mumbai,Online,226951,2025-07-24,Mobile,72.16,Fraud,870845,470,9,No
+101533,1632,Aaron Stewart,51,Indore,UPI,381458,2025-11-25,ATM Machine,82.82,Safe,808176,308,5,No
+101534,5690,Antonio Montes,27,Pune,Online,125858,2025-10-31,ATM Machine,67.58,Safe,618408,336,3,Yes
+101535,4905,Stephanie Chang,52,Pune,Card Swipe,151033,2025-05-04,Laptop,77.9,Safe,491826,898,9,Yes
+101536,2680,James Jones,56,Hyderabad,UPI,435014,2025-10-27,Tablet,96.1,Safe,719231,670,9,Yes
+101537,2667,Johnny Fuller,72,Delhi,Net Banking,412419,2025-03-05,Tablet,4.85,Safe,832519,303,10,No
+101538,4665,Stephanie Reed,52,Indore,UPI,404768,2025-10-31,Mobile,53.68,Safe,109036,806,1,No
+101539,9445,Stephen Thomas,56,Indore,ATM,72382,2025-06-22,Mobile,70.41,Safe,627309,499,2,No
+101540,8591,Richard Moses,41,Bangalore,Net Banking,68366,2025-01-29,Laptop,97.35,Safe,243768,463,1,No
+101541,7797,Whitney Nguyen,52,Hyderabad,Card Swipe,347325,2025-09-30,ATM Machine,68.92,Safe,785611,776,8,Yes
+101542,8303,Johnny Miller,44,Indore,Online,253619,2025-02-15,ATM Machine,86.02,Safe,321284,350,8,No
+101543,5234,William Wade,40,Delhi,ATM,412371,2025-07-15,Mobile,78.63,Fraud,797960,838,7,No
+101544,4559,Kayla Ho,19,Mumbai,ATM,307150,2025-05-22,Mobile,88.32,Safe,430798,630,10,No
+101545,6418,Gina Baxter,39,Pune,ATM,482766,2025-06-11,Laptop,85.42,Safe,441400,755,2,Yes
+101546,9514,Leon Moore,63,Hyderabad,Card Swipe,380321,2025-06-25,Tablet,70.21,Safe,539547,640,8,Yes
+101547,6317,Danielle Mueller,54,Mumbai,Card Swipe,322632,2025-07-09,ATM Machine,57.48,Safe,900839,870,9,Yes
+101548,1117,John Jones,47,Pune,ATM,46600,2025-03-04,ATM Machine,43.98,Safe,491903,551,5,Yes
+101549,1297,Zachary Mcdaniel,23,Bangalore,Online,264762,2025-01-13,Laptop,81.34,Fraud,230980,779,9,No
+101550,1763,Ruben King,37,Hyderabad,ATM,262498,2025-12-23,Tablet,61.59,Safe,45605,452,3,No
+101551,9055,Kimberly Benson,27,Indore,Net Banking,1720,2025-05-04,ATM Machine,30.72,Safe,286195,401,1,Yes
+101552,2566,Elizabeth Braun,51,Delhi,UPI,389630,2025-03-17,Mobile,98.58,Safe,660956,510,1,No
+101553,2196,Nathan Russell,29,Hyderabad,ATM,415749,2025-06-05,ATM Machine,20.99,Safe,797698,413,1,Yes
+101554,7543,David Glass,46,Pune,Online,19048,2025-12-19,Mobile,28.84,Safe,599924,772,1,No
+101555,2351,Amanda Hart,68,Hyderabad,ATM,190684,2025-11-24,Laptop,83.47,Fraud,955448,821,8,Yes
+101556,2763,Jeanne Bradley,71,Bangalore,Net Banking,263192,2025-05-04,Tablet,63.18,Safe,320542,313,2,Yes
+101557,9556,Robert Waller,18,Mumbai,Card Swipe,53671,2025-12-18,Tablet,1.67,Safe,231155,488,3,No
+101558,8530,Christopher Flores,39,Indore,ATM,486309,2025-01-22,ATM Machine,72.45,Fraud,622587,646,5,Yes
+101559,9475,Laura Barnes,71,Mumbai,Net Banking,214107,2025-12-29,Tablet,84.96,Safe,399802,822,1,No
+101560,4167,Ashley Ward,18,Hyderabad,UPI,149462,2025-05-30,Laptop,69.45,Safe,392615,369,4,No
+101561,5195,Vicki Murray,56,Indore,ATM,250186,2025-11-18,ATM Machine,80.36,Safe,831757,548,2,Yes
+101562,4709,Kevin Black,69,Indore,Net Banking,414531,2025-06-15,ATM Machine,92.47,Fraud,213057,484,1,Yes
+101563,4465,Michael Baxter,65,Pune,Card Swipe,310883,2025-04-22,Mobile,96.09,Safe,15095,301,5,Yes
+101564,9174,Collin Lester,38,Pune,Card Swipe,99895,2025-02-06,Tablet,44.86,Safe,629201,790,10,No
+101565,7766,Jennifer French,74,Pune,UPI,27625,2025-05-25,Tablet,39.53,Safe,240717,707,2,No
+101566,8194,Michael Castillo,70,Pune,Online,138271,2025-12-16,Mobile,86.02,Safe,449848,606,1,Yes
+101567,2593,Samuel Arroyo,55,Hyderabad,UPI,32353,2025-06-17,Mobile,8.95,Safe,979634,637,3,No
+101568,9752,Noah Martin,62,Delhi,UPI,309410,2025-03-16,Laptop,90.22,Safe,192691,729,5,Yes
+101569,9007,Todd Farmer,22,Bangalore,ATM,368239,2025-03-17,ATM Machine,80.75,Fraud,536466,318,9,Yes
+101570,9590,Dominique Ramos,63,Delhi,UPI,100481,2025-07-04,Laptop,4.57,Safe,870023,836,9,Yes
+101571,3120,Danielle Jackson,19,Delhi,Net Banking,217314,2025-02-01,ATM Machine,88.06,Safe,45688,787,2,No
+101572,9499,Richard Stephens,33,Pune,Card Swipe,15372,2025-09-28,Tablet,20.6,Safe,630447,605,2,Yes
+101573,2087,Maria Beasley,48,Bangalore,Card Swipe,426862,2025-03-31,ATM Machine,86.13,Fraud,938868,810,2,No
+101574,4987,Gary Vang,33,Delhi,Net Banking,459481,2025-08-28,Mobile,93.78,Safe,968743,338,4,Yes
+101575,4498,Paul Myers,61,Mumbai,Card Swipe,143421,2025-10-14,Mobile,72.98,Safe,332106,582,3,No
+101576,8279,Craig Tate,35,Pune,ATM,258579,2025-03-09,ATM Machine,51.55,Safe,398472,682,7,Yes
+101577,8476,Angela Anderson,47,Pune,Online,219300,2025-09-18,ATM Machine,45.19,Safe,437712,751,10,Yes
+101578,7021,Jennifer Estes,54,Hyderabad,ATM,422529,2025-12-13,Laptop,43.46,Safe,611352,715,10,Yes
+101579,7427,Antonio Giles,19,Hyderabad,Online,185533,2025-08-02,Tablet,83.91,Safe,536366,888,10,No
+101580,3513,Melissa Ramos,63,Bangalore,Online,424436,2025-09-07,Tablet,94.62,Fraud,996542,669,9,No
+101581,6043,Patrick Stone,38,Bangalore,Card Swipe,107489,2025-03-05,ATM Machine,97.15,Safe,581720,368,2,Yes
+101582,4447,Teresa Gutierrez,38,Delhi,UPI,434460,2025-08-13,Laptop,89.0,Safe,502287,845,4,Yes
+101583,7142,April Powers,73,Delhi,Card Swipe,142366,2025-11-27,ATM Machine,92.98,Safe,205563,330,7,No
+101584,4628,Nathaniel Morrison,36,Indore,Net Banking,396731,2025-06-26,Tablet,60.46,Safe,667500,732,10,Yes
+101585,8713,Ryan Morgan,75,Mumbai,Net Banking,236526,2025-06-10,ATM Machine,62.29,Safe,83793,552,8,Yes
+101586,7915,Christopher Williams,28,Indore,Online,5069,2025-05-21,ATM Machine,16.19,Safe,931261,750,7,No
+101587,2106,Eugene Griffith,35,Bangalore,Net Banking,172003,2025-08-07,Mobile,17.42,Safe,366234,781,10,No
+101588,7888,Christopher Ellison,32,Indore,Net Banking,334098,2025-01-30,ATM Machine,17.35,Safe,133760,619,3,Yes
+101589,8432,Andrea Hahn,63,Indore,Card Swipe,18068,2025-02-13,Laptop,8.53,Safe,546638,411,3,No
+101590,7574,Jessica Scott,42,Bangalore,Card Swipe,383943,2025-05-25,Laptop,79.84,Safe,547401,892,3,No
+101591,8452,Mary Hester,70,Delhi,Online,376983,2025-12-14,ATM Machine,64.35,Safe,145729,654,4,Yes
+101592,2430,Lisa Yang,61,Pune,Card Swipe,342191,2025-10-05,Tablet,87.28,Fraud,299141,464,6,No
+101593,4242,David Jimenez,34,Hyderabad,UPI,210262,2025-10-26,Tablet,44.02,Safe,632167,752,9,Yes
+101594,1107,Jonathan Scott,33,Indore,UPI,236289,2025-10-19,Laptop,90.46,Safe,768966,620,7,Yes
+101595,6063,Andrew Mclean,57,Indore,UPI,210105,2025-06-16,Laptop,82.1,Fraud,465326,824,3,No
+101596,2024,Joseph Rojas,54,Mumbai,UPI,140517,2025-12-14,Mobile,73.38,Safe,382799,508,10,Yes
+101597,3874,Brandon Schmidt,21,Mumbai,UPI,497977,2025-02-12,Mobile,73.44,Safe,185701,886,7,No
+101598,1997,Nicole Owens,33,Delhi,ATM,470278,2025-02-09,Mobile,51.77,Safe,490446,732,5,Yes
+101599,2115,Jennifer Taylor,49,Pune,Card Swipe,81622,2025-02-14,Mobile,8.78,Safe,472883,756,5,Yes
+101600,2841,Christopher Scott,45,Hyderabad,ATM,116199,2025-07-09,Laptop,15.05,Safe,727542,830,1,Yes
+101601,9344,Ryan Valdez,57,Hyderabad,Online,92550,2025-07-04,ATM Machine,23.62,Safe,308099,433,3,Yes
+101602,6502,Arthur Perez,58,Delhi,Net Banking,76637,2025-07-19,Mobile,43.63,Safe,51548,366,2,Yes
+101603,8270,Brittney Nunez,26,Indore,Card Swipe,431492,2025-02-19,Mobile,30.38,Safe,732184,526,6,No
+101604,7506,Elizabeth White,32,Mumbai,ATM,401131,2025-03-18,Laptop,80.79,Safe,232313,404,7,No
+101605,8817,Tony Owen,42,Hyderabad,ATM,432980,2025-02-05,Tablet,65.72,Safe,310993,706,4,No
+101606,1391,Jennifer Bell,66,Bangalore,Net Banking,358076,2025-03-31,Laptop,7.1,Safe,755288,441,2,Yes
+101607,5428,April Martin,59,Indore,ATM,4453,2025-07-21,Tablet,19.14,Safe,479892,762,2,No
+101608,1099,Kristen Richmond,63,Bangalore,Net Banking,275407,2025-03-30,Mobile,6.96,Safe,132582,466,5,Yes
+101609,3141,Jennifer Gonzalez,37,Bangalore,Card Swipe,68533,2025-05-28,Laptop,29.36,Safe,408871,706,6,No
+101610,8360,John Reynolds,51,Hyderabad,Card Swipe,107792,2025-07-02,Mobile,11.04,Safe,135056,408,6,Yes
+101611,8495,Jennifer Hernandez,67,Bangalore,Net Banking,191106,2025-01-28,Mobile,96.83,Safe,438019,601,8,No
+101612,7675,Jill Patrick,48,Mumbai,UPI,114456,2025-09-09,Laptop,56.7,Safe,454136,477,4,No
+101613,4337,Andrew Greene,52,Mumbai,Card Swipe,86000,2025-01-08,ATM Machine,42.89,Safe,314426,853,1,No
+101614,1744,Carol Taylor,34,Indore,Card Swipe,438820,2025-01-03,Tablet,1.78,Safe,609505,609,10,Yes
+101615,6602,Victoria Lee,38,Mumbai,Online,144093,2025-02-15,Tablet,59.66,Safe,579120,686,5,No
+101616,3729,Juan Wilson,37,Pune,ATM,148157,2025-03-31,ATM Machine,96.13,Safe,805446,390,4,Yes
+101617,1418,Kristin Moore,67,Bangalore,Net Banking,222696,2025-02-23,ATM Machine,77.47,Safe,187765,347,10,No
+101618,9334,Brittany Fletcher,31,Hyderabad,Card Swipe,317906,2025-09-12,Tablet,58.98,Safe,235133,704,9,No
+101619,3073,Brian Buchanan,63,Hyderabad,UPI,444963,2025-03-11,Mobile,32.95,Safe,442934,779,9,No
+101620,5180,Bryan Burke,71,Indore,UPI,175865,2025-04-24,ATM Machine,81.75,Safe,662127,831,6,No
+101621,3791,James White,57,Pune,UPI,275569,2025-07-10,ATM Machine,27.46,Safe,228536,718,10,Yes
+101622,5834,Mike Lloyd,39,Delhi,Card Swipe,395411,2025-06-19,Laptop,87.06,Fraud,54748,848,10,Yes
+101623,8238,Ryan Wheeler,30,Indore,Online,97250,2025-04-15,Laptop,18.03,Safe,709796,853,6,Yes
+101624,1314,Jason Roberson,28,Mumbai,ATM,178741,2025-09-09,Tablet,16.58,Safe,99753,713,5,No
+101625,3682,Stacy May,57,Pune,Net Banking,9245,2025-09-12,ATM Machine,34.18,Safe,397308,739,4,No
+101626,6808,Melissa Brown,63,Indore,Card Swipe,498066,2025-02-13,ATM Machine,73.39,Fraud,159993,311,5,No
+101627,8472,Jessica Nunez,26,Pune,ATM,437143,2025-06-29,Laptop,72.61,Safe,236576,650,4,No
+101628,1942,Rachel Bradford,42,Bangalore,Online,345587,2025-01-03,ATM Machine,62.42,Safe,15684,327,8,Yes
+101629,5506,Cody Murphy,50,Pune,ATM,368463,2025-11-21,ATM Machine,97.05,Safe,483908,721,7,Yes
+101630,1318,Rachel Davis,21,Bangalore,Net Banking,118049,2025-09-19,Tablet,97.62,Fraud,875701,639,1,Yes
+101631,4195,Mr. Robert Johnston,35,Mumbai,ATM,369469,2025-02-11,Tablet,40.69,Safe,684121,689,6,No
+101632,1913,Alex Jennings,30,Bangalore,Online,85750,2025-10-16,Tablet,81.19,Safe,897195,747,9,Yes
+101633,9753,Austin Clark,25,Bangalore,Online,334474,2025-01-15,Laptop,32.74,Safe,14366,379,3,Yes
+101634,2188,Joshua Powell,39,Pune,UPI,169329,2025-08-29,ATM Machine,4.17,Safe,140753,702,10,No
+101635,2990,Walter Torres,24,Hyderabad,Card Swipe,110194,2025-05-23,Laptop,71.55,Safe,743306,562,4,Yes
+101636,7388,Michael Chen,75,Pune,ATM,72236,2025-12-20,Mobile,85.88,Safe,61495,396,9,Yes
+101637,5413,Melanie Love,71,Indore,Net Banking,199108,2025-02-16,Laptop,27.11,Safe,545877,510,1,Yes
+101638,2328,Jonathan Miller,64,Mumbai,UPI,16901,2025-03-14,Mobile,67.54,Safe,988237,795,4,No
+101639,3892,Philip Adams,51,Bangalore,ATM,116739,2025-01-11,Tablet,40.95,Safe,450471,774,6,Yes
+101640,9240,Thomas Mills,56,Indore,Net Banking,315775,2025-09-07,Tablet,57.08,Safe,895908,448,1,Yes
+101641,3135,Jordan Wilkerson,60,Hyderabad,ATM,117591,2025-10-07,Laptop,77.38,Fraud,608047,566,5,Yes
+101642,1320,Eric Hart,29,Mumbai,Net Banking,422787,2025-09-05,Mobile,22.75,Safe,492328,553,4,Yes
+101643,6097,Robert Smith,27,Mumbai,UPI,338067,2025-09-28,Mobile,10.04,Safe,85828,411,4,Yes
+101644,3120,Joseph Olson,21,Delhi,ATM,336121,2025-08-19,Tablet,7.08,Safe,198529,841,10,Yes
+101645,5307,Melissa Oconnor,25,Pune,Online,90807,2025-04-01,Laptop,98.83,Safe,862666,776,6,Yes
+101646,5304,Natalie Edwards,69,Indore,ATM,431221,2025-12-16,Tablet,95.28,Safe,828646,643,2,No
+101647,9511,Megan Jones,66,Hyderabad,ATM,330327,2025-05-20,Mobile,33.8,Safe,630541,815,9,Yes
+101648,8172,Victoria Gutierrez,34,Bangalore,Net Banking,211031,2025-07-22,Mobile,65.03,Safe,919578,689,5,Yes
+101649,3160,Amanda Andrade,49,Bangalore,UPI,116753,2025-09-05,Mobile,98.17,Safe,87416,459,5,Yes
+101650,5027,Kayla Benitez,20,Delhi,UPI,339466,2025-10-16,ATM Machine,12.28,Safe,681087,520,1,Yes
+101651,5577,John Cross,53,Mumbai,Net Banking,8593,2025-01-11,Tablet,60.55,Safe,808671,413,5,Yes
+101652,4377,Jared Anderson,58,Bangalore,UPI,193550,2025-12-04,ATM Machine,42.05,Safe,32861,567,4,No
+101653,9898,Kenneth Andrade,48,Indore,Net Banking,101541,2025-08-31,ATM Machine,4.92,Safe,976906,817,7,No
+101654,7757,Cameron Dominguez,61,Mumbai,Online,211561,2025-09-08,Laptop,48.75,Safe,819090,808,9,Yes
+101655,4136,Christopher Joseph,75,Pune,Net Banking,219786,2025-12-14,Laptop,9.8,Safe,276433,879,9,No
+101656,7333,Ernest Smith,41,Indore,UPI,421074,2025-08-04,Laptop,4.59,Safe,996403,710,4,Yes
+101657,9449,Marissa Brown,30,Pune,Card Swipe,16820,2025-01-23,Tablet,2.21,Safe,886425,763,7,No
+101658,5613,Jordan Campbell,35,Delhi,Net Banking,98182,2025-07-15,ATM Machine,33.13,Safe,399554,831,6,No
+101659,4169,Andrew Smith,64,Mumbai,Online,262207,2025-01-01,Tablet,80.68,Fraud,310223,818,3,No
+101660,3461,Jordan Rogers,55,Bangalore,Card Swipe,139538,2025-11-24,Laptop,1.21,Safe,825781,503,5,Yes
+101661,3485,Mr. Charles Fisher,43,Delhi,ATM,420027,2025-02-21,Tablet,11.67,Safe,984459,436,2,No
+101662,4511,Victoria Foster,23,Delhi,Online,144778,2025-05-03,Tablet,58.31,Safe,674991,460,8,No
+101663,5341,William Davis,54,Mumbai,Net Banking,491008,2025-11-12,Tablet,74.38,Fraud,734431,880,5,Yes
+101664,9542,Whitney Lopez,73,Indore,Online,30331,2025-09-02,ATM Machine,74.12,Safe,529270,360,2,Yes
+101665,1532,Gerald Ross,73,Hyderabad,Net Banking,446379,2025-11-04,Tablet,16.23,Safe,861009,751,4,No
+101666,8052,Lisa Frederick,56,Pune,Card Swipe,174424,2025-12-25,Tablet,57.91,Safe,169719,670,5,No
+101667,8607,Kathryn Perez,62,Delhi,ATM,38424,2025-07-31,Tablet,89.94,Safe,783571,762,5,Yes
+101668,5954,Elizabeth Clark,32,Bangalore,UPI,399900,2025-10-06,Tablet,92.84,Fraud,833054,850,8,Yes
+101669,1626,Lisa Martinez,33,Hyderabad,UPI,313473,2025-09-03,Tablet,99.41,Safe,369755,509,8,Yes
+101670,7637,Megan Sutton,45,Delhi,Card Swipe,285460,2025-08-06,Mobile,45.6,Safe,610384,879,4,Yes
+101671,8777,Rebecca Miller,22,Indore,Net Banking,257175,2025-09-05,Laptop,71.24,Safe,998265,602,1,Yes
+101672,3021,Samantha Morris,56,Delhi,Net Banking,64552,2025-10-02,Mobile,40.04,Safe,291657,551,1,No
+101673,4673,Kathleen Waller,72,Indore,Card Swipe,371483,2025-07-07,Tablet,40.12,Safe,204946,672,6,Yes
+101674,2105,Jennifer Davidson,73,Bangalore,UPI,235880,2025-03-23,Laptop,99.1,Fraud,581236,415,6,Yes
+101675,7732,Briana Baker,51,Mumbai,Card Swipe,372151,2025-07-04,ATM Machine,82.29,Fraud,740113,376,9,Yes
+101676,1832,Justin West,61,Delhi,ATM,253990,2025-07-02,Tablet,74.85,Safe,774473,465,1,No
+101677,6488,Matthew Hall,73,Mumbai,Net Banking,51158,2025-12-25,Tablet,7.93,Safe,795310,381,4,No
+101678,5042,Scott Henderson,64,Indore,UPI,257345,2025-04-07,ATM Machine,92.0,Safe,256982,838,6,No
+101679,2749,James Owen,34,Delhi,Net Banking,437219,2025-08-05,Mobile,60.65,Safe,102221,486,5,Yes
+101680,3896,Ashley Pacheco,64,Pune,UPI,341458,2025-02-17,Mobile,76.2,Safe,435497,564,7,Yes
+101681,3203,Dana Clay,32,Hyderabad,Card Swipe,13442,2025-05-13,Mobile,36.78,Safe,420950,303,3,Yes
+101682,1993,Sherry Morrison,39,Mumbai,UPI,86034,2025-07-03,Mobile,22.94,Safe,497425,595,9,No
+101683,1997,Mr. Phillip Stewart,51,Indore,Card Swipe,149142,2025-08-27,Mobile,16.75,Safe,735637,818,6,No
+101684,9576,Erik Ortiz,46,Bangalore,UPI,487458,2025-03-06,ATM Machine,96.13,Safe,17865,831,5,Yes
+101685,7088,Andre Carter,37,Delhi,UPI,247271,2025-07-02,Laptop,6.43,Safe,64965,563,2,No
+101686,2437,William Taylor,69,Pune,Online,170663,2025-05-09,ATM Machine,37.72,Safe,164906,374,3,No
+101687,1515,John Donaldson,31,Delhi,ATM,137520,2025-05-18,Laptop,84.95,Safe,821125,485,5,No
+101688,2572,Joseph Lewis,31,Delhi,Card Swipe,379799,2025-09-25,Mobile,3.2,Safe,906738,699,4,No
+101689,8561,Diamond Williams,19,Hyderabad,Net Banking,424918,2025-02-08,Mobile,61.52,Safe,528094,618,1,Yes
+101690,7962,John Keller,39,Indore,UPI,13311,2025-05-13,Laptop,74.77,Safe,797686,772,4,No
+101691,6470,Aaron Mcfarland,68,Mumbai,UPI,416481,2025-08-08,Mobile,51.78,Safe,395037,601,8,No
+101692,3407,Michael Phillips,28,Bangalore,Online,350946,2025-12-16,ATM Machine,2.72,Safe,190681,866,6,No
+101693,5941,Amanda Good,73,Indore,Online,406240,2025-06-09,Mobile,32.05,Safe,682457,315,2,Yes
+101694,5496,Megan Garcia,55,Pune,Net Banking,31622,2025-12-21,Mobile,91.35,Safe,979721,444,6,No
+101695,1554,Phillip Hunter,74,Indore,UPI,45352,2025-09-09,Tablet,97.87,Safe,672414,383,1,Yes
+101696,7501,Kelsey Lester,52,Pune,UPI,204653,2025-12-10,Tablet,2.06,Safe,674618,655,4,No
+101697,4352,Kevin Leonard,36,Mumbai,Card Swipe,120154,2025-11-21,Tablet,12.8,Safe,967280,376,2,No
+101698,9893,James Gonzales,49,Mumbai,Online,72869,2025-03-18,Tablet,95.66,Safe,122548,759,5,Yes
+101699,6004,Dana Lee,19,Pune,Online,182060,2025-06-28,ATM Machine,85.87,Fraud,834078,676,6,Yes
+101700,3102,Mrs. Jennifer Bailey MD,48,Hyderabad,ATM,263199,2025-09-11,Laptop,16.48,Safe,77246,763,1,Yes
+101701,8716,Gary Brady DVM,53,Indore,Card Swipe,226176,2025-12-07,ATM Machine,93.85,Fraud,327555,652,4,No
+101702,5344,Jeffrey Wallace,46,Hyderabad,Card Swipe,120799,2025-04-17,Mobile,13.08,Safe,527905,858,5,No
+101703,2428,Jerry Cook,46,Indore,ATM,129297,2025-09-10,Mobile,55.49,Safe,384927,349,5,Yes
+101704,3369,Rhonda Petty,53,Pune,Net Banking,34017,2025-08-23,Laptop,31.73,Safe,475458,621,7,Yes
+101705,4885,Stephen Mitchell,71,Indore,UPI,104358,2025-07-06,ATM Machine,1.8,Safe,972081,597,1,Yes
+101706,3720,Tracy Jones,25,Indore,ATM,53999,2025-12-14,ATM Machine,91.59,Safe,564958,540,10,Yes
+101707,5088,Rodney Payne,46,Indore,Net Banking,125407,2025-11-07,Mobile,80.5,Fraud,526422,438,1,Yes
+101708,5851,Connie Ross,29,Delhi,ATM,91884,2025-04-10,ATM Machine,89.28,Safe,501326,370,10,No
+101709,3513,William Robinson,35,Bangalore,Card Swipe,66133,2025-12-09,Tablet,18.55,Safe,519291,741,6,Yes
+101710,4795,Joshua Campbell,37,Delhi,Net Banking,339780,2025-06-03,Laptop,86.53,Fraud,800308,587,9,No
+101711,2264,Kyle Howard,54,Bangalore,Online,498150,2025-11-16,ATM Machine,36.99,Safe,702808,385,2,Yes
+101712,5456,Elizabeth Roberts,37,Bangalore,Net Banking,462305,2025-10-11,Tablet,16.58,Safe,960592,448,7,No
+101713,9491,Nicole Bowman,70,Indore,UPI,22561,2025-12-29,ATM Machine,82.34,Safe,427246,453,3,Yes
+101714,4564,Melissa Peters,49,Bangalore,Online,342984,2025-06-06,Tablet,89.19,Safe,454890,425,8,No
+101715,9798,Matthew Oneill,64,Hyderabad,Online,23211,2025-02-20,Laptop,66.74,Safe,657206,593,9,Yes
+101716,3626,Jacqueline Gay,66,Hyderabad,UPI,324819,2025-10-20,Tablet,25.5,Safe,374399,762,3,No
+101717,6612,Ernest Harris,74,Hyderabad,Net Banking,118973,2025-09-01,Mobile,34.6,Safe,408976,875,9,Yes
+101718,6221,Dr. Manuel Morrison MD,74,Indore,Net Banking,383856,2025-09-23,ATM Machine,77.69,Safe,720881,552,3,Yes
+101719,4842,Herbert Porter,23,Hyderabad,Online,76451,2025-01-28,Mobile,70.31,Safe,741724,460,3,No
+101720,1677,Ashley Rose,60,Bangalore,ATM,348043,2025-02-14,ATM Machine,76.08,Fraud,662260,370,10,No
+101721,4177,Dana Cole,41,Hyderabad,Online,208797,2025-09-23,Laptop,32.86,Safe,298797,477,3,No
+101722,4462,Mrs. Christine Chapman,40,Pune,Card Swipe,276868,2025-04-01,ATM Machine,86.63,Safe,799079,375,2,No
+101723,4491,Melissa Green,25,Delhi,Net Banking,491154,2025-07-25,ATM Machine,96.4,Safe,704468,835,9,Yes
+101724,3754,Philip Rivera,43,Mumbai,Net Banking,369019,2025-04-29,ATM Machine,82.88,Fraud,625189,308,8,No
+101725,1592,William Duncan,22,Mumbai,Online,254613,2025-07-31,ATM Machine,71.66,Safe,247052,719,7,Yes
+101726,9391,Taylor Montes,40,Bangalore,Card Swipe,179894,2025-02-26,Tablet,56.72,Safe,579047,619,5,No
+101727,3816,Edward Salinas,55,Indore,Net Banking,204825,2025-05-24,Mobile,75.93,Safe,250457,663,6,No
+101728,1795,David Garcia,46,Delhi,Net Banking,194409,2025-03-27,ATM Machine,98.04,Safe,35816,356,5,Yes
+101729,3828,Michelle Miller DDS,59,Hyderabad,UPI,123046,2025-01-11,Tablet,28.87,Safe,863468,854,6,Yes
+101730,4226,Mitchell Trujillo,60,Bangalore,Online,398044,2025-08-15,Laptop,68.87,Safe,447525,359,6,Yes
+101731,4182,Angela Moore,68,Delhi,ATM,242605,2025-04-09,Tablet,81.87,Safe,333681,636,8,Yes
+101732,1584,Kimberly Burns,22,Delhi,UPI,408542,2025-11-19,ATM Machine,89.49,Safe,169248,498,9,No
+101733,1329,Rachel Poole,73,Pune,UPI,421993,2025-06-04,ATM Machine,40.19,Safe,992933,400,3,Yes
+101734,6662,Steven Duncan,20,Indore,ATM,445378,2025-04-20,Mobile,87.55,Safe,747376,773,6,Yes
+101735,4632,Brandi Butler,57,Delhi,ATM,496843,2025-05-08,Tablet,18.24,Safe,172022,360,1,Yes
+101736,2692,Peter Miller,28,Indore,Card Swipe,288264,2025-08-02,Mobile,4.07,Safe,774440,726,1,Yes
+101737,2849,John Dixon,44,Hyderabad,Card Swipe,163869,2025-11-08,Mobile,37.62,Safe,874171,341,10,No
+101738,5091,Shane Reed,54,Hyderabad,Online,416901,2025-01-29,Laptop,94.2,Fraud,831129,763,5,No
+101739,3212,Gerald Madden,70,Pune,Online,340395,2025-02-08,Tablet,34.32,Safe,114136,439,9,No
+101740,8490,Jeffrey Gonzales,39,Bangalore,Online,468331,2025-03-02,Laptop,7.46,Safe,937056,334,5,No
+101741,6678,Ann Lee,46,Mumbai,Net Banking,282540,2025-01-05,Tablet,74.09,Safe,429006,675,7,Yes
+101742,3205,Margaret Jacobson,73,Bangalore,Online,105760,2025-10-21,Laptop,67.47,Safe,843600,539,3,No
+101743,4164,Angelica Choi,34,Indore,ATM,275363,2025-01-24,Mobile,81.65,Fraud,743218,459,8,Yes
+101744,9464,Stephen Barrett,60,Delhi,Card Swipe,350271,2025-07-15,Laptop,65.73,Safe,437862,576,2,No
+101745,6932,Shelly Bailey,50,Mumbai,Online,461679,2025-12-31,Mobile,1.14,Safe,551297,709,7,Yes
+101746,5870,Christina Hill,54,Indore,Online,461317,2025-09-12,Tablet,54.86,Safe,63117,702,5,No
+101747,3172,Eric Fisher,21,Hyderabad,Card Swipe,181607,2025-01-24,Tablet,43.32,Safe,747432,717,10,Yes
+101748,5781,Frank Logan,31,Hyderabad,Net Banking,457048,2025-07-14,ATM Machine,72.08,Safe,519705,370,5,Yes
+101749,1233,Tanya Snyder,61,Mumbai,Net Banking,206300,2025-02-26,Laptop,3.47,Safe,68365,389,3,Yes
+101750,6078,Melissa Simmons,20,Indore,ATM,77185,2025-04-19,ATM Machine,21.7,Safe,882897,554,9,Yes
+101751,4936,Julia Silva,28,Pune,ATM,248316,2025-06-19,Mobile,67.42,Safe,926272,875,9,Yes
+101752,1284,Benjamin Cordova,19,Bangalore,ATM,221795,2025-06-02,Mobile,3.75,Safe,184557,458,4,No
+101753,3344,Amanda Myers,65,Mumbai,Net Banking,204377,2025-04-22,Mobile,75.49,Safe,377556,380,5,Yes
+101754,9502,Anthony Griffin,38,Indore,Online,331912,2025-01-25,ATM Machine,29.47,Safe,335291,434,4,Yes
+101755,9415,Amy Hall,45,Indore,Card Swipe,161560,2025-07-21,Tablet,24.75,Safe,898361,547,7,No
+101756,8480,Kendra Holmes,74,Mumbai,Net Banking,423155,2025-03-14,Laptop,89.2,Safe,632076,899,8,Yes
+101757,6289,Daniel Allen,32,Mumbai,Card Swipe,23252,2025-02-06,Tablet,74.74,Safe,581282,728,1,Yes
+101758,6283,Shari Shepard,43,Indore,Card Swipe,206921,2025-09-14,Mobile,79.47,Safe,426407,687,4,Yes
+101759,4398,Jeffrey Anderson,42,Mumbai,Net Banking,314857,2025-09-22,ATM Machine,64.59,Safe,473943,443,4,No
+101760,3136,Richard Murphy,28,Hyderabad,Net Banking,461779,2025-10-21,ATM Machine,95.98,Safe,49955,453,1,No
+101761,5059,Krystal Foster,61,Bangalore,ATM,234994,2025-01-15,ATM Machine,2.38,Safe,410975,346,6,Yes
+101762,3577,Brian Martinez,48,Indore,UPI,486637,2025-12-23,Tablet,93.94,Safe,509792,638,3,Yes
+101763,8796,Ashley Ortiz,50,Indore,ATM,41168,2025-07-19,Tablet,3.52,Safe,943630,341,9,Yes
+101764,9918,Joel Cox,61,Bangalore,ATM,228051,2025-12-07,Laptop,13.25,Safe,533153,571,10,Yes
+101765,4388,Jennifer Torres,67,Mumbai,Online,131682,2025-05-14,Mobile,63.18,Safe,508044,337,1,Yes
+101766,1438,Tyrone Maldonado,39,Mumbai,UPI,270390,2025-09-19,Tablet,75.08,Safe,192192,855,3,Yes
+101767,3166,Rose Patterson,39,Bangalore,ATM,167736,2025-12-26,Tablet,92.52,Fraud,273065,800,10,Yes
+101768,6049,James Sweeney,69,Hyderabad,Online,44007,2025-03-12,Laptop,93.73,Safe,739742,784,8,No
+101769,1272,Daniel Gonzalez,73,Hyderabad,UPI,340015,2025-09-01,Laptop,74.66,Safe,836310,452,4,No
+101770,1836,Cody Watson,54,Hyderabad,Card Swipe,19475,2025-05-07,Laptop,83.42,Safe,628315,549,7,No
+101771,7099,William Alexander,60,Delhi,ATM,486319,2025-02-28,Tablet,90.41,Safe,321181,483,9,No
+101772,7741,Javier Martin,18,Pune,Online,245260,2025-07-19,Laptop,41.72,Safe,416099,661,6,No
+101773,7660,Gregory Mitchell,33,Bangalore,Card Swipe,289339,2025-05-13,Laptop,95.67,Safe,952087,821,9,Yes
+101774,7316,Michele Mitchell,40,Indore,Net Banking,482729,2025-12-07,ATM Machine,66.01,Safe,680260,466,2,No
+101775,9370,Lance Riddle,46,Delhi,Card Swipe,165286,2025-12-24,Tablet,94.7,Fraud,676129,344,1,Yes
+101776,6295,Samantha Stokes,47,Pune,UPI,408784,2025-03-25,Tablet,85.93,Fraud,516049,523,1,Yes
+101777,1327,Daniel Harrell,35,Indore,ATM,438807,2025-12-04,Tablet,84.88,Fraud,787360,832,6,Yes
+101778,3963,Elizabeth Barker,18,Bangalore,Net Banking,463000,2025-05-26,Laptop,71.88,Fraud,87189,484,9,No
+101779,9974,Michelle Solomon,29,Bangalore,Net Banking,281911,2025-12-31,Tablet,95.89,Fraud,333145,840,2,No
+101780,6509,Melissa Mendoza,65,Bangalore,Online,175017,2025-07-02,Tablet,27.27,Safe,618890,670,2,Yes
+101781,7029,John Burnett,23,Mumbai,Net Banking,434699,2025-05-04,Tablet,76.29,Safe,391694,898,7,No
+101782,9517,Sylvia Middleton,50,Bangalore,ATM,398068,2025-12-18,Laptop,88.68,Fraud,704986,395,6,Yes
+101783,8201,Peter Todd,30,Indore,Net Banking,120529,2025-01-02,ATM Machine,93.12,Safe,51276,743,9,Yes
+101784,4880,Anthony Gonzales,55,Pune,ATM,151090,2025-05-16,Mobile,20.49,Safe,226548,645,4,Yes
+101785,4204,David Woods,26,Hyderabad,Net Banking,308450,2025-10-10,ATM Machine,97.11,Safe,28515,739,8,No
+101786,9419,Sara Arnold,20,Indore,Online,95434,2025-05-27,Tablet,44.87,Safe,105744,756,7,Yes
+101787,2823,Monica Kaufman,66,Indore,ATM,359259,2025-03-13,Tablet,76.92,Safe,466937,309,5,Yes
+101788,7643,Kristi Guerra,19,Delhi,Net Banking,311997,2025-08-25,ATM Machine,87.9,Fraud,966400,859,9,Yes
+101789,9287,Matthew Crawford,60,Hyderabad,UPI,344052,2025-01-20,Laptop,30.87,Safe,654758,350,5,Yes
+101790,8492,Bradley Arnold,22,Pune,ATM,268212,2025-09-01,Mobile,70.32,Fraud,924983,654,6,Yes
+101791,7641,Terry Murphy,31,Hyderabad,Online,447029,2025-10-19,Mobile,49.62,Safe,194543,772,1,No
+101792,8662,Crystal Cook,48,Mumbai,Card Swipe,46456,2025-07-10,Mobile,77.64,Safe,739609,711,10,No
+101793,6937,George Young,45,Pune,Online,165552,2025-05-22,Tablet,20.21,Safe,887606,428,7,No
+101794,8305,Robert Gardner,49,Mumbai,ATM,203354,2025-10-10,Mobile,64.63,Safe,845697,611,9,No
+101795,2799,Collin Martinez,63,Mumbai,UPI,297163,2025-01-11,Mobile,40.9,Safe,493844,306,3,No
+101796,9444,Dr. Michael Lamb,40,Bangalore,Net Banking,460530,2025-01-22,ATM Machine,23.93,Safe,618794,520,9,No
+101797,7580,Karen Bryan,57,Hyderabad,Card Swipe,337417,2025-11-01,Mobile,93.74,Fraud,645387,384,10,Yes
+101798,7497,Connie Doyle,20,Bangalore,Card Swipe,341396,2025-06-14,Mobile,95.78,Fraud,477373,416,3,Yes
+101799,7755,Heather Montgomery,18,Delhi,UPI,282847,2025-09-02,ATM Machine,45.23,Safe,97406,879,9,No
+101800,6383,Jessica Kelley,39,Hyderabad,UPI,78743,2025-02-14,ATM Machine,71.77,Safe,922436,544,6,No
+101801,4045,Michael Price,60,Hyderabad,Net Banking,89102,2025-07-08,Mobile,96.81,Safe,954957,548,4,Yes
+101802,1841,Jennifer Mccarthy,52,Mumbai,UPI,337249,2025-08-01,Laptop,88.93,Fraud,602666,565,9,Yes
+101803,7368,Adam Nguyen,68,Pune,Online,341098,2025-06-20,Laptop,20.8,Safe,501497,568,10,Yes
+101804,2061,Michael Lee,56,Mumbai,Card Swipe,463368,2025-05-11,Tablet,44.34,Safe,364927,450,5,Yes
+101805,4074,David Burton,50,Delhi,Online,93011,2025-04-17,Mobile,75.13,Safe,215614,894,4,Yes
+101806,5776,Mary Ponce,66,Hyderabad,UPI,352854,2025-10-01,ATM Machine,28.14,Safe,704671,618,8,Yes
+101807,1826,Stacy Reilly,67,Indore,Net Banking,25554,2025-08-10,Tablet,96.26,Safe,164630,882,10,No
+101808,6766,Frank Martinez,68,Bangalore,Card Swipe,401863,2025-05-25,Laptop,35.67,Safe,374305,590,9,No
+101809,5993,Steven Logan,26,Bangalore,Online,265097,2025-11-27,Mobile,45.78,Safe,322661,514,2,No
+101810,6822,Susan Gregory,36,Pune,UPI,287560,2025-07-28,Mobile,99.8,Fraud,586903,869,8,No
+101811,2912,Michelle Patterson,57,Delhi,Online,321534,2025-06-24,Mobile,48.69,Safe,726944,897,5,No
+101812,5549,Kevin Barrett,53,Pune,ATM,28562,2025-08-21,ATM Machine,73.89,Safe,698318,510,7,No
+101813,9141,Rebecca Gillespie,26,Indore,Online,114019,2025-12-18,Mobile,82.98,Safe,976151,758,2,Yes
+101814,9419,Laura Roberts,50,Hyderabad,UPI,261900,2025-02-26,Laptop,13.91,Safe,35692,415,10,No
+101815,7155,Chris Shaw,50,Hyderabad,Net Banking,210832,2025-10-13,Tablet,27.01,Safe,40791,778,3,Yes
+101816,8441,Daniel Grant,40,Bangalore,Online,199892,2025-12-24,Laptop,85.8,Safe,694554,599,5,No
+101817,7655,Julie Cooper,41,Delhi,Card Swipe,495039,2025-01-09,Tablet,95.16,Fraud,363131,373,8,Yes
+101818,8773,Jacob Watkins,53,Delhi,Online,371362,2025-02-02,Mobile,66.53,Safe,278421,789,5,Yes
+101819,3773,Lisa Baker,49,Hyderabad,Net Banking,67554,2025-06-20,Mobile,53.45,Safe,621057,651,8,No
+101820,5386,Richard Moody,72,Hyderabad,ATM,408585,2025-10-20,Mobile,97.77,Safe,72522,486,4,Yes
+101821,5686,Christopher Ramirez,71,Bangalore,Card Swipe,421190,2025-03-02,Mobile,72.51,Safe,607556,399,9,No
+101822,8275,Anna Espinoza,25,Delhi,Online,263861,2025-06-14,ATM Machine,77.01,Fraud,52557,785,3,Yes
+101823,5497,Tanya Bailey,58,Mumbai,Net Banking,185133,2025-02-01,Laptop,68.28,Safe,994969,702,8,Yes
+101824,9555,Jason Williams,56,Delhi,Card Swipe,356564,2025-09-04,ATM Machine,77.83,Safe,525482,892,10,No
+101825,7740,Elizabeth Davis,62,Delhi,UPI,196929,2025-09-18,ATM Machine,4.08,Safe,683823,476,5,Yes
+101826,1385,Mrs. Donna Campbell,65,Pune,ATM,164636,2025-07-01,Laptop,90.82,Fraud,233556,815,10,No
+101827,9750,Kevin Levine,60,Delhi,UPI,298108,2025-05-21,Tablet,12.34,Safe,972864,456,5,No
+101828,3945,Katie Wallace,38,Delhi,Card Swipe,189268,2025-05-26,ATM Machine,64.17,Safe,579812,485,3,No
+101829,7137,Kayla James,41,Pune,UPI,392222,2025-06-07,Tablet,66.59,Safe,455419,569,7,No
+101830,9986,Nicholas Miller,70,Hyderabad,Card Swipe,359423,2025-06-02,Laptop,95.17,Safe,607233,861,8,Yes
+101831,2637,Lauren Garcia,54,Pune,Net Banking,498215,2025-02-21,Mobile,72.75,Safe,208852,671,10,No
+101832,8737,Amanda Hahn,35,Delhi,Card Swipe,56371,2025-10-17,ATM Machine,80.48,Safe,78277,585,9,Yes
+101833,8808,Joel Taylor,64,Pune,Net Banking,452738,2025-09-18,Tablet,57.31,Safe,176716,626,9,Yes
+101834,8593,Daniel Anderson,48,Indore,ATM,443364,2025-07-24,Tablet,36.36,Safe,147711,728,5,Yes
+101835,5927,Steven Smith,54,Hyderabad,Online,403094,2025-06-27,ATM Machine,57.72,Safe,650347,780,5,Yes
+101836,1342,Ricky Jackson,67,Hyderabad,ATM,294466,2025-04-13,Mobile,56.99,Safe,311266,835,5,No
+101837,2845,Andrew Monroe,37,Pune,ATM,393657,2025-05-10,Laptop,98.65,Safe,288209,519,8,Yes
+101838,8972,Jonathan Clark PhD,64,Pune,Online,342952,2025-09-09,Laptop,2.54,Safe,498381,432,9,Yes
+101839,9117,Charles Kelly,55,Mumbai,Card Swipe,120996,2025-08-03,Tablet,81.25,Safe,151331,767,5,Yes
+101840,6953,Jeffrey Reid,24,Indore,Net Banking,175864,2025-11-29,Mobile,2.27,Safe,695785,858,2,No
+101841,8967,Jacob Harrington,30,Pune,UPI,248706,2025-07-23,ATM Machine,44.12,Safe,135196,508,5,Yes
+101842,3354,Stacy Sheppard,63,Mumbai,Online,493857,2025-04-27,ATM Machine,48.09,Safe,702735,655,8,Yes
+101843,5769,Jennifer Thornton,74,Pune,UPI,319769,2025-12-23,Mobile,8.75,Safe,537152,751,8,No
+101844,7923,Tyler Jefferson,39,Indore,Net Banking,415831,2025-04-30,Tablet,52.98,Safe,133390,540,4,Yes
+101845,6552,Ronald Brown,43,Indore,ATM,84997,2025-02-20,Mobile,14.42,Safe,683577,560,4,No
+101846,7962,Matthew Spence,59,Mumbai,ATM,327112,2025-04-21,ATM Machine,79.23,Safe,216831,648,4,Yes
+101847,4282,Jade Rodriguez,23,Delhi,ATM,361147,2025-08-26,ATM Machine,43.6,Safe,383382,336,9,Yes
+101848,6035,Jared Pearson,52,Bangalore,ATM,334835,2025-07-21,Tablet,25.45,Safe,17192,853,9,No
+101849,7719,Bethany Brown,64,Indore,Net Banking,35837,2025-05-09,Tablet,13.09,Safe,897376,337,10,Yes
+101850,6363,Jodi Ramirez,38,Delhi,ATM,338452,2025-11-22,ATM Machine,48.24,Safe,889702,380,4,No
+101851,9212,Jordan Reilly,60,Indore,Card Swipe,215591,2025-08-20,ATM Machine,87.84,Safe,71505,588,9,Yes
+101852,6014,Mary Smith,60,Mumbai,Online,297776,2025-09-22,Laptop,26.08,Safe,889346,712,3,No
+101853,6315,Marvin Booth,73,Bangalore,ATM,10856,2025-01-04,Mobile,75.01,Safe,21456,473,9,No
+101854,1153,Alex Fuller,53,Indore,ATM,212608,2025-09-06,Tablet,48.1,Safe,444993,442,2,Yes
+101855,4802,James Holland,37,Indore,UPI,277014,2025-06-06,ATM Machine,35.49,Safe,866999,347,5,No
+101856,7166,Christian Floyd Jr.,64,Bangalore,ATM,382148,2025-12-11,Laptop,86.77,Fraud,950484,724,10,No
+101857,3379,Donald Black,27,Delhi,ATM,85376,2025-01-28,ATM Machine,92.93,Safe,656875,787,4,Yes
+101858,9837,Melissa Gonzales,63,Pune,Net Banking,1548,2025-05-20,ATM Machine,50.5,Safe,244037,425,6,No
+101859,5406,Jacqueline Morales,72,Delhi,Net Banking,234056,2025-12-19,Tablet,40.42,Safe,126137,378,10,No
+101860,8301,Randy Johnston,59,Indore,Net Banking,255211,2025-06-20,ATM Machine,88.76,Safe,302043,311,8,Yes
+101861,6491,Ian Gonzalez,20,Bangalore,Card Swipe,283376,2025-09-15,Mobile,85.42,Safe,961955,335,10,Yes
+101862,9632,Kimberly Scott,28,Mumbai,Card Swipe,13751,2025-04-08,Laptop,88.93,Safe,912569,631,10,No
+101863,7264,Sara Andrews,30,Indore,Online,269664,2025-07-10,ATM Machine,92.04,Safe,974341,610,4,Yes
+101864,5509,Crystal Lopez,62,Indore,Card Swipe,95196,2025-11-07,ATM Machine,25.84,Safe,267082,562,10,Yes
+101865,1950,Terry Hawkins,68,Delhi,ATM,203116,2025-04-24,Mobile,39.5,Safe,197945,532,6,Yes
+101866,4161,Jeffrey Chapman,65,Mumbai,Net Banking,385605,2025-10-17,Laptop,44.55,Safe,902318,776,3,Yes
+101867,6169,Audrey Brooks,68,Hyderabad,Online,487660,2025-02-07,Tablet,51.72,Safe,728684,636,6,Yes
+101868,2050,Dr. John Russell DDS,44,Bangalore,Online,87176,2025-11-24,Tablet,66.29,Safe,398104,767,4,No
+101869,2678,Kenneth Lee,57,Delhi,Net Banking,336636,2025-12-12,Tablet,42.94,Safe,101539,508,6,No
+101870,3018,William Garcia,38,Bangalore,UPI,495551,2025-09-14,Laptop,52.61,Safe,941645,378,5,Yes
+101871,1655,Jeffrey Zuniga,71,Bangalore,UPI,419541,2025-06-18,Laptop,21.83,Safe,126020,599,1,Yes
+101872,9945,Anna Newman,49,Mumbai,Online,198426,2025-03-02,Tablet,91.91,Safe,548091,527,9,No
+101873,9432,Craig Adkins DVM,50,Mumbai,ATM,372586,2025-11-14,Tablet,70.32,Fraud,922694,505,6,Yes
+101874,5514,Kevin Sanchez,61,Mumbai,UPI,235422,2025-10-09,Laptop,91.43,Safe,731073,472,10,No
+101875,3004,Laurie Daniel MD,35,Mumbai,Online,478353,2025-09-03,Tablet,30.92,Safe,368335,370,5,No
+101876,5408,Richard Farrell MD,52,Bangalore,Online,359840,2025-03-11,ATM Machine,3.95,Safe,733318,412,5,Yes
+101877,6724,Kelly Patterson,34,Mumbai,Card Swipe,172636,2025-11-17,Mobile,47.4,Safe,322592,896,6,Yes
+101878,7239,Kelsey Rodriguez,68,Bangalore,Card Swipe,72909,2025-02-22,Tablet,12.54,Safe,12518,424,7,Yes
+101879,4653,Maria Ryan,21,Hyderabad,ATM,481879,2025-07-23,ATM Machine,35.49,Safe,172641,671,8,No
+101880,5908,Marissa Warren,75,Indore,Online,413416,2025-07-27,Mobile,11.74,Safe,576504,621,8,Yes
+101881,4978,Andrew Espinoza,57,Indore,ATM,461752,2025-08-03,ATM Machine,36.39,Safe,26913,514,10,No
+101882,6340,Keith West,47,Indore,ATM,149290,2025-12-23,ATM Machine,60.86,Safe,385093,453,8,No
+101883,2361,Bruce Gibson,49,Pune,Card Swipe,345647,2025-05-04,Tablet,86.85,Safe,569394,646,5,No
+101884,8892,Rebecca Page,53,Delhi,Net Banking,220482,2025-11-07,Mobile,92.09,Safe,454562,357,7,Yes
+101885,3421,Angela Brown,50,Bangalore,Card Swipe,113907,2025-03-06,Laptop,83.23,Safe,755609,394,10,Yes
+101886,7015,Joy Myers,60,Indore,ATM,214823,2025-12-10,Laptop,2.79,Safe,62548,396,1,No
+101887,1554,Erik Richardson,74,Pune,UPI,20558,2025-09-20,Mobile,70.8,Safe,296805,851,5,No
+101888,1562,Julie Davidson,65,Bangalore,Net Banking,347249,2025-03-21,ATM Machine,82.09,Fraud,914424,873,2,Yes
+101889,3330,Dawn Larson,67,Indore,UPI,126853,2025-10-07,Tablet,49.89,Safe,181497,303,5,Yes
+101890,3699,Tyler York,70,Hyderabad,Net Banking,430616,2025-08-28,Laptop,98.64,Safe,857167,755,8,Yes
+101891,2404,Justin Smith,68,Pune,Net Banking,470221,2025-10-13,Mobile,16.03,Safe,571193,328,6,No
+101892,4460,Andrew Murray,66,Hyderabad,Card Swipe,3674,2025-05-12,Tablet,6.55,Safe,482779,530,9,No
+101893,6358,Mark Wilkins,20,Pune,UPI,191481,2025-07-08,Tablet,30.04,Safe,181697,694,9,Yes
+101894,1939,Megan Mcgee,18,Bangalore,Card Swipe,150290,2025-07-14,ATM Machine,94.42,Safe,896606,389,2,Yes
+101895,3885,Dr. Taylor Alexander,41,Bangalore,Card Swipe,49796,2025-11-05,ATM Machine,57.72,Safe,923224,552,7,No
+101896,4785,April Campbell,42,Mumbai,Card Swipe,307719,2025-11-03,ATM Machine,63.35,Safe,62799,602,9,No
+101897,5439,Wanda Berg,19,Mumbai,UPI,270898,2025-07-12,Mobile,6.63,Safe,805725,876,7,No
+101898,8880,Jessica Williams,64,Mumbai,ATM,300670,2025-10-22,ATM Machine,72.12,Safe,600412,366,1,Yes
+101899,9957,Richard Williams,30,Mumbai,UPI,110884,2025-10-17,Mobile,14.11,Safe,966593,800,9,Yes
+101900,2813,Renee Hall,59,Delhi,UPI,145613,2025-10-17,ATM Machine,48.51,Safe,332225,617,4,No
+101901,7170,April Monroe,30,Pune,Card Swipe,175035,2025-07-25,Mobile,73.29,Safe,601941,815,10,No
+101902,7468,Stephanie Gibson,41,Hyderabad,ATM,57418,2025-08-17,ATM Machine,40.25,Safe,11221,799,8,Yes
+101903,6246,Robert Atkinson,54,Indore,Card Swipe,66470,2025-08-10,Laptop,66.08,Safe,444839,655,5,Yes
+101904,1060,Scott Mathews,70,Bangalore,UPI,484835,2025-08-31,ATM Machine,13.6,Safe,733284,469,5,Yes
+101905,3468,Brian Marquez,69,Delhi,UPI,251098,2025-05-27,Laptop,71.23,Safe,253897,575,5,No
+101906,5853,Ryan Chandler,68,Mumbai,UPI,72215,2025-01-01,Mobile,45.95,Safe,349327,581,6,Yes
+101907,2326,Gary Reese,22,Hyderabad,Card Swipe,383068,2025-07-08,Tablet,17.51,Safe,73317,440,6,Yes
+101908,3094,April Roberts,57,Hyderabad,Card Swipe,461181,2025-12-05,ATM Machine,37.19,Safe,667636,767,2,No
+101909,8593,Jose Glenn,60,Pune,Net Banking,271457,2025-03-04,Mobile,61.28,Safe,152925,731,9,No
+101910,4177,Kyle Huerta,35,Delhi,Card Swipe,83473,2025-01-03,Laptop,55.54,Safe,980588,645,5,No
+101911,9023,Bernard Ellis,63,Hyderabad,Online,426618,2025-05-25,Laptop,19.86,Safe,920097,433,10,No
+101912,5711,Wyatt Snyder,70,Delhi,UPI,430501,2025-07-23,ATM Machine,10.66,Safe,224705,526,5,No
+101913,3452,Gina Hart,31,Bangalore,Net Banking,444490,2025-07-01,Tablet,30.31,Safe,273306,373,8,No
+101914,4326,Jason Owens,42,Pune,Net Banking,143777,2025-04-17,Tablet,39.54,Safe,915974,382,2,Yes
+101915,7876,Carol Lewis,65,Hyderabad,Online,61833,2025-12-17,ATM Machine,78.31,Safe,301517,572,4,Yes
+101916,4111,David Melendez,54,Indore,ATM,475443,2025-01-25,Laptop,76.84,Safe,246257,395,8,Yes
+101917,2379,Todd Fuentes,47,Hyderabad,ATM,16063,2025-10-05,Mobile,57.65,Safe,420885,353,6,Yes
+101918,5864,Nicholas Hayes,29,Mumbai,Online,330233,2025-08-08,Laptop,41.01,Safe,638646,702,8,No
+101919,2805,Melissa Gilbert,33,Mumbai,Card Swipe,28553,2025-08-26,Mobile,96.52,Safe,432247,739,7,No
+101920,2772,Daniel Mercer,55,Hyderabad,ATM,238813,2025-03-28,ATM Machine,60.27,Safe,840289,690,8,No
+101921,4352,Paige Hale,29,Pune,Net Banking,197669,2025-09-26,Laptop,71.24,Fraud,278474,625,2,Yes
+101922,4458,Angela Massey,41,Indore,Card Swipe,96522,2025-07-28,Mobile,49.77,Safe,804604,433,1,No
+101923,5030,Patricia Miller,71,Mumbai,Online,225152,2025-02-16,Laptop,26.02,Safe,313887,867,3,No
+101924,5163,Carlos Rogers,50,Hyderabad,UPI,369443,2025-08-13,Laptop,16.41,Safe,467157,735,6,No
+101925,6564,Ashley Nichols,73,Pune,ATM,433070,2025-03-11,Tablet,62.35,Safe,68299,525,2,No
+101926,5305,Jesse Cook,21,Hyderabad,Online,446826,2025-12-07,ATM Machine,12.85,Safe,497478,701,8,No
+101927,8202,Donald Pierce,35,Indore,UPI,407252,2025-08-29,Laptop,64.28,Safe,664908,353,8,Yes
+101928,6942,Linda Johnson,34,Indore,ATM,445316,2025-03-01,Mobile,30.52,Safe,46513,715,10,No
+101929,5583,Nicholas French,73,Mumbai,Online,466803,2025-07-18,Laptop,18.78,Safe,76004,434,7,Yes
+101930,6238,Keith Brown,29,Bangalore,ATM,390479,2025-03-31,Tablet,61.12,Safe,876276,652,4,No
+101931,9698,Charles Hernandez,63,Mumbai,Net Banking,233042,2025-06-25,Laptop,93.81,Safe,93833,784,8,No
+101932,1218,Mary Burke,69,Bangalore,ATM,368666,2025-11-21,Tablet,69.15,Safe,32148,324,8,No
+101933,4191,Chad Cowan,58,Pune,UPI,24638,2025-05-20,Laptop,45.36,Safe,919519,365,8,No
+101934,9831,Natalie Duarte,75,Indore,Net Banking,331524,2025-09-30,Laptop,80.83,Fraud,450643,315,7,Yes
+101935,7323,Wayne Williams,46,Mumbai,Card Swipe,157174,2025-09-30,Mobile,80.81,Fraud,680904,752,6,Yes
+101936,6637,Brittney Roberson,55,Indore,Net Banking,176408,2025-12-04,ATM Machine,19.63,Safe,638888,747,6,No
+101937,3210,William Brooks,41,Pune,Net Banking,370779,2025-09-23,Laptop,89.96,Safe,665385,682,7,No
+101938,8207,Dawn Clark,49,Mumbai,Net Banking,363955,2025-08-21,ATM Machine,95.11,Safe,862476,388,3,Yes
+101939,1536,Sean Ramirez,48,Bangalore,Net Banking,248566,2025-01-16,ATM Machine,16.82,Safe,395076,324,8,No
+101940,1047,Rita King,70,Indore,Online,369737,2025-12-07,Tablet,10.35,Safe,765734,363,7,Yes
+101941,4513,Lisa Turner,54,Indore,Net Banking,382364,2025-10-06,Mobile,50.19,Safe,813911,420,6,No
+101942,8473,Ronald Downs,54,Indore,Card Swipe,191277,2025-07-11,Laptop,2.4,Safe,33978,405,9,Yes
+101943,5600,Eric Peters,31,Bangalore,Card Swipe,490401,2025-08-27,Mobile,89.15,Safe,349513,548,7,Yes
+101944,7413,Seth Bullock,51,Pune,Net Banking,76473,2025-10-09,Tablet,34.24,Safe,268064,890,4,No
+101945,4452,Donna Livingston,18,Pune,Net Banking,249552,2025-02-27,Mobile,38.23,Safe,42189,395,2,No
+101946,5738,Christina Taylor MD,45,Indore,ATM,105392,2025-08-08,Mobile,83.23,Safe,840435,588,10,No
+101947,1813,Natalie Marquez,75,Pune,ATM,146590,2025-05-20,Tablet,82.66,Safe,936215,557,3,No
+101948,1127,Travis Frazier,68,Pune,UPI,171260,2025-09-16,Tablet,80.34,Safe,482690,492,6,No
+101949,1327,Vanessa Lara,46,Mumbai,ATM,425699,2025-09-08,Laptop,35.09,Safe,398816,321,7,Yes
+101950,2869,Amanda Watson,30,Hyderabad,UPI,124445,2025-06-23,Tablet,13.54,Safe,507953,477,10,No
+101951,5322,Wendy Johnson,55,Delhi,ATM,383390,2025-09-08,ATM Machine,87.81,Fraud,890319,753,7,Yes
+101952,7612,Christine Hunter,54,Pune,UPI,345031,2025-05-07,Tablet,92.54,Safe,634688,559,3,Yes
+101953,2030,Troy Roman,75,Delhi,ATM,182881,2025-06-20,Tablet,65.75,Safe,714376,553,3,Yes
+101954,4500,Tammy Guerrero,37,Delhi,Card Swipe,146125,2025-10-31,Tablet,87.28,Fraud,543111,580,5,Yes
+101955,6214,Karen Rodriguez,64,Indore,Card Swipe,334405,2025-09-12,Mobile,50.8,Safe,510681,805,3,No
+101956,7094,Amanda Jones,36,Indore,Online,494104,2025-03-02,Tablet,57.88,Safe,802875,785,4,Yes
+101957,2355,Gregory Bowman,51,Indore,Card Swipe,443611,2025-02-08,ATM Machine,87.99,Fraud,323312,425,6,No
+101958,6757,Austin Horton,52,Hyderabad,Card Swipe,343042,2025-09-28,Laptop,83.66,Safe,66491,491,7,No
+101959,3520,Justin Cabrera,73,Delhi,Card Swipe,29457,2025-09-02,Tablet,67.08,Safe,568791,778,3,Yes
+101960,6696,Brandi Lewis,30,Bangalore,ATM,163862,2025-02-25,Tablet,70.93,Safe,578374,832,3,No
+101961,2152,Ashlee Peck,34,Hyderabad,Card Swipe,262147,2025-08-05,Tablet,82.9,Fraud,883604,597,9,No
+101962,8267,Justin Anderson,25,Hyderabad,UPI,463143,2025-04-25,Laptop,29.2,Safe,278937,490,4,No
+101963,1921,Jody Parks,27,Bangalore,Net Banking,466736,2025-04-29,Tablet,64.73,Safe,342299,403,8,Yes
+101964,3458,Edward Carpenter,42,Pune,Card Swipe,361677,2025-07-28,Tablet,95.19,Fraud,177019,786,7,Yes
+101965,1527,Michelle Williams,51,Hyderabad,Online,212448,2025-08-22,Tablet,69.73,Safe,854192,541,8,No
+101966,5161,Kyle Sims,65,Pune,Online,446014,2025-04-17,ATM Machine,96.06,Fraud,444086,352,3,Yes
+101967,1458,Debbie Mccall,49,Pune,Online,489511,2025-04-01,Tablet,54.27,Safe,537177,550,8,Yes
+101968,5534,Paula Davis DDS,19,Hyderabad,Online,398859,2025-01-29,ATM Machine,85.92,Safe,447588,664,10,Yes
+101969,7001,Ashley Farrell,28,Mumbai,UPI,67962,2025-08-10,Laptop,46.67,Safe,745526,395,6,No
+101970,9595,Nicholas Burke,39,Pune,Net Banking,44446,2025-11-18,Mobile,29.71,Safe,535250,395,10,Yes
+101971,4781,Charles Watkins,65,Indore,UPI,254760,2025-12-07,Tablet,87.24,Safe,517603,675,9,Yes
+101972,3282,Jean Pham,27,Hyderabad,Card Swipe,57908,2025-08-23,Mobile,31.81,Safe,559491,888,8,Yes
+101973,9119,Tracey Bartlett,65,Delhi,ATM,302379,2025-09-08,Laptop,63.36,Safe,879296,509,2,Yes
+101974,1139,Robin Le,49,Hyderabad,UPI,394743,2025-05-15,ATM Machine,80.78,Fraud,701769,404,4,Yes
+101975,7108,Joshua Jenkins,67,Pune,Card Swipe,314379,2025-10-25,Laptop,84.85,Safe,554397,756,5,Yes
+101976,7758,Mary Lynch,63,Hyderabad,UPI,282104,2025-10-08,Tablet,86.19,Fraud,478021,450,8,No
+101977,9209,John Watson,62,Delhi,ATM,280920,2025-01-28,Tablet,80.88,Safe,535182,876,1,Yes
+101978,5424,Timothy Vargas,54,Pune,Net Banking,422288,2025-02-19,Mobile,74.04,Fraud,329330,842,7,No
+101979,3254,Jeffrey Mendoza,36,Delhi,Card Swipe,153431,2025-11-11,Laptop,50.08,Safe,331189,860,3,No
+101980,5378,Joshua Taylor,68,Hyderabad,Online,44778,2025-10-03,ATM Machine,58.74,Safe,687238,645,7,Yes
+101981,8463,Pamela Smith,46,Bangalore,ATM,279682,2025-05-09,Laptop,90.8,Fraud,144765,897,2,Yes
+101982,7715,Linda Crawford,66,Indore,Card Swipe,201031,2025-03-10,ATM Machine,48.46,Safe,224331,646,8,No
+101983,7393,Sheryl Cunningham,49,Indore,Net Banking,151068,2025-06-03,Tablet,86.79,Fraud,930329,337,7,No
+101984,2707,Anna Smith,23,Bangalore,Net Banking,430806,2025-01-15,Laptop,70.42,Safe,30981,615,7,No
+101985,7433,Ann Schultz,64,Hyderabad,Online,197635,2025-05-23,Laptop,74.02,Fraud,946226,551,3,Yes
+101986,9098,Mr. William Tyler Jr.,59,Pune,Net Banking,44070,2025-04-25,Tablet,16.78,Safe,527665,422,4,Yes
+101987,7382,Crystal Schmidt,64,Mumbai,UPI,299836,2025-05-28,Tablet,68.92,Safe,127913,491,2,No
+101988,3223,Kelly Martin,70,Delhi,Card Swipe,308010,2025-06-10,ATM Machine,59.18,Safe,921396,303,5,No
+101989,2235,Scott Becker,34,Indore,Online,88720,2025-06-29,Tablet,55.78,Safe,486542,713,1,No
+101990,8816,Susan Cantrell,25,Mumbai,ATM,154486,2025-07-04,Mobile,6.53,Safe,685031,599,6,No
+101991,2305,Anthony Edwards,54,Bangalore,Card Swipe,330946,2025-04-16,Tablet,27.79,Safe,782614,414,1,No
+101992,3587,Troy Melton,36,Indore,ATM,134868,2025-11-09,Mobile,93.32,Safe,51107,859,6,No
+101993,8943,Jay Williams,32,Hyderabad,Net Banking,248441,2025-11-28,Mobile,67.63,Safe,109281,682,4,No
+101994,7051,Samantha White,22,Bangalore,Card Swipe,433916,2025-12-16,Tablet,47.37,Safe,643440,694,7,Yes
+101995,2772,Laura Wilson,25,Mumbai,ATM,275235,2025-01-28,ATM Machine,89.76,Safe,199581,809,3,Yes
+101996,9401,Patricia Barrett,33,Indore,Online,367153,2025-09-26,ATM Machine,95.71,Safe,574924,362,7,Yes
+101997,5913,James Jimenez,75,Bangalore,Online,232288,2025-04-29,Laptop,93.7,Fraud,393109,738,4,Yes
+101998,6131,Caitlin Melendez,18,Indore,ATM,3742,2025-11-21,Laptop,24.44,Safe,35491,651,8,Yes
+101999,5483,Abigail Mason,49,Delhi,UPI,190243,2025-12-10,ATM Machine,48.04,Safe,571418,817,7,Yes
+102000,5012,Laura Mclaughlin,25,Mumbai,Card Swipe,109864,2025-06-01,Laptop,37.76,Safe,837888,871,4,Yes
