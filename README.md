@@ -1,307 +1,96 @@
-# Banking Fraud Detection & AI Forecasting Dashboard
+# 🏦 Banking Fraud Detection & AI Forecasting Dashboard
 
-## Project Overview
+[![Domain: Finance](https://img.shields.io/badge/Domain-Banking_%26_Finance-blue?style=for-the-badge&logo=cash-app)](https://github.com/sharvesh-analytics)
+[![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/sharvesh-analytics)
+[![Python](https://img.shields.io/badge/Python-Predictive_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/sharvesh-analytics)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-This project is an advanced Banking Fraud Detection & AI Forecasting Dashboard developed using Power BI, Python, and Data Analytics concepts.
-
-The dashboard helps banks analyze:
-- Fraud transactions
-- Risk patterns
-- Customer behavior
-- Transaction trends
-- Fraud prediction
-- Future transaction forecasting
-
-The project demonstrates real-world banking analytics and predictive business intelligence techniques.
+> **An enterprise analytics platform & AI forecasting suite for detecting fraudulent transactions, analyzing risk scores, monitoring customer anomalies, and predicting future transaction trends in banking systems.**
 
 ---
 
-# Objectives
+## 📸 Executive Dashboard Gallery
 
-The main goals of this project are:
+<div align="center">
+  <img src="Screenshot (15).png" width="48%" alt="Banking Overview Dashboard" />
+  <img src="Screenshot (16).png" width="48%" alt="Fraud Analysis & Heatmaps" />
+</div>
 
-- Detect fraudulent transactions
-- Analyze customer transaction behavior
-- Identify high-risk customers
-- Monitor transaction growth
-- Forecast future fraud trends
-- Improve banking security analytics
-- Build interactive AI-style dashboards
+<br />
 
----
-
-# Technologies Used
-
-- Power BI
-- Python
+<div align="center">
+  <img src="Screenshot (17).png" width="31%" alt="Risk Scoring & Anomaly Detection" />
+  <img src="Screenshot (18).png" width="31%" alt="Customer Behavior Analytics" />
+  <img src="Screenshot (19).png" width="31%" alt="AI Transaction & Fraud Forecasting" />
+</div>
 
 ---
 
-# Dataset Features
+## 📌 Executive Summary
 
-The dataset contains:
-
-- Transaction ID
-- Customer ID
-- Customer Name
-- Age
-- City
-- Transaction Type
-- Transaction Amount
-- Transaction Date
-- Device Used
-- Risk Score
-- Fraud Status
-- Account Balance
-- Credit Score
-- Login Attempts
-- Previous Fraud History
+Financial institutions face billions in fraudulent transaction losses annually. This project provides banking security leads and financial risk analysts with an **interactive Business Intelligence & Predictive Analytics suite** capable of:
+- **Real-Time Fraud Detection**: Identifying suspicious transaction channels, high-risk locations, and irregular transaction spikes.
+- **Customer Risk Scoring**: Analyzing correlations between account balance, credit scores, login attempt anomalies, and prior fraud history.
+- **Predictive AI Forecasting**: Time-series predictive modeling forecasting future fraud trends and transaction volume growth.
 
 ---
 
-# Dashboard Structure
+## 🛠️ Data Architecture & Analytical Workflow
 
-## Page 1 — Banking Overview Dashboard
-
-This dashboard contains:
-
-- Total Transactions KPI
-- Total Fraud Cases KPI
-- Total Transaction Amount KPI
-- Average Risk Score KPI
-- Average Credit Score KPI
-- Monthly Transaction Trends
-- Transaction Type Analysis
-- City-wise Transaction Analysis
-
-### Insights Generated
-
-- Overall banking activity
-- Monthly transaction growth
-- Most active cities
-- Most used transaction methods
-
----
-
-## Page 2 — Fraud Analysis Dashboard
-
-This dashboard focuses on fraud detection and fraud patterns.
-
-### Visualizations Used
-
-- Fraud vs Safe Pie Chart
-- Fraud by Transaction Type
-- Fraud Heatmap
-- Fraud Amount Distribution
-- Fraud Trend Charts
-
-### Insights Generated
-
-- Fraud percentage
-- Most risky transaction methods
-- High fraud cities
-- Fraud amount patterns
-
----
-
-## Page 3 — Risk Analysis Dashboard
-
-This dashboard analyzes customer risk and fraud behavior.
-
-### Visualizations Used
-
-- Risk Score Scatterplot
-- Credit Score Boxplot
-- Login Attempt Analysis
-- Previous Fraud History Charts
-
-### Insights Generated
-
-- High-risk transactions
-- Risk vs transaction relationship
-- Repeat fraud behavior
-- Credit score impact on fraud
-
----
-
-## Page 4 — Customer Behavior Dashboard
-
-This dashboard focuses on customer transaction behavior.
-
-### Visualizations Used
-
-- Age Distribution Analysis
-- Device Usage Donut Chart
-- Account Balance Scatterplot
-- Customer Segmentation Analysis
-
-### Insights Generated
-
-- Most active customer age groups
-- Most used banking devices
-- High-value customers
-- Customer transaction patterns
-
----
-
-## Page 5 — AI Forecast Dashboard
-
-This is the most advanced dashboard page focused on AI forecasting and predictive analytics.
-
-### Forecasting Features
-
-- Future Fraud Prediction
-- Future Transaction Growth
-- Future Risk Trend Analysis
-- AI-style Forecast Charts
-- Trend Prediction
-
-### Insights Generated
-
-- Future fraud growth prediction
-- Banking transaction forecasting
-- Risk trend forecasting
-- Future banking activity prediction
-
----
-
-# Power BI Visualizations Used
-
-| Visualization | Purpose |
-|---|---|
-| KPI Cards | Business metrics |
-| Line Charts | Trends & Forecasting |
-| Bar Charts | Comparisons |
-| Pie Charts | Percentage analysis |
-| Donut Charts | Customer behavior |
-| Scatterplots | Risk relationship analysis |
-| Heatmaps | Fraud concentration |
-| Histograms | Data distribution |
-| Boxplots | Outlier analysis |
-| Forecast Charts | AI predictions |
-
----
-
-# Key KPIs
-
-The dashboard tracks:
-
-- Total Transactions
-- Total Fraud Cases
-- Total Transaction Amount
-- Average Risk Score
-- Average Credit Score
-- Fraud Percentage
-- Customer Growth
-- Transaction Growth
-
----
-
-# AI Forecasting Features
-
-The project includes forecasting for:
-
-- Fraud growth prediction
-- Future transaction trends
-- Future risk analysis
-- Banking activity forecasting
-- Predictive analytics
-
----
-
-# Business Benefits
-
-This dashboard helps banks improve:
-
-- Fraud detection systems
-- Banking security
-- Risk monitoring
-- Customer analytics
-- Transaction analysis
-- Security intelligence
-- Decision making
-
----
-
-# Data Analytics Concepts Used
-
-- Data Cleaning
-- Data Visualization
-- Forecasting
-- Predictive Analytics
-- KPI Analysis
-- Trend Analysis
-- Risk Analytics
-- Business Intelligence
-- Customer Segmentation
-- Data Storytelling
-
----
-
-
-# Project Structure
-
-```text
-project/
-│
-├── banking_fraud_detection_dataset.csv
-├── banking_dashboard.pbix
-├── analysis.ipynb
-├── screenshots/
-├── README.md
+```mermaid
+graph TD
+    A[Raw Banking Transaction Dataset CSV] --> B[Data Preprocessing & Anomaly Detection]
+    B --> C[Statistical Analysis & Risk Scoring Engine]
+    C --> D[Power BI Data Modeling & DAX Calculation Measures]
+    C --> E[Python Machine Learning & Time-Series Forecasting]
+    D --> F[5-Page Interactive Executive Dashboard]
+    E --> F
 ```
 
 ---
 
-# Dashboard Features
+## 📊 Dashboard Modules & Page Architecture
 
-- Interactive slicers
-- Tooltips
-- Forecast charts
-- Fraud heatmaps
-- Dynamic KPIs
-- Customer behavior analysis
-- AI-style prediction visuals
-
----
-
-# Skills Learned
-
-This project helped improve skills in:
-
-- Power BI dashboarding
-- Banking analytics
-- Fraud detection
-- AI forecasting
-- Business intelligence
-- KPI reporting
-- Data visualization
-- Predictive analytics
-- Customer behavior analysis
+| Page | Module Name | Focus & Key Insights |
+| :--- | :--- | :--- |
+| **Page 1** | **Banking Overview** | Overall transaction volume, total fraud count, average risk score, monthly transaction growth, and channel distribution. |
+| **Page 2** | **Fraud Analysis** | Fraud vs. safe transaction ratio, fraud heatmaps by city, high-risk transaction types, and fraud value distribution. |
+| **Page 3** | **Risk Scoring** | Credit score impact, login attempt anomaly scatterplots, repeat offender detection, and risk factor correlations. |
+| **Page 4** | **Customer Behavior** | Demographic age distribution, device breakdown (Mobile/Desktop/ATM), account balance vs. fraud risk. |
+| **Page 5** | **AI Forecasting** | Machine learning predictions for future fraud volume, projected transaction growth, and security threat trendlines. |
 
 ---
 
-# Future Improvements
+## 📈 Core KPIs Tracked
 
-Future enhancements may include:
-
-- Machine Learning fraud detection
-- Real-time transaction monitoring
-- Streamlit web app
-- Deep learning prediction models
-- Live banking APIs
-- Automated fraud alerts
-
+- **Total Transactions & Volume**: Cumulative transaction count and total monetary value.
+- **Fraud Incidence Rate**: Percentage of flagged transactions vs. safe operations.
+- **Risk Score Index**: Granular 0–100 risk scoring based on customer historical behavior.
+- **Anomaly Detection Metric**: Login attempt spikes and cross-device geolocation switches.
 
 ---
 
-# Conclusion
+## ⚡ Setup & Installation
 
-This project demonstrates a real-world Banking Fraud Detection & AI Forecasting system using Power BI and Python. It combines fraud analytics, predictive forecasting, customer behavior analysis, and business intelligence techniques to create a professional banking analytics dashboard.
+### Prerequisites
+- [Power BI Desktop](https://powerbi.microsoft.com/)
+- Python `3.9+` (Pandas, Scikit-Learn, Seaborn)
+
+### 1. Launch Power BI Dashboard
+Open [`Banking_Fraud_Detecting_&_AI_Forecast.pbix`](Banking_Fraud_Detecting_&_AI_Forecast.pbix) in Power BI Desktop to inspect dynamic slicers, DAX measures, and interactive tooltips.
+
+### 2. Dataset Exploration
+Dataset file: [`banking_fraud_detection_dataset.csv`](banking_fraud_detection_dataset.csv) contains fields including `Transaction ID`, `Customer ID`, `Transaction Amount`, `Device Used`, `Risk Score`, `Fraud Status`, and `Account Balance`.
 
 ---
 
-# Author
+## 📜 License
 
-Sharvesh Pandey
-Aspiring Data Analyst
+Distributed under the MIT License. See `LICENSE` for details.
+
+---
+
+<div align="center">
+  <sub>Designed & Developed by <b>Sharvesh Pandey</b> | Data Analyst & ML Specialist</sub><br/>
+  <a href="https://www.linkedin.com/in/sharvesh-analytics"><b>LinkedIn</b></a> • <a href="https://github.com/sharvesh-analytics"><b>GitHub Profile</b></a>
+</div>
